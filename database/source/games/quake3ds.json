@@ -1,0 +1,58 @@
+{
+  "id": "quake3ds",
+  "universal_db": "ioquake3ds",
+  "title": "ioQuake3DS",
+  "developer": "MasterFeizz",
+  "category": "shooter",
+  "install_name": "Quake3DS.3dsx",
+  "page": "https://github.com/masterfeizz/ioQuake3DS",
+  "license": {
+    "spdx": "GPL-2.0-or-later",
+    "url": "https://github.com/masterfeizz/ioQuake3DS/blob/HEAD/COPYING.txt",
+    "reviewed": "2026-12-19",
+    "sha256": "fac9da110d1433f4df0cb9f5dda9449e9aff6ee236ed240fa29e3e92926c363a"
+  },
+  "description": {
+    "en": "An engine for Quake III Arena with bots. Made for the New 3DS.",
+    "ko": "Quake III Arena를 봇과 함께 즐기는 엔진입니다. New 3DS용입니다.",
+    "zh-cn": "用于 Quake III Arena 的引擎，支持电脑对手。面向 New 3DS。",
+    "zh-hant": "用於 Quake III Arena 的引擎，支援電腦對手。面向 New 3DS。"
+  },
+  "controls": "Circle Pad: move, C-Stick or touch: look, buttons set in q3config.cfg",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Quake III Arena (PC, 1.32)",
+    "files": "pak0.pk3 - pak8.pk3",
+    "folder": "peel/save/Azahar/sdmc/ioq3/baseq3",
+    "setup": {}
+  },
+  "writes": [
+    "sdmc:/ioq3/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/quake3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/quake3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.2.0",
+    "released": "2022-10-30",
+    "url": "https://github.com/masterfeizz/ioQuake3DS/releases/download/v1.2.0/Quake3DS.3dsx",
+    "size": 1744148,
+    "sha256": "bf1f02a7bb541131ccb654688d2d89a7db97d1530917663265b5f8df688f4e68",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The release also hosts quake3_data.zip with commercial paks: never link to it.",
+    "The icon inside the file is the game logo.",
+    "Started in Peel without data: says pak0.pk3 is missing."
+  ]
+}

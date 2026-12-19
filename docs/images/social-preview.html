@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Link preview picture (1280x640) for the project page. Render with a headless browser. Made by NP, GPL-3.0-or-later.
+     The logo and name stay inside the middle 640x640, because some sites crop the picture to a square. -->
+<meta charset="utf-8">
+<style>
+@font-face { font-family: T; src: url(../../assets/fonts/NotoSansKR-600.ttf) }
+* { margin: 0; box-sizing: border-box }
+body { width: 1280px; height: 640px; overflow: hidden; position: relative; font-family: T, sans-serif; text-align: center;
+  background: radial-gradient(circle at 50% 42%, #5a2a08 0, #2a1509 34%, #110d0d 66%, #0b0a0c 100%) }
+.ring { position: absolute; border: 2px solid #ff9a2a; border-radius: 50%; opacity: .5; box-shadow: 0 0 22px #ff7a10, inset 0 0 22px #ff7a1066 }
+.dev { position: absolute; top: 58px; width: 324px; padding: 9px; border-radius: 22px; background: #17161a; border: 2px solid #ff9a3a;
+  box-shadow: 0 0 34px #ff7a1088, 0 24px 50px #000c }
+.dev div { height: 228px; border-radius: 10px; background-size: 100% auto }
+.dev div + div { margin-top: 14px; background-position: bottom }
+.l { left: 18px; transform: perspective(1100px) rotateY(22deg) rotate(-3deg) }
+.r { right: 18px; transform: perspective(1100px) rotateY(-22deg) rotate(3deg) }
+.l div { background-image: url(../screenshots/device/02-discover.png) }
+.r div { background-image: url(../screenshots/device/05-progress.png) }
+.mid { position: absolute; left: 320px; width: 640px; top: 26px }
+.mid img { width: 344px; height: 344px; display: block; margin: 0 auto; filter: drop-shadow(0 12px 30px #000a) }
+h1, p { position: relative }
+h1 { font-size: 80px; line-height: 92px; margin-top: 12px; color: #fff6e8; white-space: nowrap; letter-spacing: -1px;
+  -webkit-text-stroke: 5px #fff6e8; stroke-linejoin: round; paint-order: stroke }
+h1 b { font-weight: inherit; color: #ff9a2a; -webkit-text-stroke-color: #ff9a2a }
+p { font-size: 31px; line-height: 42px; margin-top: 12px; color: #fff6e8 }
+p + p { font-size: 25px; line-height: 34px; margin-top: 4px; color: #ffa63d }
+</style>
+<div class="ring" style="left:215px;top:-120px;width:850px;height:850px"></div>
+<div class="dev l"><div></div><div></div></div>
+<div class="dev r"><div></div><div></div></div>
+<div class="mid"><img src="peel-brew-3ds.png" alt=""><h1>Peel Brew <b>3DS</b></h1><p>3DS Homebrew Store for RG DS Plus</p><p>Built for BananaOS</p></div>

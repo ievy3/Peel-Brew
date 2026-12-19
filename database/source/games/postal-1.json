@@ -1,0 +1,63 @@
+{
+  "id": "postal-1",
+  "universal_db": "postal-1-3ds",
+  "title": "Postal 1 3DS",
+  "developer": "Taifuoguru",
+  "category": "shooter",
+  "install_name": "Postal 1.3dsx",
+  "page": "https://github.com/Taifuoguru/Postal-1-3DS",
+  "license": {
+    "spdx": "GPL-2.0-only",
+    "url": "https://github.com/Taifuoguru/Postal-1-3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "595afae557ffa3a1e54f372f9d0a6438b0a9f037500dd107355e9d8c6c82c700"
+  },
+  "description": {
+    "en": "A port of the violent 1997 action game. For adults.",
+    "ko": "1997년 액션 게임의 이식판입니다. 폭력적인 성인용 게임입니다.",
+    "zh-cn": "1997 年暴力动作游戏的移植版，仅限成人。",
+    "zh-hant": "1997 年暴力動作遊戲的移植版，僅限成人。"
+  },
+  "controls": "Circle Pad: move, C-Stick or touch: aim, R: fire, L: grenade",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Postal (PC, 1997)",
+    "files": "res.sak, shell.sak, game.sak, *.fnt, POSTAL.INI",
+    "folder": "peel/save/Azahar/sdmc/3ds/postal/data",
+    "setup": {
+      "en": "Press START if the screen stays black at first.",
+      "ko": "처음에 검은 화면이 계속되면 START를 누르세요.",
+      "zh-cn": "若开始时一直黑屏，请按 START。",
+      "zh-hant": "若開始時一直黑屏，請按 START。"
+    }
+  },
+  "writes": [
+    "sdmc:/3ds/postal/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/postal-1-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/postal-1-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "1.0.0",
+    "released": "2026-09-17",
+    "url": "https://github.com/Taifuoguru/Postal-1-3DS/releases/download/1.0.0/postal1-3ds.3dsx",
+    "size": 2429928,
+    "sha256": "0a6d3e766c38fcb831f3a98796cf47e2c362c1948a183606c19cf9c8fd856a29",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The source of this port is not published.",
+    "Do not use Icon.png: it is game art.",
+    "Started in Peel without data: black screen, nothing that tells a missing file from a crash."
+  ]
+}

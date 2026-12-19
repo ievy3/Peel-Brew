@@ -1,0 +1,49 @@
+{
+  "id": "hexisopath",
+  "universal_db": "hexisopath",
+  "title": "HexIsoPath",
+  "developer": "Théo B.",
+  "category": "puzzle",
+  "install_name": "HexIsoPath.3dsx",
+  "page": "https://github.com/LiquidFenrir/HexIsoPath",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/LiquidFenrir/HexIsoPath/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "39509162c23ca3166cc27bf826ab965755829e0e1766004e360ba16e72327817"
+  },
+  "description": {
+    "en": "A strategy board game on hexagonal tiles that can be raised and lowered. Hold SELECT in the game for instructions.",
+    "ko": "높이를 바꿀 수 있는 육각 타일 위에서 겨루는 전략 보드게임입니다. 게임에서 SELECT를 누르고 있으면 설명이 나옵니다.",
+    "zh-cn": "在可升降的六角地块上进行的策略棋盘游戏。游戏中按住 SELECT 可查看说明。",
+    "zh-hant": "在可升降的六角地塊上進行的策略棋盤遊戲。遊戲中按住 SELECT 可查看說明。"
+  },
+  "controls": "Hold SELECT for help",
+  "players": "2",
+  "extra_data": false,
+  "writes": [],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/LiquidFenrir/HexIsoPath/d4d51ad091e004b4c168691d7a2565d4caaa2f02/icon.png",
+      "license": "MIT",
+      "basis": "file in the licensed source repository",
+      "sha256": "efccea20d4e71a4d61f5ba71c5445c48a84eb419a0894ebae5e8117c5b0ad570"
+    },
+    "screenshot": {
+      "file": "images/hexisopath-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.1.0",
+    "released": "2018-01-02",
+    "url": "https://github.com/LiquidFenrir/HexIsoPath/releases/download/v1.1.0/HexIsoPath.3dsx",
+    "size": 302852,
+    "sha256": "f6cc3fd27e24241e37010b1415418325ba38a501f2a43a2586afc20f2f4f3425",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Port of a board game whose rules were published in a video by pocket83. No separate permission is documented; rules only."
+  ]
+}

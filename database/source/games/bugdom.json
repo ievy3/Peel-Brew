@@ -1,0 +1,54 @@
+{
+  "id": "bugdom",
+  "universal_db": "bugdom",
+  "title": "Bugdom",
+  "developer": "Pangea Software, carrotcreamsoup",
+  "category": "adventure",
+  "install_name": "Bugdom.3dsx",
+  "page": "https://github.com/carrotcreamsoup/Bugdom",
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://github.com/carrotcreamsoup/Bugdom/blob/HEAD/LICENSE.md",
+    "reviewed": "2026-12-19",
+    "sha256": "1c4ef95e580eb6d89d0396671109935f4bf2df432df6253613048bc38ebf68fe"
+  },
+  "description": {
+    "en": "Save the ladybugs in this 3D adventure from 1999. The complete game, released again with permission.",
+    "ko": "1999년 3D 어드벤처로, 무당벌레를 구하는 게임입니다. 허가를 받아 전체가 다시 공개되었습니다.",
+    "zh-cn": "1999 年的 3D 冒险游戏，拯救瓢虫。经许可重新发布的完整游戏。",
+    "zh-hant": "1999 年的 3D 冒險遊戲，拯救瓢蟲。經許可重新發布的完整遊戲。"
+  },
+  "controls": "D-pad: move, A: jump, B: roll up, Y: kick, X: buddy bug",
+  "players": "1",
+  "extra_data": false,
+  "port": {
+    "original": ""
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/Bugdom/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/bugdom-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/bugdom-play.png",
+      "license": "CC-BY-NC-SA-4.0",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.0.0",
+    "released": "2025-01-25",
+    "url": "https://github.com/carrotcreamsoup/Bugdom/releases/download/v1.0.0/Bugdom.3dsx",
+    "size": 37538584,
+    "sha256": "079bad458f09b83bd98de9b66f24ecb28aedbc5842dff3fee2a9a0fb2f2ff7a9",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "README: released again with permission from Pangea Software, Inc."
+  ]
+}

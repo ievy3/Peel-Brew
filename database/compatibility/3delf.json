@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "3delf",
+      "version": "v0.2.0",
+      "sha256": "e30e6557410b8948561e314991aba3cfa8d6cdb5d7fd47c9c0af56513a15bbed",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Entered the player count with Peel's keyboard, drew cards, played 11 and 12 by button and touch, the computer took its turns."
+    }
+  ]
+}

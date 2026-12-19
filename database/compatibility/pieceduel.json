@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "pieceduel",
+      "version": "v1.0.0",
+      "sha256": "afa1bcd1a2735b735bd3c79fa54a7828f929382332c3a536ed494f67640227b6",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Played two turns each against the computer at 60 FPS. The match was not finished. Some messages run past the edge of the top screen."
+    }
+  ]
+}

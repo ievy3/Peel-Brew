@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "znax",
+      "version": "v1.1",
+      "sha256": "5a2e4a79134291f6d69bdf7657629ac33b0b29c52df2a29a9b548804bf98da05",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Cleared five rectangles for 54500 points with the fixed timer at 60 FPS."
+    }
+  ]
+}

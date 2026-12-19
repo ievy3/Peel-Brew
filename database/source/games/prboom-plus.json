@@ -1,0 +1,62 @@
+{
+  "id": "prboom-plus",
+  "universal_db": "prboom",
+  "title": "PrBoom+",
+  "developer": "Voxel9",
+  "category": "shooter",
+  "install_name": "PrBoom-Plus.3dsx",
+  "page": "https://github.com/Voxel9/PrBoom-Plus-3DS",
+  "license": {
+    "spdx": "GPL-2.0-or-later",
+    "url": "https://github.com/Voxel9/PrBoom-Plus-3DS/blob/HEAD/COPYING",
+    "reviewed": "2026-12-19",
+    "sha256": "1cba07ce0f6d1366d84b7cc62b76966ba79075e5f379c1e230c3ff0635fa789f"
+  },
+  "description": {
+    "en": "An engine for the classic Doom games.",
+    "ko": "고전 Doom 시리즈를 실행하는 엔진입니다.",
+    "zh-cn": "用于运行经典 Doom 系列的引擎。",
+    "zh-hant": "用於執行經典 Doom 系列的引擎。"
+  },
+  "controls": "Circle Pad: move, A: fire, Y: use, X: next weapon, L/R: turn",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Doom or Doom II (PC)",
+    "files": "doom.wad / doom2.wad / tnt.wad / plutonia.wad",
+    "folder": "peel/save/Azahar/sdmc/3ds/PrBoom-Plus",
+    "setup": {
+      "en": "Extract PrBoom-Plus-3DS.zip from the project page into the sdmc folder too.",
+      "ko": "프로젝트 페이지의 PrBoom-Plus-3DS.zip도 sdmc 폴더에 풀어야 합니다.",
+      "zh-cn": "还需将项目页面的 PrBoom-Plus-3DS.zip 解压到 sdmc 文件夹。",
+      "zh-hant": "還需將專案頁面的 PrBoom-Plus-3DS.zip 解壓縮到 sdmc 資料夾。"
+    }
+  },
+  "writes": [
+    "sdmc:/3ds/PrBoom-Plus/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/prboom-plus-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/prboom-plus-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.0.0",
+    "released": "2023-07-10",
+    "url": "https://github.com/Voxel9/PrBoom-Plus-3DS/releases/download/v1.0.0/PrBoom-Plus.3dsx",
+    "size": 2328352,
+    "sha256": "8c7ade2469d6754209e342702a940838750c01848ab62790644df78961036ade",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Stops without prboom-plus.wad from the release ZIP, before it looks for a game WAD.",
+    "Started in Peel without data: black screen, nothing that tells a missing file from a crash."
+  ]
+}

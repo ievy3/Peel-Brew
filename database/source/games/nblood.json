@@ -1,0 +1,57 @@
+{
+  "id": "nblood",
+  "universal_db": null,
+  "title": "NBlood",
+  "developer": "MrHuu",
+  "category": "shooter",
+  "install_name": "NBlood.3dsx",
+  "page": "https://github.com/MrHuu/jfblood-3ds",
+  "license": {
+    "spdx": "GPL-2.0-only",
+    "url": "https://github.com/MrHuu/jfblood-3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  "description": {
+    "en": "An engine for the 1997 horror shooter Blood. Violent. Early version.",
+    "ko": "1997년 공포 슈팅 Blood의 엔진입니다. 폭력적이며 초기 버전입니다.",
+    "zh-cn": "1997 年恐怖射击游戏 Blood 的引擎，内容暴力，早期版本。",
+    "zh-hant": "1997 年恐怖射擊遊戲 Blood 的引擎，內容暴力，早期版本。"
+  },
+  "controls": "Circle Pad: move, A: jump, B: open, R: fire, L: other fire",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Blood (PC, DOS version)",
+    "files": "*.RFF, *.DAT, *.ART, BLOOD.INI",
+    "folder": "peel/save/Azahar/sdmc/3ds/NBlood",
+    "setup": {}
+  },
+  "writes": [
+    "sdmc:/3ds/NBlood/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/nblood-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/nblood-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v0.0.1",
+    "released": "2022-12-11",
+    "url": "https://github.com/MrHuu/jfblood-3ds/releases/download/v0.0.1/nblood.3dsx",
+    "size": 1204144,
+    "sha256": "3b818ae111312c51483ac09733241c27a984cdd04c56de1eb4d99ae7ed5cb5ea",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Engine parts are under the Build licence, free distribution only.",
+    "Started in Peel without data: black screen; its log says TABLES.DAT is missing."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "stackmill",
+      "version": "v0.5.0",
+      "sha256": "0714369f849e2bad223736926d17059f6f883f3248fbe8179f1e430fd957e6ce",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Placed stones by touch against the computer, closed two mills and removed a stone."
+    }
+  ]
+}

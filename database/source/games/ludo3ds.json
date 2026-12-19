@@ -1,0 +1,52 @@
+{
+  "id": "ludo3ds",
+  "universal_db": "ludo3ds",
+  "title": "Ludo3DS",
+  "developer": "StackZ",
+  "category": "board",
+  "install_name": "Ludo3DS.3dsx",
+  "page": "https://github.com/SuperSaiyajinStackZ/Ludo3DS",
+  "license": {
+    "spdx": "GPL-3.0-only",
+    "url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "description": {
+    "en": "Roll the dice and race your pieces around the board before the others get home. Computer players are available.",
+    "ko": "주사위를 굴려 말을 먼저 집에 들여보내는 보드게임입니다. 컴퓨터 상대를 넣을 수 있습니다.",
+    "zh-cn": "掷骰子，抢先把自己的棋子全部送回终点的棋盘游戏。可加入电脑玩家。",
+    "zh-hant": "擲骰子，搶先把自己的棋子全部送回終點的棋盤遊戲。可加入電腦玩家。"
+  },
+  "controls": "Touch or D-pad + A",
+  "players": "1+",
+  "extra_data": false,
+  "writes": [
+    "sdmc:/3ds/Ludo3DS/"
+  ],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/SuperSaiyajinStackZ/Ludo3DS/93eba3b3e81cafe183ac00add0b5edd6c9bd084e/3ds/app/icon.png",
+      "license": "GPL-3.0-only",
+      "basis": "file in the licensed source repository",
+      "sha256": "18927b4ff8ca38e125ec9dacc02db67d05a16dfab5a8f2b27813f51cc27aa20f"
+    },
+    "screenshot": {
+      "url": "https://raw.githubusercontent.com/SuperSaiyajinStackZ/Ludo3DS/93eba3b3e81cafe183ac00add0b5edd6c9bd084e/screenshots/game_screen_en.png",
+      "license": "GPL-3.0-only",
+      "basis": "file in the licensed source repository",
+      "sha256": "6ba244c93d97b0f667e8aec3765136d2f02a6a32fc4b73cca9d70600e0cd8ed2"
+    }
+  },
+  "pin": {
+    "version": "v0.4.0",
+    "released": "2021-01-24",
+    "url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/releases/download/v0.4.0/Ludo3DS.3dsx",
+    "size": 547428,
+    "sha256": "149a8242f74d77a1e8c28a14e51e4b9c62d9df9821b7c7a13425ddf0cc00147a",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Upstream describes it as work in progress."
+  ]
+}

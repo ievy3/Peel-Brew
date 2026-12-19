@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "version": "2026.12.19",
+  "content": "384de6a55e88",
+  "credit": "Data from Universal-DB by Universal-Team",
+  "games": [
+    {
+      "id": "2048-3ds-port",
+      "title": "2048 3DS Port",
+      "developer": "Carlos '0rientd' Henrique",
+      "category": "puzzle",
+      "description": {
+        "en": "Slide the tiles and merge equal numbers until you reach 2048.",
+        "ko": "타일을 밀어 같은 숫자를 합치며 2048을 만드는 퍼즐입니다.",
+        "zh-cn": "滑动方块，合并相同数字，直到拼出 2048。",
+        "zh-hant": "滑動方塊，合併相同數字，直到拼出 2048。"
+      },
+      "controls": "D-pad",
+      "players": "1",
+      "version": "v1.1.1",
+      "released": "2026-03-19",
+      "size": 136500,
+      "sha256": "fba1c58729e08699bb364be77055077dd28b832f5c971036e1609cc500f6dfc0",
+      "url": "https://github.com/0rientd/2048-port-3ds/releases/download/v1.1.1/2048-port-3ds.3dsx",
+      "file": "2048 3DS Port.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/0rientd/2048-port-3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/0rientd/2048-port-3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "2048-3ds-port-icon.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "3delf",
+      "title": "3DElf",
+      "developer": "StackZ",
+      "category": "card",
+      "description": {
+        "en": "A card game where everyone builds number rows outward from the elevens. Play with the computer or pass the device around. Choose English on first start.",
+        "ko": "11번 카드부터 숫자를 양쪽으로 이어 붙이는 카드게임입니다. 컴퓨터와 하거나 여럿이 돌아가며 할 수 있습니다. 첫 실행 때 영어를 고를 수 있습니다.",
+        "zh-cn": "从 11 开始向两侧依次接龙的数字纸牌游戏。可与电脑对战或多人轮流游玩。首次启动时可选择英语。",
+        "zh-hant": "從 11 開始向兩側依序接龍的數字紙牌遊戲。可與電腦對戰或多人輪流遊玩。首次啟動時可選擇英語。"
+      },
+      "controls": "Touch or D-pad + A",
+      "players": "1+",
+      "version": "v0.2.0",
+      "released": "2020-10-07",
+      "size": 501220,
+      "sha256": "e30e6557410b8948561e314991aba3cfa8d6cdb5d7fd47c9c0af56513a15bbed",
+      "url": "https://github.com/SuperSaiyajinStackZ/3DElf/releases/download/v0.2.0/3DElf.3dsx",
+      "file": "3DElf.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SuperSaiyajinStackZ/3DElf",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/SuperSaiyajinStackZ/3DElf/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "3delf-icon.png",
+        "screenshot": "3delf-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "cube-adventures",
+      "title": "Cube Adventures",
+      "developer": "HiggyTiggy",
+      "category": "platformer",
+      "description": {
+        "en": "A small 2D platformer. Guide the red cube through each level without touching lava.",
+        "ko": "빨간 큐브를 움직여 용암을 피하며 단계를 통과하는 작은 2D 플랫폼 게임입니다.",
+        "zh-cn": "小巧的 2D 平台游戏：操控红色方块，避开熔岩通过每一关。",
+        "zh-hant": "小巧的 2D 平台遊戲：操控紅色方塊，避開熔岩通過每一關。"
+      },
+      "controls": "D-pad: move, A: jump, START: menu",
+      "players": "1",
+      "version": "0.1.0",
+      "released": "2025-03-29",
+      "size": 165200,
+      "sha256": "29fabf8db54154ad04dc9c35b07df19e97f671454e246ac9b09e1b9d42ffc88e",
+      "url": "https://github.com/TheHighTide/CubeAdventures/releases/download/0.1.0/CubeAdventures.3dsx",
+      "file": "Cube Adventures.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/TheHighTide/CubeAdventures",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/TheHighTide/CubeAdventures/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {},
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "custom-yacht-3ds",
+      "title": "Custom Yacht 3DS",
+      "developer": "chalenged",
+      "category": "board",
+      "description": {
+        "en": "A yacht dice game. Roll five dice, keep what you like and fill in the score sheet by touch.",
+        "ko": "주사위 다섯 개를 굴려 남길 것을 고르고 점수표를 채우는 요트 주사위 게임입니다. 터치로 합니다.",
+        "zh-cn": "快艇骰子游戏：掷五颗骰子，保留想要的点数并填写计分表。使用触屏操作。",
+        "zh-hant": "快艇骰子遊戲：擲五顆骰子，保留想要的點數並填寫計分表。使用觸控操作。"
+      },
+      "controls": "Touch, START: exit",
+      "players": "1",
+      "version": "v1.0.0",
+      "released": "2026-01-01",
+      "size": 3638484,
+      "sha256": "b798fb14b8b930670891a853555eb97f775d156f24ef845bc8660d5afc10ab8e",
+      "url": "https://github.com/chalenged/custom-yacht-3ds/releases/download/v1.0.0/Custom-Yacht-3ds.3dsx",
+      "file": "Custom Yacht 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/chalenged/custom-yacht-3ds",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/chalenged/custom-yacht-3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "custom-yacht-3ds-icon.png",
+        "screenshot": "custom-yacht-3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "freeciv3ds",
+      "title": "Freeciv 3DS",
+      "developer": "xPsycho999",
+      "category": "strategy",
+      "description": {
+        "en": "Found cities, research technology and deal with rival nations in this port of the open-source strategy game Freeciv.",
+        "ko": "도시를 세우고 기술을 연구하며 다른 문명과 겨루는 오픈소스 전략 게임 Freeciv의 이식판입니다.",
+        "zh-cn": "开源策略游戏 Freeciv 的移植版：建立城市、研究科技，与其他文明竞争。",
+        "zh-hant": "開源策略遊戲 Freeciv 的移植版：建立城市、研究科技，與其他文明競爭。"
+      },
+      "controls": "Touch + D-pad, A: end turn",
+      "players": "1",
+      "version": "v0.2.0",
+      "released": "2026-07-15",
+      "size": 10317124,
+      "sha256": "e428d337b8930e51c566cb17ac8da20d3e3afa6f619b87b19a8db2fc1a78d770",
+      "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.2.0/3ds_port.3dsx",
+      "file": "Freeciv 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/xPsycho999/freeciv3ds",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/xPsycho999/freeciv3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "freeciv3ds-icon.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "hexisopath",
+      "title": "HexIsoPath",
+      "developer": "Théo B.",
+      "category": "puzzle",
+      "description": {
+        "en": "A strategy board game on hexagonal tiles that can be raised and lowered. Hold SELECT in the game for instructions.",
+        "ko": "높이를 바꿀 수 있는 육각 타일 위에서 겨루는 전략 보드게임입니다. 게임에서 SELECT를 누르고 있으면 설명이 나옵니다.",
+        "zh-cn": "在可升降的六角地块上进行的策略棋盘游戏。游戏中按住 SELECT 可查看说明。",
+        "zh-hant": "在可升降的六角地塊上進行的策略棋盤遊戲。遊戲中按住 SELECT 可查看說明。"
+      },
+      "controls": "Hold SELECT for help",
+      "players": "2",
+      "version": "v1.1.0",
+      "released": "2018-01-02",
+      "size": 302852,
+      "sha256": "f6cc3fd27e24241e37010b1415418325ba38a501f2a43a2586afc20f2f4f3425",
+      "url": "https://github.com/LiquidFenrir/HexIsoPath/releases/download/v1.1.0/HexIsoPath.3dsx",
+      "file": "HexIsoPath.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/LiquidFenrir/HexIsoPath",
+      "license": "MIT",
+      "license_url": "https://github.com/LiquidFenrir/HexIsoPath/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "hexisopath-icon.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "ludo3ds",
+      "title": "Ludo3DS",
+      "developer": "StackZ",
+      "category": "board",
+      "description": {
+        "en": "Roll the dice and race your pieces around the board before the others get home. Computer players are available.",
+        "ko": "주사위를 굴려 말을 먼저 집에 들여보내는 보드게임입니다. 컴퓨터 상대를 넣을 수 있습니다.",
+        "zh-cn": "掷骰子，抢先把自己的棋子全部送回终点的棋盘游戏。可加入电脑玩家。",
+        "zh-hant": "擲骰子，搶先把自己的棋子全部送回終點的棋盤遊戲。可加入電腦玩家。"
+      },
+      "controls": "Touch or D-pad + A",
+      "players": "1+",
+      "version": "v0.4.0",
+      "released": "2021-01-24",
+      "size": 547428,
+      "sha256": "149a8242f74d77a1e8c28a14e51e4b9c62d9df9821b7c7a13425ddf0cc00147a",
+      "url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/releases/download/v0.4.0/Ludo3DS.3dsx",
+      "file": "Ludo3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SuperSaiyajinStackZ/Ludo3DS",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "ludo3ds-icon.png",
+        "screenshot": "ludo3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "mars3ds",
+      "title": "Mars3DS",
+      "developer": "Bot Studio",
+      "category": "shooter",
+      "description": {
+        "en": "A retro-style shooter. Run, jump and shoot your way across Mars and collect mushrooms. There is no sound.",
+        "ko": "화성을 달리고 뛰고 쏘며 버섯을 모으는 복고풍 슈팅 게임입니다. 소리는 없습니다.",
+        "zh-cn": "复古风格射击游戏：在火星上奔跑、跳跃、射击并收集蘑菇。游戏没有声音。",
+        "zh-hant": "復古風格射擊遊戲：在火星上奔跑、跳躍、射擊並收集蘑菇。遊戲沒有聲音。"
+      },
+      "controls": "D-pad / Circle Pad: move, A: shoot, B: jump",
+      "players": "1",
+      "version": "v1.0.0",
+      "released": "2024-01-05",
+      "size": 713384,
+      "sha256": "00fb87d97ecb866a99902740ab67e38e05f81d74295e0c3774eb62b90b0a335b",
+      "url": "https://github.com/BotRandomness/Mars3DS/releases/download/v1.0.0/Mars3D.3dsx",
+      "file": "Mars3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/BotRandomness/Mars3DS",
+      "license": "MIT",
+      "license_url": "https://github.com/BotRandomness/Mars3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "mars3ds-icon.png",
+        "screenshot": "mars3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "snake-for-3ds",
+      "title": "Snake for 3DS",
+      "developer": "Zachary-Rude",
+      "category": "arcade",
+      "description": {
+        "en": "Classic snake. Eat, grow longer and avoid running into yourself. It speeds up as your score rises.",
+        "ko": "먹이를 먹고 길어지면서 자기 몸을 피하는 고전 뱀 게임입니다. 점수가 오르면 점점 빨라집니다.",
+        "zh-cn": "经典贪吃蛇：吃食物变长，避免撞到自己。得分越高速度越快。",
+        "zh-hant": "經典貪食蛇：吃食物變長，避免撞到自己。得分越高速度越快。"
+      },
+      "controls": "D-pad",
+      "players": "1",
+      "version": "v1.3",
+      "released": "2023-10-11",
+      "size": 148172,
+      "sha256": "3b5347f3b7f2a49bf3a622b06d0b9ab1f02ff5e24409861c81e6c5ddbddb0abf",
+      "url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/download/v1.3/snake.3dsx",
+      "file": "Snake for 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Zachary-Rude/Snake-for-3DS",
+      "license": "MIT",
+      "license_url": "https://github.com/Zachary-Rude/Snake-for-3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "snake-for-3ds-icon.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "stackmill",
+      "title": "StackMill",
+      "developer": "StackZ",
+      "category": "board",
+      "description": {
+        "en": "Nine men's morris. Line up three stones to take one of your opponent's. Play against the computer or a friend on the same device.",
+        "ko": "돌 세 개를 한 줄로 놓아 상대의 돌을 빼앗는 보드게임입니다. 컴퓨터와 겨루거나 한 기기로 둘이 할 수 있습니다.",
+        "zh-cn": "将三枚棋子连成一线即可吃掉对手一子的棋盘游戏。可与电脑对战，也可双人共用一台设备。",
+        "zh-hant": "將三枚棋子連成一線即可吃掉對手一子的棋盤遊戲。可與電腦對戰，也可雙人共用一台裝置。"
+      },
+      "controls": "Touch or D-pad + A",
+      "players": "1-2",
+      "version": "v0.5.0",
+      "released": "2022-01-24",
+      "size": 287548,
+      "sha256": "0714369f849e2bad223736926d17059f6f883f3248fbe8179f1e430fd957e6ce",
+      "url": "https://github.com/SuperSaiyajinStackZ/StackMill/releases/download/v0.5.0/StackMill.3dsx",
+      "file": "StackMill.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SuperSaiyajinStackZ/StackMill",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/SuperSaiyajinStackZ/StackMill/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "stackmill-icon.png",
+        "screenshot": "stackmill-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "terminal-clicker",
+      "title": "Terminal Clicker",
+      "developer": "Sophie (necanna)",
+      "category": "idle",
+      "description": {
+        "en": "A tiny text-only clicker game with upgrades.",
+        "ko": "글자로만 된 화면에서 점수를 모아 업그레이드하는 아주 작은 클리커 게임입니다.",
+        "zh-cn": "纯文字界面的小型点击放置游戏，可购买升级。",
+        "zh-hant": "純文字介面的小型點擊放置遊戲，可購買升級。"
+      },
+      "controls": "See in-game text",
+      "players": "1",
+      "version": "v1.1-fsrelease",
+      "released": "2026-04-17",
+      "size": 189488,
+      "sha256": "979c368ee0221a770be6414a612c04421134e387f43f73123274c09ea400fd46",
+      "url": "https://github.com/necanna/termiclicker3ds/releases/download/v1.1-fsrelease/TerminalClicker.3dsx",
+      "file": "Terminal Clicker.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/necanna/termiclicker3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/necanna/termiclicker3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {
+        "icon": "terminal-clicker-icon.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "demo-port",
+      "title": "Demo Port",
+      "developer": "Sophie (necanna)",
+      "category": "idle",
+      "description": {
+        "en": "A tiny text-only clicker game with upgrades.",
+        "ko": "글자로만 된 화면에서 점수를 모아 업그레이드하는 아주 작은 클리커 게임입니다.",
+        "zh-cn": "纯文字界面的小型点击放置游戏，可购买升级。",
+        "zh-hant": "純文字介面的小型點擊放置遊戲，可購買升級。"
+      },
+      "controls": "See in-game text",
+      "players": "1",
+      "version": "v1.1-fsrelease",
+      "released": "2026-04-17",
+      "size": 189488,
+      "sha256": "979c368ee0221a770be6414a612c04421134e387f43f73123274c09ea400fd46",
+      "url": "https://github.com/necanna/termiclicker3ds/releases/download/v1.1-fsrelease/TerminalClicker.3dsx",
+      "file": "Demo Port.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/necanna/termiclicker3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/necanna/termiclicker3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "images": {},
+      "compat": {
+        "grade": "untested"
+      },
+      "port": {
+        "is": true,
+        "original": "An Old Game (PC)",
+        "files": "GAME.DAT",
+        "folder": "peel/save/Azahar/sdmc/3ds/demo",
+        "setup": {}
+      }
+    }
+  ]
+}

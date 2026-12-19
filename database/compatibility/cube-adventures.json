@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "cube-adventures",
+      "version": "0.1.0",
+      "sha256": "29fabf8db54154ad04dc9c35b07df19e97f671454e246ac9b09e1b9d42ffc88e",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Moved, jumped onto higher ground and ran on through the first level up to the first lava; the level was not finished."
+    }
+  ]
+}

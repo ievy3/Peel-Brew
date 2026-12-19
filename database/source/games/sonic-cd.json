@@ -1,0 +1,63 @@
+{
+  "id": "sonic-cd",
+  "universal_db": "sonic-cd",
+  "title": "Sonic CD (2011)",
+  "developer": "Voxel9",
+  "category": "platformer",
+  "install_name": "SonicCD.3dsx",
+  "page": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux",
+  "license": {
+    "spdx": "RSDK-NC",
+    "url": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux/blob/HEAD/LICENSE.md",
+    "reviewed": "2026-12-19",
+    "sha256": "246bd73e423fb53a1cbaed527b6677656d6f4ff3d4db53d23004d33712853eae"
+  },
+  "description": {
+    "en": "A decompilation of the 2011 version of Sonic CD.",
+    "ko": "2011년판 Sonic CD를 디컴파일해 옮긴 것입니다.",
+    "zh-cn": "2011 年版 Sonic CD 的反编译移植。",
+    "zh-hant": "2011 年版 Sonic CD 的反組譯移植。"
+  },
+  "controls": "D-pad: move, A/B/Y: jump, START: pause",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Sonic CD (2011, mobile or PC)",
+    "files": "Data.rsdk",
+    "folder": "peel/save/Azahar/sdmc/3ds/SonicCD",
+    "setup": {
+      "en": "Data.rsdk is inside the app package of the mobile version.",
+      "ko": "Data.rsdk는 모바일판 앱 패키지 안에 있습니다.",
+      "zh-cn": "Data.rsdk 位于移动版的应用安装包内。",
+      "zh-hant": "Data.rsdk 位於行動版的應用程式安裝包內。"
+    }
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/SonicCD/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/sonic-cd-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/sonic-cd-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.2.1",
+    "released": "2026-09-21",
+    "url": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux/releases/download/v1.2.1/SonicCD.3dsx",
+    "size": 1313632,
+    "sha256": "bd6ebc8a477456b634b9588e83d1af0c72919edb561266df6f11827b0f4410fb",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The icon inside the file is game art.",
+    "Started in Peel without data: black screen; usage.txt asks for Data.rsdk."
+  ]
+}

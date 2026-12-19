@@ -1,0 +1,50 @@
+{
+  "id": "mars3ds",
+  "universal_db": "mars",
+  "title": "Mars3DS",
+  "developer": "Bot Studio",
+  "category": "shooter",
+  "install_name": "Mars3DS.3dsx",
+  "page": "https://github.com/BotRandomness/Mars3DS",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/BotRandomness/Mars3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "e7263faf3265216f672f54cedc9f8e112182c80c8b97031b53379fefc0b42f32"
+  },
+  "description": {
+    "en": "A retro-style shooter. Run, jump and shoot your way across Mars and collect mushrooms. There is no sound.",
+    "ko": "화성을 달리고 뛰고 쏘며 버섯을 모으는 복고풍 슈팅 게임입니다. 소리는 없습니다.",
+    "zh-cn": "复古风格射击游戏：在火星上奔跑、跳跃、射击并收集蘑菇。游戏没有声音。",
+    "zh-hant": "復古風格射擊遊戲：在火星上奔跑、跳躍、射擊並收集蘑菇。遊戲沒有聲音。"
+  },
+  "controls": "D-pad / Circle Pad: move, A: shoot, B: jump",
+  "players": "1",
+  "extra_data": false,
+  "writes": [],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/BotRandomness/Mars3DS/515f2f180405f64abf4aa544ddf2d061256ce0f8/icon.png",
+      "license": "MIT",
+      "basis": "file in the licensed source repository",
+      "sha256": "b036a786ba6abfcdc5ce14a6448871ec56e82e37200e5f5a7fa30a8886ecf8b2"
+    },
+    "screenshot": {
+      "url": "https://raw.githubusercontent.com/BotRandomness/Mars3DS/515f2f180405f64abf4aa544ddf2d061256ce0f8/git-res/main.png",
+      "license": "MIT",
+      "basis": "file in the licensed source repository",
+      "sha256": "116ff4b873a0dd71fd7bc0611a03fbd60ea208d421c4ce563c71ff1d52e8b4ab"
+    }
+  },
+  "pin": {
+    "version": "v1.0.0",
+    "released": "2024-01-05",
+    "url": "https://github.com/BotRandomness/Mars3DS/releases/download/v1.0.0/Mars3D.3dsx",
+    "size": 713384,
+    "sha256": "00fb87d97ecb866a99902740ab67e38e05f81d74295e0c3774eb62b90b0a335b",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Bundles nokiafc22.ttf inside the game; font licence not stated upstream."
+  ]
+}

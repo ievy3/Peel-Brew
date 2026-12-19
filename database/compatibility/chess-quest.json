@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "chess-quest",
+      "version": "v0.9.1",
+      "sha256": "fb34dd0023c04fbde9a95df4f60482a74a28397a60bea84c068c5450486fe58b",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Entered without an account and played three moves against the first computer opponent at 60 FPS. The game was not finished, online play was not tried."
+    }
+  ]
+}

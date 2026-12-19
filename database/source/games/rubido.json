@@ -1,0 +1,50 @@
+{
+  "id": "rubido",
+  "universal_db": null,
+  "title": "Rubido",
+  "developer": "Willems Davy",
+  "category": "board",
+  "install_name": "Rubido.3dsx",
+  "page": "https://github.com/joyrider3774/rubido_embedded",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/joyrider3774/rubido_embedded/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "99c17646dd8b7cd381eeb90dab9f6d7105f8f2ff99d7954a9debbfa9052b2abb"
+  },
+  "description": {
+    "en": "Peg solitaire. Jump over pegs to remove them and try to leave only one.",
+    "ko": "말을 뛰어넘어 하나씩 없애는 페그 솔리테어입니다. 마지막에 하나만 남겨 보세요.",
+    "zh-cn": "孔明棋。跳过棋子将其移除，尽量只留下一颗。",
+    "zh-hant": "孔明棋。跳過棋子將其移除，盡量只留下一顆。"
+  },
+  "controls": "D-pad: move, A: choose a peg, B: title screen",
+  "players": "1",
+  "extra_data": false,
+  "writes": [
+    "sdmc:/3ds/Rubido_v1.1/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/rubido-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/rubido-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.1",
+    "released": "2026-12-11",
+    "url": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.1/3DS_Rubido.3dsx",
+    "size": 356848,
+    "sha256": "0e071b247442130d80a550e5e6e9ef4b4e273b4efbed6c38cde22d3b0500edbd",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Graphics by the developer, tones made in code."
+  ]
+}

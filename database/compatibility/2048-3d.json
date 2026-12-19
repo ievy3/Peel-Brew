@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "2048-3d",
+      "version": "0.3.2",
+      "sha256": "575530a07b11a04abb2b265b98b3d1759aaab7ccf2ddbb2bdd0d79a31b0ed646",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Slid tiles up to 16, then restarted the board at 60 FPS."
+    }
+  ]
+}

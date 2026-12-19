@@ -1,0 +1,65 @@
+{
+  "id": "gdiffuser",
+  "universal_db": null,
+  "title": "G-Diffuser 3DS",
+  "developer": "cruxxxxxx, Zorkats, inspectredc",
+  "category": "racing",
+  "install_name": "G-Diffuser 3DS.3dsx",
+  "page": "https://github.com/cruxxxxxx/gdx-3ds",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/cruxxxxxx/gdx-3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "7722a9f08f9300514a712f5da9226c6fb68d6f870dc73db3a77e603f141ddf12"
+  },
+  "description": {
+    "en": "A port of the 1998 racing game F-Zero X.",
+    "ko": "1998년 레이싱 게임 F-Zero X의 이식판입니다.",
+    "zh-cn": "1998 年赛车游戏 F-Zero X 的移植版。",
+    "zh-hant": "1998 年賽車遊戲 F-Zero X 的移植版。"
+  },
+  "controls": "Circle Pad: steer, A: accelerate, B: boost, L/R: slide, START: pause",
+  "players": "1-4",
+  "extra_data": true,
+  "port": {
+    "original": "F-Zero X (N64, USA)",
+    "files": "fzerox.o2r, gdiffuser.o2r",
+    "folder": "peel/save/Azahar/sdmc/3ds/gdiffuser",
+    "setup": {
+      "en": "Make both files from your ROM on a PC with the project's tool.",
+      "ko": "PC에서 프로젝트의 도구로 롬에서 두 파일을 만드세요.",
+      "zh-cn": "请在电脑上用项目的工具从 ROM 生成这两个文件。",
+      "zh-hant": "請在電腦上用專案的工具從 ROM 產生這兩個檔案。"
+    }
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/gdiffuser/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/gdiffuser-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/gdiffuser-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.2.0",
+    "released": "2026-11-04",
+    "url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-O3DS.3dsx",
+    "size": 4765140,
+    "sha256": "d0187ed2507335fb749f6ddf67ce94da4dd6b0e2d9864caec9f5b484d9b209e7",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "v1.0.0 held data from the original ROM; v1.1.0 removed it. Check every new version for that.",
+    "Online play uses a server run by the developer; it opens only from the multiplayer menu.",
+    "The decompiled game code is CC0-1.0.",
+    "Started in Peel without data: only its status text on the lower screen, nothing about the missing files."
+  ]
+}

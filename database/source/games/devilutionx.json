@@ -1,0 +1,59 @@
+{
+  "id": "devilutionx",
+  "universal_db": "devilutionx",
+  "title": "DevilutionX",
+  "developer": "Diasurgical",
+  "category": "rpg",
+  "install_name": "DevilutionX.3dsx",
+  "page": "https://github.com/diasurgical/DevilutionX",
+  "license": {
+    "spdx": "Sustainable-Use-1.0",
+    "url": "https://github.com/diasurgical/DevilutionX/blob/HEAD/LICENSE.md",
+    "reviewed": "2026-12-19",
+    "sha256": "049382c17367e384c622369abbeda0cab1d65658c28611717e18afead341e586"
+  },
+  "description": {
+    "en": "Diablo on modern systems. Hellfire also works with its own files.",
+    "ko": "Diablo를 요즘 기기에서 실행합니다. Hellfire도 해당 파일이 있으면 됩니다.",
+    "zh-cn": "在现代系统上运行 Diablo。若有相应文件也支持 Hellfire。",
+    "zh-hant": "在現代系統上執行 Diablo。若有相應檔案也支援 Hellfire。"
+  },
+  "controls": "Circle Pad: move, A: attack or talk, B: spell, X: pick up, L/R: potions",
+  "players": "1 (online: more)",
+  "extra_data": true,
+  "port": {
+    "original": "Diablo (PC)",
+    "files": "DIABDAT.MPQ",
+    "folder": "peel/save/Azahar/sdmc/3ds/devilutionx",
+    "setup": {}
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/devilutionx/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/devilutionx-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/devilutionx-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "1.5.5",
+    "released": "2025-10-30",
+    "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-3ds.3dsx",
+    "size": 13942660,
+    "sha256": "13550e71c8c3d0cc11d37bfcaead96b9b5477f3455d3b16f3cd2a761da49055c",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Source-available, free of charge and non-commercial only.",
+    "Holds small palettes and level tables that come from the original.",
+    "Started in Peel without data: its own error window, since its folder does not exist."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "mars3ds",
+      "version": "v1.0.0",
+      "sha256": "00fb87d97ecb866a99902740ab67e38e05f81d74295e0c3774eb62b90b0a335b",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Moved, jumped between platforms, shot, scored, lost a life and started again."
+    }
+  ]
+}

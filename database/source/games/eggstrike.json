@@ -1,0 +1,51 @@
+{
+  "id": "eggstrike",
+  "universal_db": null,
+  "title": "EggStrike 3DS",
+  "developer": "Prevolve",
+  "category": "shooter",
+  "install_name": "EggStrike3DS.3dsx",
+  "page": "https://github.com/PrevolveCodes/EggStrike3DS",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/PrevolveCodes/EggStrike3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "ac49d2934be8825676d6a9e0c79ba52fab7b135e1b8b76eabf78f44e7625039e"
+  },
+  "description": {
+    "en": "A first-person shooter between armed eggs, with seven maps, six modes and computer players.",
+    "ko": "총을 든 달걀끼리 싸우는 1인칭 슈팅입니다. 맵 7개와 모드 6개가 있고 컴퓨터와 겨룹니다.",
+    "zh-cn": "持枪鸡蛋之间的第一人称射击，有七张地图、六种模式和电脑对手。",
+    "zh-hant": "持槍雞蛋之間的第一人稱射擊，有七張地圖、六種模式和電腦對手。"
+  },
+  "controls": "Circle Pad: move, touch drag: look, R: fire, L: aim, A: jump, B: reload",
+  "players": "1",
+  "extra_data": false,
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/EggStrike3DS/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/eggstrike-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/eggstrike-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.0.0",
+    "released": "2026-11-25",
+    "url": "https://github.com/PrevolveCodes/EggStrike3DS/releases/download/v1.0.0/EggStrike3DS.3dsx",
+    "size": 464876,
+    "sha256": "004d67c2cbf6c98c32be59d507b6e4cc505a8c88e7e1e87e6fda01de75ec086b",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Models, maps and sounds are made in code. The idea follows a browser game; names, maps and models are its own."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "xash3ds",
+  "universal_db": "xash3ds",
+  "title": "Xash3DS",
+  "developer": "MasterFeizz",
+  "category": "shooter",
+  "install_name": "Xash3DS.3dsx",
+  "page": "https://github.com/masterfeizz/Xash3DS",
+  "license": {
+    "spdx": "GPL-3.0-only",
+    "url": "https://github.com/masterfeizz/Xash3DS/blob/HEAD/COPYING",
+    "reviewed": "2026-12-19",
+    "sha256": "d0495053051967ebe76fb1facd287d79d1ed800da1be75cf501a556bc39a0472"
+  },
+  "description": {
+    "en": "An engine that runs Half-Life. An early version with known problems.",
+    "ko": "Half-Life를 실행하는 엔진입니다. 초기 버전이라 알려진 문제가 있습니다.",
+    "zh-cn": "可运行 Half-Life 的引擎。早期版本，存在已知问题。",
+    "zh-hant": "可執行 Half-Life 的引擎。早期版本，存在已知問題。"
+  },
+  "controls": "Circle Pad: move, R: fire, B: jump, Y: use, ZR: reload",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Half-Life (PC)",
+    "files": "valve/, extras.pak",
+    "folder": "peel/save/Azahar/sdmc/xash3d",
+    "setup": {
+      "en": "Copy the whole valve folder. Put extras.pak from the Xash3D project inside it.",
+      "ko": "valve 폴더를 통째로 복사하고, Xash3D 프로젝트의 extras.pak을 그 안에 넣으세요.",
+      "zh-cn": "复制整个 valve 文件夹，并将 Xash3D 项目的 extras.pak 放入其中。",
+      "zh-hant": "複製整個 valve 資料夾，並將 Xash3D 專案的 extras.pak 放入其中。"
+    }
+  },
+  "writes": [
+    "sdmc:/xash3d/valve/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/xash3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/xash3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v0.2",
+    "released": "2019-09-14",
+    "url": "https://github.com/masterfeizz/Xash3DS/releases/download/v0.2/Xash3DS.3dsx",
+    "size": 2967756,
+    "sha256": "994ee8f6acfbdfacdf6daff263efca9b051ffc94344c0409d735fc0d276f8ab6",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The release also hosts uplink_data.zip with Half-Life demo data: never link to it.",
+    "Started in Peel without data: black screen, nothing that tells a missing file from a crash."
+  ]
+}

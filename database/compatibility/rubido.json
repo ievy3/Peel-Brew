@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "rubido",
+      "version": "v1.1",
+      "sha256": "0e071b247442130d80a550e5e6e9ef4b4e273b4efbed6c38cde22d3b0500edbd",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Started the easiest board and made a jump: 44 pegs became 43. The board was not finished. 60 FPS."
+    }
+  ]
+}

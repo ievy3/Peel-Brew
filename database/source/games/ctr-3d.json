@@ -1,0 +1,61 @@
+{
+  "id": "ctr-3d",
+  "universal_db": "ctr-3d",
+  "title": "CTR-3D",
+  "developer": "zando95",
+  "category": "racing",
+  "install_name": "CTR-3D.3dsx",
+  "page": "https://github.com/zando95/CTR-3D",
+  "license": {
+    "spdx": "GPL-3.0-only",
+    "url": "https://github.com/zando95/CTR-3D/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "description": {
+    "en": "A beta port of Crash Team Racing. Made for the New 3DS.",
+    "ko": "Crash Team Racing의 베타 이식판입니다. New 3DS용입니다.",
+    "zh-cn": "Crash Team Racing 的测试版移植，面向 New 3DS。",
+    "zh-hant": "Crash Team Racing 的測試版移植，面向 New 3DS。"
+  },
+  "controls": "A: use weapon, B: accelerate, Y: brake, L/R: hop and slide",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Crash Team Racing (PS1, USA)",
+    "files": "ctr-u.bin",
+    "folder": "peel/save/Azahar/sdmc/3ds/ctr_native/assets",
+    "setup": {
+      "en": "A raw disc image (BIN) of the USA disc, renamed to ctr-u.bin.",
+      "ko": "미국판 디스크의 BIN 이미지를 ctr-u.bin으로 이름을 바꿔 넣으세요.",
+      "zh-cn": "美版光盘的 BIN 镜像，重命名为 ctr-u.bin。",
+      "zh-hant": "美版光碟的 BIN 映像，重新命名為 ctr-u.bin。"
+    }
+  },
+  "writes": [
+    "sdmc:/3ds/ctr_native/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/ctr-3d-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/ctr-3d-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "beta-1.1",
+    "released": "2026-11-17",
+    "url": "https://github.com/zando95/CTR-3D/releases/download/beta-1.1/ctr_native-beta-1.1.3dsx",
+    "size": 4452244,
+    "sha256": "b7775567ecbcaa142b26e54237601cbd6d3e835114f26ff754d56ed0222fefd1",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Started in Peel without data: says ctr-u.bin is missing."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "cro-mag-rally",
+      "version": "v1.1.0",
+      "sha256": "ac46e25e1ab15baafa7ca5dbf427836b9aa638b0ee4ab6b73b9303cf0cf01a3f",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Chose driver and car, started a practice race on the desert track, drove, steered and picked up a weapon at 60 FPS. The race was not finished."
+    }
+  ]
+}

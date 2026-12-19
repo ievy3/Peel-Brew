@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "mazethingie",
+      "version": "v1.1",
+      "sha256": "0573b82e390c6f772a875d6a327edf4daef29f740632305aec961665905273dc",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Walked a 30 by 30 maze from start to exit and saw the message for solving it, at 60 FPS."
+    }
+  ]
+}

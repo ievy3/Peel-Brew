@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "bugdom",
+      "version": "v1.0.0",
+      "sha256": "079bad458f09b83bd98de9b66f24ecb28aedbc5842dff3fee2a9a0fb2f2ff7a9",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Started a new game, walked, jumped, rolled up and kicked in the first level at 60 FPS. The level was not finished."
+    }
+  ]
+}

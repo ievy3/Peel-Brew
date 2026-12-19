@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "id": "freeciv3ds",
+      "version": "v0.2.0",
+      "sha256": "e428d337b8930e51c566cb17ac8da20d3e3afa6f619b87b19a8db2fc1a78d770",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {
+        "en": "Creating a world takes about 25 seconds.",
+        "ko": "새 세계를 만드는 데 25초쯤 걸립니다.",
+        "zh-cn": "生成世界约需 25 秒。",
+        "zh-hant": "生成世界約需 25 秒。"
+      },
+      "grade": "playable",
+      "played": "Started a new world, moved explorer, workers and settlers, founded a city, opened city and research screens, ended several turns."
+    }
+  ]
+}

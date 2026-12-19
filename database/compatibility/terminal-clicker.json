@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "terminal-clicker",
+      "version": "v1.1-fsrelease",
+      "sha256": "979c368ee0221a770be6414a612c04421134e387f43f73123274c09ea400fd46",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Earned money with A and bought the first upgrade."
+    }
+  ]
+}

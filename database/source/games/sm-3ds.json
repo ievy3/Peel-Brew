@@ -1,0 +1,59 @@
+{
+  "id": "sm-3ds",
+  "universal_db": null,
+  "title": "sm-3ds",
+  "developer": "tinaut1986",
+  "category": "adventure",
+  "install_name": "sm-3ds.3dsx",
+  "page": "https://github.com/tinaut1986/sm-3ds",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/tinaut1986/sm-3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "a66ccc882a3193f516f75b08806891b1f40f377b575e3315b1e5e4c6731bbb72"
+  },
+  "description": {
+    "en": "A port of Super Metroid that uses both screens.",
+    "ko": "두 화면을 모두 쓰는 Super Metroid 이식판입니다.",
+    "zh-cn": "使用双屏的 Super Metroid 移植版。",
+    "zh-hant": "使用雙螢幕的 Super Metroid 移植版。"
+  },
+  "controls": "D-pad: move, A: jump, B: run, X: fire, L/R: aim",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Super Metroid (SNES, Japan/USA)",
+    "files": "*.sfc",
+    "folder": "peel/save/Azahar/sdmc/3ds/Super Metroid 3DS",
+    "setup": {}
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/Super Metroid 3DS/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/sm-3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/sm-3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.0.11",
+    "released": "2026-12-08",
+    "url": "https://github.com/tinaut1986/sm-3ds/releases/download/v1.0.11/sm-3ds.3dsx",
+    "size": 3907916,
+    "sha256": "9e3e4c53a14509798939c7517892ddca3e41b7f16237cf0dd736eb14c05c1841",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Holds a 3-second unlock sound of unknown origin.",
+    "Its own updater can replace the file; the store then shows it as modified.",
+    "Started in Peel without data: says where to put the ROM."
+  ]
+}

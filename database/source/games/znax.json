@@ -1,0 +1,51 @@
+{
+  "id": "znax",
+  "universal_db": null,
+  "title": "Znax",
+  "developer": "Willems Davy",
+  "category": "puzzle",
+  "install_name": "Znax.3dsx",
+  "page": "https://github.com/joyrider3774/znax_embedded",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/joyrider3774/znax_embedded/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "6c279f483cd1c6494d8ffe0ced2f1b00b6b61ebcf99cbd4045620af1be965022"
+  },
+  "description": {
+    "en": "Pick four blocks of one colour as corners to clear the rectangle between them before time runs out.",
+    "ko": "같은 색 블록 네 개를 모서리로 골라 그 안을 지우는 퍼즐입니다. 시간 제한이 있습니다.",
+    "zh-cn": "选四个同色方块作为四角，在时间用完之前清除其中的区域。",
+    "zh-hant": "選四個同色方塊作為四角，在時間用完之前清除其中的區域。"
+  },
+  "controls": "D-pad: move, A: choose, B: back",
+  "players": "1",
+  "extra_data": false,
+  "writes": [
+    "sdmc:/3ds/Znax_v1.0/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/znax-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/znax-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.1",
+    "released": "2026-12-11",
+    "url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.1/3DS_Znax.3dsx",
+    "size": 253796,
+    "sha256": "5a2e4a79134291f6d69bdf7657629ac33b0b29c52df2a29a9b548804bf98da05",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Remake of a free Flash game by Nick Kouvaris, credited in the README.",
+    "Graphics by the developer, tones made in code."
+  ]
+}

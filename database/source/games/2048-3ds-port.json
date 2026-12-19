@@ -1,0 +1,49 @@
+{
+  "id": "2048-3ds-port",
+  "universal_db": "2048---3ds-port",
+  "title": "2048 3DS Port",
+  "developer": "Carlos '0rientd' Henrique",
+  "category": "puzzle",
+  "install_name": "2048 3DS Port.3dsx",
+  "page": "https://github.com/0rientd/2048-port-3ds",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/0rientd/2048-port-3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "c919fc2516a394246a0676292f30c2a42a3a7da68de71aa57a4c5a382f0765cf"
+  },
+  "description": {
+    "en": "Slide the tiles and merge equal numbers until you reach 2048.",
+    "ko": "타일을 밀어 같은 숫자를 합치며 2048을 만드는 퍼즐입니다.",
+    "zh-cn": "滑动方块，合并相同数字，直到拼出 2048。",
+    "zh-hant": "滑動方塊，合併相同數字，直到拼出 2048。"
+  },
+  "controls": "D-pad",
+  "players": "1",
+  "extra_data": false,
+  "writes": [],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/0rientd/2048-port-3ds/2df0e517a8bcd5b7e43daf3f50c36db9c569c67e/2048-3ds-port-icon.png",
+      "license": "MIT",
+      "basis": "file in the licensed source repository",
+      "sha256": "203c2974c8a1778c0f76164d3e5976b77d4f7fc96c6ce9b942f40721f6e8d117"
+    },
+    "screenshot": {
+      "file": "images/2048-3ds-port-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.1.1",
+    "released": "2026-03-19",
+    "url": "https://github.com/0rientd/2048-port-3ds/releases/download/v1.1.1/2048-port-3ds.3dsx",
+    "size": 136500,
+    "sha256": "fba1c58729e08699bb364be77055077dd28b832f5c971036e1609cc500f6dfc0",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Port of mevdschee/2048.c (MIT)."
+  ]
+}

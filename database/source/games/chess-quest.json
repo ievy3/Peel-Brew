@@ -1,0 +1,52 @@
+{
+  "id": "chess-quest",
+  "universal_db": null,
+  "title": "Chess Quest 3DS",
+  "developer": "LunaSkyx",
+  "category": "board",
+  "install_name": "Chess Quest 3DS.3dsx",
+  "page": "https://github.com/LunaSkyx/ChessQuest3ds",
+  "license": {
+    "spdx": "GPL-3.0-or-later",
+    "url": "https://github.com/LunaSkyx/ChessQuest3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "description": {
+    "en": "Chess against 12 computer opponents, with training. Online play is optional.",
+    "ko": "컴퓨터 상대 12명과 두는 체스입니다. 연습 기능도 있습니다. 온라인 대국은 선택입니다.",
+    "zh-cn": "与 12 个电脑对手下国际象棋，并有训练功能。在线对局为可选。",
+    "zh-hant": "與 12 個電腦對手下西洋棋，並有訓練功能。線上對局為可選。"
+  },
+  "controls": "Touch: move pieces, X: flip board, L/R: step through moves, START: menu",
+  "players": "1",
+  "extra_data": false,
+  "sound": true,
+  "writes": [
+    "sdmc:/lichess3ds/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/chess-quest-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/chess-quest-play.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v0.9.1",
+    "released": "2026-11-23",
+    "url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.3dsx",
+    "size": 2294764,
+    "sha256": "fb34dd0023c04fbde9a95df4f60482a74a28397a60bea84c068c5450486fe58b",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Piece sets, fonts and icons under their own free licences.",
+    "Asks api.github.com once a day for a newer version; can be turned off in its settings."
+  ]
+}

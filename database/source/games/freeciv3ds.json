@@ -1,0 +1,49 @@
+{
+  "id": "freeciv3ds",
+  "universal_db": "freeciv3ds",
+  "title": "Freeciv 3DS",
+  "developer": "xPsycho999",
+  "category": "strategy",
+  "install_name": "Freeciv 3DS.3dsx",
+  "page": "https://github.com/xPsycho999/freeciv3ds",
+  "license": {
+    "spdx": "GPL-2.0-or-later",
+    "url": "https://github.com/xPsycho999/freeciv3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "df84246204e3c54cd24aebbc23714235f5fc41d754d53b65444a2afbf070130f"
+  },
+  "description": {
+    "en": "Found cities, research technology and deal with rival nations in this port of the open-source strategy game Freeciv.",
+    "ko": "도시를 세우고 기술을 연구하며 다른 문명과 겨루는 오픈소스 전략 게임 Freeciv의 이식판입니다.",
+    "zh-cn": "开源策略游戏 Freeciv 的移植版：建立城市、研究科技，与其他文明竞争。",
+    "zh-hant": "開源策略遊戲 Freeciv 的移植版：建立城市、研究科技，與其他文明競爭。"
+  },
+  "controls": "Touch + D-pad, A: end turn",
+  "players": "1",
+  "extra_data": false,
+  "writes": [],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/xPsycho999/freeciv3ds/1b65af4e952daaad241fc08a55dd4fee307456bc/icons/icon.png",
+      "license": "GPL-2.0-or-later",
+      "basis": "file in the licensed source repository",
+      "sha256": "adc6ed0bc277da8d6b5896eab9a7b50ac6fe8956d2da60518d73cecd8b2cf4c8"
+    },
+    "screenshot": {
+      "file": "images/freeciv3ds-play.png",
+      "license": "GPL-2.0-or-later",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v0.2.0",
+    "released": "2026-07-15",
+    "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.2.0/3ds_port.3dsx",
+    "size": 10317124,
+    "sha256": "e428d337b8930e51c566cb17ac8da20d3e3afa6f619b87b19a8db2fc1a78d770",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Developed for New 3DS. Universal-DB marks it as LLM-assisted."
+  ]
+}

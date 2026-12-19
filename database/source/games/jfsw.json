@@ -1,0 +1,57 @@
+{
+  "id": "jfsw",
+  "universal_db": null,
+  "title": "JFShadowWarrior",
+  "developer": "MrHuu",
+  "category": "shooter",
+  "install_name": "JFShadowWarrior.3dsx",
+  "page": "https://github.com/MrHuu/jfsw-3ds",
+  "license": {
+    "spdx": "GPL-2.0-or-later",
+    "url": "https://github.com/MrHuu/jfsw-3ds/blob/HEAD/GPL.TXT",
+    "reviewed": "2026-12-19",
+    "sha256": "70402dc11b4b91b2e2b4821592ff9cb31ff2f4c6f3dedae15efde5395c7ee170"
+  },
+  "description": {
+    "en": "An engine for the 1997 shooter Shadow Warrior. Violent.",
+    "ko": "1997년 슈팅 게임 Shadow Warrior의 엔진입니다. 폭력적입니다.",
+    "zh-cn": "1997 年射击游戏 Shadow Warrior 的引擎，内容暴力。",
+    "zh-hant": "1997 年射擊遊戲 Shadow Warrior 的引擎，內容暴力。"
+  },
+  "controls": "Circle Pad: move, A/R: fire, X: jump, Y: open, B: crouch",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Shadow Warrior (PC, 1997)",
+    "files": "sw.grp",
+    "folder": "peel/save/Azahar/sdmc/3ds/jfsw",
+    "setup": {}
+  },
+  "writes": [
+    "sdmc:/3ds/jfsw/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/jfsw-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/jfsw-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v0.0.3",
+    "released": "2021-09-05",
+    "url": "https://github.com/MrHuu/jfsw-3ds/releases/download/v0.0.3/jfsw.3dsx",
+    "size": 1424108,
+    "sha256": "bfd5b0b3fc672e8dd0e5dd09c5ca5a60d39ef101b6b122859b9ace1fdd6f9bf9",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Engine parts are under the Build licence, free distribution only.",
+    "Started in Peel without data: black screen, nothing that tells a missing file from a crash."
+  ]
+}

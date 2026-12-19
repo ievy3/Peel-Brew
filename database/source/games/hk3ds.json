@@ -1,0 +1,64 @@
+{
+  "id": "hk3ds",
+  "universal_db": null,
+  "title": "HK3DS",
+  "developer": "silviognotti",
+  "category": "adventure",
+  "install_name": "HK3DS.3dsx",
+  "page": "https://github.com/silviognotti/HK3DS",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/silviognotti/HK3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "932b7d4bb9e791c55235eb67b6bd90ec89d4d9588096c5dd24c61ab1ba20abf7"
+  },
+  "description": {
+    "en": "An unofficial port of Hollow Knight with its own engine.",
+    "ko": "자체 엔진으로 만든 Hollow Knight의 비공식 이식판입니다.",
+    "zh-cn": "使用自制引擎的 Hollow Knight 非官方移植版。",
+    "zh-hant": "使用自製引擎的 Hollow Knight 非官方移植版。"
+  },
+  "controls": "Circle Pad: move, B: jump, Y: nail, A: focus, R: dash, START: pause",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Hollow Knight (PC, Steam or GOG)",
+    "files": "hk3ds_std.romfs",
+    "folder": "peel/save/Azahar/sdmc/3ds/hk3ds",
+    "setup": {
+      "en": "Make the file on a PC with HK3DS Setup. It takes hours and 25 GB.",
+      "ko": "PC에서 HK3DS Setup으로 만드세요. 몇 시간과 25GB가 필요합니다.",
+      "zh-cn": "请在电脑上用 HK3DS Setup 生成，需要数小时和 25 GB 空间。",
+      "zh-hant": "請在電腦上用 HK3DS Setup 產生，需要數小時和 25 GB 空間。"
+    }
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/hk3ds/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/hk3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/hk3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.2.5",
+    "released": "2026-12-18",
+    "url": "https://github.com/silviognotti/HK3DS/releases/download/v1.2.5/hk3ds.3dsx",
+    "size": 1157528,
+    "sha256": "e849dbeac1390530254763143fd049a07bb4dffd6a89375298d089af2045784a",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The game is still sold and its maker is not involved; remove the entry if they object.",
+    "The setup tool always uses the newest release, so the data can be newer than this version.",
+    "Started in Peel without data: says which file is missing."
+  ]
+}

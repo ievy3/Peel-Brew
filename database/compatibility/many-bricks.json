@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "many-bricks",
+      "version": "v1.1.1",
+      "sha256": "c745c6accaa000ed3fc23eef314dad4d4747649d8c77f1ca18d1277acd19caad",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Started stage 1, moved the paddle, launched the ball and hit a brick at 60 FPS. The stage was not cleared."
+    }
+  ]
+}

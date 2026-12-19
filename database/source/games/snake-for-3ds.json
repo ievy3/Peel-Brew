@@ -1,0 +1,47 @@
+{
+  "id": "snake-for-3ds",
+  "universal_db": "snake-for-3ds",
+  "title": "Snake for 3DS",
+  "developer": "Zachary-Rude",
+  "category": "arcade",
+  "install_name": "Snake for 3DS.3dsx",
+  "page": "https://github.com/Zachary-Rude/Snake-for-3DS",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/Zachary-Rude/Snake-for-3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "d3edeed4fe0d637b7404d86dc92270b9227c1a7a073d517864871df485b9c362"
+  },
+  "description": {
+    "en": "Classic snake. Eat, grow longer and avoid running into yourself. It speeds up as your score rises.",
+    "ko": "먹이를 먹고 길어지면서 자기 몸을 피하는 고전 뱀 게임입니다. 점수가 오르면 점점 빨라집니다.",
+    "zh-cn": "经典贪吃蛇：吃食物变长，避免撞到自己。得分越高速度越快。",
+    "zh-hant": "經典貪食蛇：吃食物變長，避免撞到自己。得分越高速度越快。"
+  },
+  "controls": "D-pad",
+  "players": "1",
+  "extra_data": false,
+  "writes": [],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/Zachary-Rude/Snake-for-3DS/f7c2f5f854fa40a83aa41c5f14c200170c189c38/icon.png",
+      "license": "MIT",
+      "basis": "file in the licensed source repository",
+      "sha256": "b7b54550a30e64f0efc6266e8ca03612b32c25230e9c63a7055dcb02db48dccb"
+    },
+    "screenshot": {
+      "file": "images/snake-for-3ds-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.3",
+    "released": "2023-10-11",
+    "url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/download/v1.3/snake.3dsx",
+    "size": 148172,
+    "sha256": "3b5347f3b7f2a49bf3a622b06d0b9ab1f02ff5e24409861c81e6c5ddbddb0abf",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": []
+}

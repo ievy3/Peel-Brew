@@ -1,0 +1,50 @@
+{
+  "id": "pet-the-cat",
+  "universal_db": null,
+  "title": "Pet the cat!",
+  "developer": "Tom Olivier",
+  "category": "idle",
+  "install_name": "Pet the cat.3dsx",
+  "page": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui/blob/HEAD/LICENSE.md",
+    "reviewed": "2026-12-19",
+    "sha256": "ab6568558ef69af9656850002a3128a6ac546aab64a9d338603c2024a0fd0183"
+  },
+  "description": {
+    "en": "A small text clicker. Pet cats, then buy multipliers and petting machines.",
+    "ko": "글자로만 된 작은 클리커 게임입니다. 고양이를 쓰다듬어 모은 수로 배수와 자동 기계를 사세요.",
+    "zh-cn": "小型文字点击游戏。抚摸猫咪，再购买倍率和自动抚摸机。",
+    "zh-hant": "小型文字點擊遊戲。撫摸貓咪，再購買倍率和自動撫摸機。"
+  },
+  "controls": "A: pet, B: buy multiplier, X: buy machine, START: save and quit",
+  "players": "1",
+  "extra_data": false,
+  "writes": [
+    "pet_the_cat.save.toml in the current folder"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/pet-the-cat-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/pet-the-cat-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v0.3.0",
+    "released": "2024-03-12",
+    "url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui/releases/download/v0.3.0/pet_the_cat_3ds_tui.3dsx",
+    "size": 881960,
+    "sha256": "d6a0449d91c0ae558a4e3e149597b7457dcb2c27a3aac23b8a702cb1d41db629",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Text only; no art, music or sound."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "z3r-3ds",
+  "universal_db": null,
+  "title": "Z3R-3DS",
+  "developer": "ProbablyRohan",
+  "category": "adventure",
+  "install_name": "Z3R-3DS.3dsx",
+  "page": "https://github.com/ProbablyRohan/Z3R-3ds",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/ProbablyRohan/Z3R-3ds/blob/HEAD/LICENSE.txt",
+    "reviewed": "2026-12-19",
+    "sha256": "78b243fa858f4bcb49f8ccca14fec262f62fcee4e44a1ce7565840bdb4ca2217"
+  },
+  "description": {
+    "en": "A port of A Link to the Past. An early version.",
+    "ko": "A Link to the Past의 이식판입니다. 초기 버전입니다.",
+    "zh-cn": "A Link to the Past 的移植版，尚处早期。",
+    "zh-hant": "A Link to the Past 的移植版，尚處早期。"
+  },
+  "controls": "D-pad: move, A/B/X/Y and L/R as on the SNES",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Zelda: A Link to the Past (SNES, USA)",
+    "files": "zelda3_assets.dat, zelda3.ini",
+    "folder": "peel/save/Azahar/sdmc/3ds/zelda3",
+    "setup": {
+      "en": "Make zelda3_assets.dat from your ROM on a PC with the project's tool.",
+      "ko": "프로젝트의 도구로 PC에서 롬을 변환해 zelda3_assets.dat를 만드세요.",
+      "zh-cn": "请在电脑上用项目工具从 ROM 生成 zelda3_assets.dat。",
+      "zh-hant": "請在電腦上用專案工具從 ROM 產生 zelda3_assets.dat。"
+    }
+  },
+  "writes": [
+    "sdmc:/3ds/zelda3/saves/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/z3r-3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/z3r-3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v0.2.4",
+    "released": "2026-07-19",
+    "url": "https://github.com/ProbablyRohan/Z3R-3ds/releases/download/v0.2.4/zelda3.3dsx",
+    "size": 2536756,
+    "sha256": "b2ef4a328e345055bb392e095b057928a40743ede9427f3e79e11d845a3c697b",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The icon inside the file is the game logo.",
+    "Started in Peel without data: black screen, nothing that tells a missing file from a crash."
+  ]
+}

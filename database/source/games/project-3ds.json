@@ -1,0 +1,63 @@
+{
+  "id": "project-3ds",
+  "universal_db": null,
+  "title": "Project 3DS",
+  "developer": "j-v, Hydr8gon",
+  "category": "arcade",
+  "install_name": "Project 3DS.3dsx",
+  "page": "https://github.com/j-v/Project-3DS",
+  "license": {
+    "spdx": "GPL-3.0-or-later",
+    "url": "https://github.com/j-v/Project-3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "description": {
+    "en": "A rhythm game that plays the songs of Project DIVA.",
+    "ko": "Project DIVA의 노래를 연주하는 리듬 게임입니다.",
+    "zh-cn": "播放 Project DIVA 歌曲的节奏游戏。",
+    "zh-hant": "播放 Project DIVA 歌曲的節奏遊戲。"
+  },
+  "controls": "A/B/X/Y or D-pad: notes, L/R: slides, START: pause",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Project DIVA Future Tone or Mega Mix",
+    "files": "dsc/*.dsc, ogg/*.ogg, db/*_db.txt",
+    "folder": "peel/save/Azahar/sdmc/project-ds",
+    "setup": {
+      "en": "Extract the charts and songs from your copy on a PC.",
+      "ko": "PC에서 가지고 있는 게임의 채보와 노래를 추출하세요.",
+      "zh-cn": "请在电脑上从自己的游戏中提取谱面和歌曲。",
+      "zh-hant": "請在電腦上從自己的遊戲中擷取譜面和歌曲。"
+    }
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/project-ds/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/project-3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/project-3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v0.2.0",
+    "released": "2026-12-15",
+    "url": "https://github.com/j-v/Project-3DS/releases/download/v0.2.0/project-3ds-v0.2.0.3dsx",
+    "size": 908724,
+    "sha256": "06bb71771975de811e42f3ecc9ff13a8432d5f062e1ae5f0f65628527fa1d0e5",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Holds no songs, charts or lyrics. The icon is fan art.",
+    "Started in Peel without data: says where to put the charts."
+  ]
+}

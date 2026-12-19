@@ -1,0 +1,1917 @@
+{
+  "source": "https://db.universal-team.net/data/full.json",
+  "credit": "Data from Universal-DB by Universal-Team",
+  "project": "https://github.com/Universal-Team/db",
+  "license": "GPL-3.0",
+  "fetched": "2026-12-19T05:59:14Z",
+  "sha256": "4c15726e8d003b040a0ed79f5d24afe637e29f2cfd1cd0e96445b8e5edcf56c6",
+  "apps": [
+    {
+      "slug": "-hackez-i",
+      "title": ".hack//ez-i",
+      "author": "Twilight Games Studio",
+      "version": "1.0.4",
+      "updated": "2025-11-16T00:48:25Z",
+      "created": "2025-11-15T16:20:25Z",
+      "description": "Kite, a beginner in 'The World', is playing with his real-life friend Orca when they are attacked by a monster chasing a secretive girl, Aura. Orca's death from the monster's attack puts him in a coma and now Kite must find Aura and bring his friend back!",
+      "categories": [
+        "game"
+      ],
+      "github": "CrackedPixel/hackezi-3ds",
+      "source": "https://github.com/CrackedPixel/hackezi-3ds",
+      "download_page": "https://github.com/CrackedPixel/hackezi-3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "hackezi.3dsx": {
+          "size": 1017416,
+          "url": "https://github.com/CrackedPixel/hackezi-3ds/releases/download/1.0.4/hackezi.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "2048---3ds-port",
+      "title": "2048 - 3DS Port",
+      "author": "Carlos '0rientd' Henrique",
+      "version": "v1.1.1",
+      "updated": "2026-03-19T21:43:32Z",
+      "created": "2026-02-27T22:12:54Z",
+      "description": "This is a 3DS version of the game 2048, originally created for Linux.",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "0rientd/2048-port-3ds",
+      "source": "https://github.com/0rientd/2048-port-3ds",
+      "download_page": "https://github.com/0rientd/2048-port-3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "2048-port-3ds.3dsx": {
+          "size": 136500,
+          "url": "https://github.com/0rientd/2048-port-3ds/releases/download/v1.1.1/2048-port-3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "3d-platformer",
+      "title": "3d-platformer",
+      "author": "Tikman",
+      "version": "1.0",
+      "updated": "2026-06-08T15:29:35Z",
+      "created": "2026-04-12T19:46:24Z",
+      "description": "a 2D platformer in a 3D world",
+      "categories": [
+        "game"
+      ],
+      "license": "zlib",
+      "license_name": "zlib License",
+      "github": "Tikman420/3d-platformer",
+      "source": "https://github.com/Tikman420/3d-platformer",
+      "download_page": "https://github.com/Tikman420/3d-platformer/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "3d-platformer.3dsx": {
+          "size": 511744,
+          "url": "https://github.com/Tikman420/3d-platformer/releases/download/1.0/3d-platformer.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "3deins",
+      "title": "3DEins",
+      "author": "Universal-Team",
+      "version": "v0.2.0",
+      "updated": "2020-06-20T15:33:33Z",
+      "created": "2019-11-18T16:59:30Z",
+      "description": "A Card game for Nintendo 3DS & DS(i)!",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "Universal-Team/3DEins",
+      "source": "https://github.com/Universal-Team/3DEins",
+      "download_page": "https://github.com/Universal-Team/3DEins/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "3DEins.3dsx": {
+          "size": 1482056,
+          "url": "https://github.com/Universal-Team/3DEins/releases/download/v0.2.0/3DEins.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "3delf",
+      "title": "3DElf",
+      "author": "StackZ",
+      "version": "v0.2.0",
+      "updated": "2020-10-07T20:51:16Z",
+      "created": "2020-10-03T20:29:35Z",
+      "description": "Ein \"Elfer raus!\" klon für den Nintendo 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "SuperSaiyajinStackZ/3DElf",
+      "source": "https://github.com/SuperSaiyajinStackZ/3DElf",
+      "download_page": "https://github.com/SuperSaiyajinStackZ/3DElf/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "3DElf.3dsx": {
+          "size": 501220,
+          "url": "https://github.com/SuperSaiyajinStackZ/3DElf/releases/download/v0.2.0/3DElf.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "3ds-sorting",
+      "title": "3DS Sorting",
+      "author": "Tobias",
+      "version": "v5.0",
+      "updated": "2023-06-24T15:44:37Z",
+      "created": "2022-07-23T18:26:29Z",
+      "description": "Visualisation of some sorting algorithms on the Nintendo 3DS",
+      "categories": [
+        "game"
+      ],
+      "github": "memeToasty/3ds_sorting",
+      "source": "https://github.com/memeToasty/3ds_sorting",
+      "download_page": "https://github.com/memeToasty/3ds_sorting/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "3ds_sorting.3dsx": {
+          "size": 277872,
+          "url": "https://github.com/memeToasty/3ds_sorting/releases/download/v5.0/3ds_sorting.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "3dvier",
+      "title": "3DVier",
+      "author": "Universal-Team",
+      "version": "v0.1.0",
+      "updated": "2020-05-17T17:30:53Z",
+      "created": "2020-05-05T03:10:20Z",
+      "description": "A Connect-Four clone for Nintendo 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "Universal-Team/3DVier",
+      "source": "https://github.com/Universal-Team/3DVier",
+      "download_page": "https://github.com/Universal-Team/3DVier/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "3DVier.3dsx": {
+          "size": 924748,
+          "url": "https://github.com/Universal-Team/3DVier/releases/download/v0.1.0/3DVier.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "3dzwei",
+      "title": "3DZwei",
+      "author": "Universal-Team",
+      "version": "v0.2.0",
+      "updated": "2020-07-26T19:27:23Z",
+      "created": "2020-06-22T08:12:23Z",
+      "description": "A memory cardgame clone for Nintendo 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "SuperSaiyajinStackZ/3DZwei",
+      "source": "https://github.com/Universal-Team/3DZwei",
+      "download_page": "https://github.com/SuperSaiyajinStackZ/3DZwei/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "3DZwei.3dsx": {
+          "size": 1185672,
+          "url": "https://github.com/Universal-Team/3DZwei/releases/download/v0.2.0/3DZwei.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "bad3dsgame",
+      "title": "Bad3DSGame",
+      "author": "Phin Beresford",
+      "version": "v0.2.0",
+      "updated": "2026-08-28T23:19:18Z",
+      "created": "2026-08-08T19:51:47Z",
+      "description": "A bad demake/port of a bad \"3ds\" game about squares and grappling. You are square, and you have grapple. Use the grappling gun to swing around and score points.",
+      "categories": [
+        "game"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "github": "Cracko298/Bad3DSGame",
+      "source": "https://github.com/Cracko298/Bad3DSGame",
+      "download_page": "https://github.com/Cracko298/Bad3DSGame/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "Bad3DSGame.3dsx": {
+          "size": 2286740,
+          "url": "https://github.com/Cracko298/Bad3DSGame/releases/download/v0.2.0/Bad3DSGame.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "balatro3ds",
+      "title": "Balatro3DS",
+      "author": "Gazpacho",
+      "version": "v2.0.8-base",
+      "updated": "2026-12-06T00:15:10Z",
+      "created": "2026-03-15T00:40:50Z",
+      "description": "A fanmade Balatro clone for the 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "idkhan/Balatro3DS",
+      "source": "https://github.com/idkhan/Balatro3DS",
+      "download_page": "https://github.com/idkhan/Balatro3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Balatro3DS.3dsx": {
+          "size": 17980726,
+          "url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "ballcopter",
+      "title": "Ballcopter!",
+      "author": "!mp!sh",
+      "version": "release",
+      "updated": "2025-06-20T20:44:22Z",
+      "created": "2025-06-20T15:09:06Z",
+      "description": "Like Flappy Bird, but in GLORIOUS 3D",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "impi5h/Ballcopter3DS",
+      "source": "https://github.com/impi5h/Ballcopter3DS",
+      "download_page": "https://github.com/impi5h/Ballcopter3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Ballcopter.3dsx": {
+          "size": 4633525,
+          "url": "https://github.com/impi5h/Ballcopter3DS/releases/download/release/Ballcopter.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "banjo-recompiled-3d",
+      "title": "Banjo: Recompiled 3D",
+      "author": "oneup03",
+      "version": "rolling",
+      "updated": "2026-12-14T22:11:33Z",
+      "created": "2026-05-09T21:13:24Z",
+      "description": "3DS Port of Banjo-Kazooie made using rt64-3ds",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "oneup03/BanjoRecomp3D",
+      "source": "https://github.com/oneup03/BanjoRecomp3D",
+      "download_page": "https://github.com/oneup03/BanjoRecomp3D/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "BanjoRecomp.3dsx": {
+          "size": 11843788,
+          "url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecomp.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "banjo-tooie-3d",
+      "title": "Banjo Tooie 3D",
+      "author": "oneup03",
+      "version": "rolling",
+      "updated": "2026-12-14T22:48:47Z",
+      "created": "2026-11-25T23:34:18Z",
+      "description": "3DS Port of Banjo-Tooie made using rt64-3ds",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "oneup03/Tooie3D",
+      "source": "https://github.com/oneup03/Tooie3D",
+      "download_page": "https://github.com/oneup03/Tooie3D/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "Tooie3D.3dsx": {
+          "size": 11531604,
+          "url": "https://github.com/oneup03/Tooie3D/releases/download/rolling/Tooie3D.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "bart-bash",
+      "title": "Bart Bash",
+      "author": "JereM",
+      "version": "1.67",
+      "updated": "2025-11-14T17:01:12Z",
+      "created": "2025-06-28T14:00:42Z",
+      "description": "Demake of the game Bart Bash for the 3ds.",
+      "categories": [
+        "game"
+      ],
+      "github": "Jermurder/BartBash3ds",
+      "source": "https://github.com/Jermurder/BartBash3ds",
+      "download_page": "https://github.com/Jermurder/BartBash3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "bartbash.3dsx": {
+          "size": 16376968,
+          "url": "https://github.com/Jermurder/BartBash3ds/releases/download/1.67/bartbash.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "block-blast-3ds",
+      "title": "Block Blast 3DS",
+      "author": "TheFilip",
+      "version": "V1.3",
+      "updated": "2026-07-27T13:18:04Z",
+      "created": "2026-07-27T11:13:06Z",
+      "description": "Block Blast on the Nintendo 3DS: a free homebrew game for Old and New 3DS and 2DS. Install the CIA by QR code in FBI, or run the 3DSX from the Homebrew Launcher.",
+      "categories": [
+        "game"
+      ],
+      "license": "zlib",
+      "license_name": "zlib License",
+      "github": "TheFilipcom4607/BlockBlast-3DS",
+      "source": "https://github.com/TheFilipcom4607/BlockBlast-3DS",
+      "download_page": "https://github.com/TheFilipcom4607/BlockBlast-3DS/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "blockblast.3dsx": {
+          "size": 219124,
+          "url": "https://github.com/TheFilipcom4607/BlockBlast-3DS/releases/download/V1.3/blockblast.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "bugdom",
+      "title": "Bugdom",
+      "author": "Carl Hewett",
+      "version": "v1.0.0",
+      "updated": "2025-01-25T19:10:05Z",
+      "created": "2022-12-23T03:45:08Z",
+      "description": "🐛 Pangea Software's Bugdom for modern systems",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "fordcars/Bugdom",
+      "source": "https://github.com/carrotcreamsoup/Bugdom",
+      "download_page": "https://github.com/fordcars/Bugdom/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Bugdom.3dsx": {
+          "size": 37538584,
+          "url": "https://github.com/carrotcreamsoup/Bugdom/releases/download/v1.0.0/Bugdom.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "bullets",
+      "title": "Bullets",
+      "author": "Sethamphetamine",
+      "created": "2024-05-11T03:30:11Z",
+      "description": "Dodge and weave!",
+      "categories": [
+        "game"
+      ],
+      "github": "1Setherson1/Bullets",
+      "source": "https://github.com/1Setherson1/Bullets",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Bullets.3dsx": {
+          "size": 122164,
+          "url": "https://raw.githubusercontent.com/1Setherson1/Bullets/main/Bullets/Bullets.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "cart-ridge",
+      "title": "cart ridge",
+      "author": "bigtuna824",
+      "version": "v1.0.1",
+      "updated": "2026-08-16T04:09:26Z",
+      "created": "2026-08-06T04:47:17Z",
+      "description": "fps homebrew game involving hardware components in reloading. coded by a robot, everything else by an artist.",
+      "categories": [
+        "game"
+      ],
+      "github": "bigtuna824/cart-ridge",
+      "source": "https://github.com/bigtuna824/cart-ridge",
+      "download_page": "https://github.com/bigtuna824/cart-ridge/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "cart-ridge.3dsx": {
+          "size": 21357788,
+          "url": "https://github.com/bigtuna824/cart-ridge/releases/download/v1.0.1/cart-ridge.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "classicube",
+      "title": "ClassiCube",
+      "author": "UnknownShadow200",
+      "version": "1.4.0",
+      "updated": "2026-11-18T20:52:20Z",
+      "created": "2014-12-17T03:42:16Z",
+      "description": "Custom Minecraft Classic / ClassiCube client written in C  from scratch (formerly ClassicalSharp in C#)",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "ClassiCube/ClassiCube",
+      "source": "https://github.com/ClassiCube/ClassiCube",
+      "download_page": "https://www.classicube.net/download/3ds",
+      "llm_generation": "unknown",
+      "downloads": {
+        "ClassiCube-3ds.3dsx": {
+          "size": 783928,
+          "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "collab-doodle",
+      "title": "Collab Doodle",
+      "author": "Thomas Armstrong",
+      "version": "v1.6.2",
+      "updated": "2026-07-24T10:10:01Z",
+      "created": "2024-12-13T18:24:03Z",
+      "description": "Collab Doodle is a simple drawing application designed for the Nintendo 3DS platform. It allows users to create and manipulate graphical content using various brush sizes and colors with other people on a shared canvas!",
+      "categories": [
+        "game"
+      ],
+      "github": "ArmstrongThomas/Doodle",
+      "source": "https://github.com/ArmstrongThomas/Doodle",
+      "download_page": "https://github.com/ArmstrongThomas/Doodle/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "CollabDoodle-update.3dsx": {
+          "size": 830376,
+          "url": "https://github.com/ArmstrongThomas/Doodle/releases/download/v1.6.2/CollabDoodle-update.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "cosmic-drift",
+      "title": "Cosmic Drift",
+      "author": "lartodor",
+      "version": "v1.0.0",
+      "updated": "2026-05-13T12:22:45Z",
+      "created": "2026-05-13T12:17:46Z",
+      "description": "Arcade-style drifting space shooter for Nintendo 3DS",
+      "categories": [
+        "game"
+      ],
+      "github": "lartodor/CosmicDrift-for-the-Nintendo-3DS",
+      "source": "https://github.com/lartodor/CosmicDrift-for-the-Nintendo-3DS",
+      "download_page": "https://github.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "CosmicDrift.3dsx": {
+          "size": 171804,
+          "url": "https://github.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/releases/download/v1.0.0/CosmicDrift.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "craftus-reloaded",
+      "title": "Craftus Reloaded",
+      "author": "Kemal Afzal",
+      "version": "0.3",
+      "updated": "2020-11-18T00:15:43Z",
+      "created": "2017-08-11T14:40:48Z",
+      "description": "A second attempt at a homebrew Minecraft clone for 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "RSDuck/craftus_reloaded",
+      "source": "https://github.com/RSDuck/craftus_reloaded",
+      "download_page": "https://github.com/RSDuck/craftus_reloaded/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "craftus_reloaded.3dsx": {
+          "size": 396424,
+          "url": "https://github.com/RSDuck/craftus_reloaded/releases/download/0.3/craftus_reloaded.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "crate-dock",
+      "title": "Crate Dock",
+      "author": "ZadenZ",
+      "version": "1.0",
+      "updated": "2026-10-15T00:00:00Z",
+      "created": "2026-10-15T00:00:00Z",
+      "description": "Warehouse sorting chaos: sort the crate stream into the right bins across 10 levels and an Endless mode, then bend your brain in Rack Jam, a sliding-rack puzzle mode with 12 levels and star ratings. Native 3DS port of the Save Point arcade game.",
+      "categories": [
+        "game"
+      ],
+      "download_page": "https://zadenz.com/savepoint/crate-dock",
+      "llm_generation": "yes",
+      "downloads": {
+        "crate_dock.3dsx": {
+          "size": 552708,
+          "url": "https://zadenz.com/downloads/crate_dock.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "cro-mag-rally",
+      "title": "Cro-Mag Rally",
+      "author": "Carl Hewett",
+      "version": "3ds-v1.1.0",
+      "updated": "2024-07-02T00:21:13Z",
+      "created": "2022-07-01T18:05:30Z",
+      "description": "The wildest racing game since man invented the wheel!",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "fordcars/CroMagRally",
+      "source": "https://github.com/carrotcreamsoup/CroMagRally",
+      "download_page": "https://github.com/fordcars/CroMagRally/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "CroMagRally.3dsx": {
+          "size": 95645400,
+          "url": "https://github.com/carrotcreamsoup/CroMagRally/releases/download/3ds-v1.1.0/CroMagRally.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "ctr-3d",
+      "title": "CTR-3D",
+      "author": "zando95",
+      "version": "beta-1.1",
+      "updated": "2026-11-17T01:25:05Z",
+      "created": "2026-09-16T16:14:30Z",
+      "description": "Crash Team Racing for Nintendo 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "zando95/CTR-3D",
+      "source": "https://github.com/zando95/CTR-3D",
+      "download_page": "https://github.com/zando95/CTR-3D/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "ctr_native-beta-1.1.3dsx": {
+          "size": 4452244,
+          "url": "https://github.com/zando95/CTR-3D/releases/download/beta-1.1/ctr_native-beta-1.1.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "cube-adventures",
+      "title": "Cube Adventures",
+      "author": "HiggyTiggy",
+      "version": "0.1.0",
+      "updated": "2025-03-29T21:30:04Z",
+      "created": "2025-03-29T21:24:33Z",
+      "description": "A simple 2D platformer for the 3DS system.",
+      "categories": [
+        "game"
+      ],
+      "license": "apache-2.0",
+      "license_name": "Apache License 2.0",
+      "github": "TheHighTide/CubeAdventures",
+      "source": "https://github.com/TheHighTide/CubeAdventures",
+      "download_page": "https://github.com/TheHighTide/CubeAdventures/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "CubeAdventures.3dsx": {
+          "size": 165200,
+          "url": "https://github.com/TheHighTide/CubeAdventures/releases/download/0.1.0/CubeAdventures.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "custom-yacht-3ds",
+      "title": "custom-yacht-3ds",
+      "author": "chalenged",
+      "version": "v1.0.0",
+      "updated": "2026-01-01T18:52:36Z",
+      "created": "2025-10-25T00:25:34Z",
+      "description": "A customizable yacht dice game for the 3ds using lovepotion",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "chalenged/custom-yacht-3ds",
+      "source": "https://github.com/chalenged/custom-yacht-3ds",
+      "download_page": "https://github.com/chalenged/custom-yacht-3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Custom-Yacht-3ds.3dsx": {
+          "size": 3638484,
+          "url": "https://github.com/chalenged/custom-yacht-3ds/releases/download/v1.0.0/Custom-Yacht-3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "devilutionx",
+      "title": "DevilutionX",
+      "author": "diasurgical",
+      "version": "1.5.5",
+      "updated": "2025-10-30T17:00:17Z",
+      "created": "2018-08-02T17:19:01Z",
+      "description": "Diablo build for modern operating systems",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "diasurgical/devilutionX",
+      "source": "https://github.com/diasurgical/DevilutionX",
+      "download_page": "https://github.com/diasurgical/devilutionX/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "devilutionx-3ds.3dsx": {
+          "size": 13942660,
+          "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "donkey-kong-64-3d",
+      "title": "Donkey Kong 64 3D",
+      "author": "oneup03",
+      "version": "rolling",
+      "updated": "2026-12-12T08:13:05Z",
+      "created": "2026-08-30T21:50:58Z",
+      "description": "3DS Port of Donkey Kong 64 made using rt64-3ds",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "oneup03/Donkey-Kong-64-3D",
+      "source": "https://github.com/oneup03/Donkey-Kong-64-3D",
+      "download_page": "https://github.com/oneup03/Donkey-Kong-64-3D/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "DK64.3dsx": {
+          "size": 8988232,
+          "url": "https://github.com/oneup03/Donkey-Kong-64-3D/releases/download/rolling/DK64.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "drawattack",
+      "title": "DrawAttack",
+      "author": "Thomas Edvalson",
+      "version": "1.3",
+      "updated": "2016-04-17T07:38:25Z",
+      "created": "2015-08-25T16:49:38Z",
+      "description": "Multiplayer drawing battle game for the Nintendo 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "Cruel/DrawAttack",
+      "source": "https://github.com/Cruel/DrawAttack",
+      "download_page": "https://github.com/Cruel/DrawAttack/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "DrawAttack.3dsx": {
+          "size": 2184128,
+          "url": "https://github.com/Cruel/DrawAttack/releases/download/1.3/DrawAttack.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "dungeons-of-daggorath-3ds",
+      "title": "Dungeons of Daggorath 3DS",
+      "author": "pyroticinsanity",
+      "version": "1.1",
+      "updated": "2020-06-05T14:07:08Z",
+      "created": "2020-02-13T21:20:32Z",
+      "description": "Dungeons of Daggorath for the 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "pyroticinsanity/3dsdod",
+      "source": "https://github.com/pyroticinsanity/3dsdod",
+      "download_page": "https://github.com/pyroticinsanity/3dsdod/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "3dsdod-1.1.3dsx": {
+          "size": 4092504,
+          "url": "https://github.com/pyroticinsanity/3dsdod/releases/download/1.1/3dsdod-1.1.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "escape-jonnys-backrooms",
+      "title": "Escape Jonnys Backrooms",
+      "author": "Pixel",
+      "version": "v2.1.0",
+      "updated": "2026-10-04T02:09:26Z",
+      "created": "2026-05-30T21:04:45Z",
+      "description": "Escape Jonny's Backrooms for the Nintendo 3DS is a 2D Backrooms game where you find you're way out of the Backrooms. While someone named Jonny chases you, and you have to survive and escape the maze.",
+      "categories": [
+        "game"
+      ],
+      "github": "Pixel6763/Escape-Jonny-s-Backrooms-3DS",
+      "source": "https://github.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS",
+      "download_page": "https://github.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Escape_Jonnys_Backrooms.3dsx": {
+          "size": 253308,
+          "url": "https://github.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/releases/download/v2.1.0/Escape_Jonnys_Backrooms.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "flappy-bird",
+      "title": "Flappy-Bird",
+      "author": "NPI-D7",
+      "version": "1.4.2",
+      "updated": "2023-11-02T16:51:43Z",
+      "created": "2022-04-07T14:05:08Z",
+      "description": "A Clone of Flappy-Bird for the 3ds.",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "npid7/Flappy-Bird",
+      "source": "https://github.com/npid7/Flappy-Bird",
+      "download_page": "https://github.com/npid7/Flappy-Bird/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Flappy-Bird.3dsx": {
+          "size": 1733436,
+          "url": "https://github.com/npid7/Flappy-Bird/releases/download/1.4.2/Flappy-Bird.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "freeciv3ds",
+      "title": "freeciv3ds",
+      "author": "xPsycho999",
+      "version": "v0.2.0",
+      "updated": "2026-07-15T23:51:13Z",
+      "created": "2026-07-14T00:58:02Z",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "github": "xPsycho999/freeciv3ds",
+      "source": "https://github.com/xPsycho999/freeciv3ds",
+      "download_page": "https://github.com/xPsycho999/freeciv3ds/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "3ds_port.3dsx": {
+          "size": 10317124,
+          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.2.0/3ds_port.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "geometry-dash-3ds",
+      "title": "Geometry Dash 3DS",
+      "author": "AleFunky",
+      "version": "v1.1",
+      "updated": "2026-08-15T16:57:44Z",
+      "created": "2026-02-07T10:07:09Z",
+      "description": "Geometry Dash for the 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "cc-by-sa-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "github": "AleFunky/gd3ds",
+      "source": "https://github.com/AleFunky/gd3ds",
+      "download_page": "https://github.com/AleFunky/gd3ds/releases",
+      "llm_generation": "minor",
+      "downloads": {
+        "GeometryDash3DS.3dsx": {
+          "size": 26426080,
+          "url": "https://github.com/AleFunky/gd3ds/releases/download/v1.1/GeometryDash3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "hexisopath",
+      "title": "HexIsoPath",
+      "author": "Théo B.",
+      "version": "v1.1.0",
+      "updated": "2018-01-02T15:26:49Z",
+      "created": "2017-08-19T07:52:05Z",
+      "description": "A 3DS port of the Hexagonal Iso-Path board game by youtuber pocket83 !",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "LiquidFenrir/HexIsoPath",
+      "source": "https://github.com/LiquidFenrir/HexIsoPath",
+      "download_page": "https://github.com/LiquidFenrir/HexIsoPath/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "HexIsoPath.3dsx": {
+          "size": 302852,
+          "url": "https://github.com/LiquidFenrir/HexIsoPath/releases/download/v1.1.0/HexIsoPath.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "hive-strike",
+      "title": "Hive Strike",
+      "author": "ZadenZ",
+      "version": "1.0",
+      "updated": "2026-10-15T00:00:00Z",
+      "created": "2026-10-15T00:00:00Z",
+      "description": "Arena shoot-em-up: blast the swarm through 15 stages and three Queen boss fights, or chase a high score in Endless. Native 3DS port of the Save Point arcade game with power-ups, per-mode high scores, and an original synth soundtrack.",
+      "categories": [
+        "game"
+      ],
+      "download_page": "https://zadenz.com/savepoint/hive-strike",
+      "llm_generation": "yes",
+      "downloads": {
+        "hive_strike.3dsx": {
+          "size": 1110232,
+          "url": "https://zadenz.com/downloads/hive_strike.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "hrt3ds",
+      "title": "hrt3DS",
+      "author": "vinegar77",
+      "version": "v1.1.2",
+      "updated": "2025-10-23T06:17:27Z",
+      "created": "2025-05-03T04:07:25Z",
+      "description": "Horse Race Tests 3DS Recreation",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "vinegar77/hrt-3ds",
+      "source": "https://github.com/vinegar77/hrt-3ds",
+      "download_page": "https://github.com/vinegar77/hrt-3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "hrt3ds.3dsx": {
+          "size": 24082390,
+          "url": "https://github.com/vinegar77/hrt-3ds/releases/download/v1.1.2/hrt3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "icy-tower-3ds",
+      "title": "Icy Tower 3DS",
+      "author": "breakgimme",
+      "version": "1.0",
+      "updated": "2026-09-28T17:42:07Z",
+      "created": "2026-09-28T17:25:01Z",
+      "description": "Open-source Icy Tower remake",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "breakgimme/icytower-3ds",
+      "source": "https://github.com/breakgimme/icytower-3ds",
+      "download_page": "https://github.com/breakgimme/icytower-3ds/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "icytower.3dsx": {
+          "size": 12149740,
+          "url": "https://github.com/breakgimme/icytower-3ds/releases/download/1.0/icytower.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "ioquake3ds",
+      "title": "ioQuake3DS",
+      "author": "Felipe Izzo",
+      "version": "v1.2.0",
+      "updated": "2022-10-30T23:15:15Z",
+      "created": "2019-02-25T01:32:17Z",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "github": "masterfeizz/ioQuake3DS",
+      "source": "https://github.com/masterfeizz/ioQuake3DS",
+      "download_page": "https://github.com/masterfeizz/ioQuake3DS/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "OpenArena.3dsx": {
+          "size": 1734848,
+          "url": "https://github.com/masterfeizz/ioQuake3DS/releases/download/v1.2.0/OpenArena.3dsx"
+        },
+        "Quake3DS.3dsx": {
+          "size": 1744148,
+          "url": "https://github.com/masterfeizz/ioQuake3DS/releases/download/v1.2.0/Quake3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "lego-island",
+      "title": "LEGO Island",
+      "author": "isledecomp",
+      "version": "continuous",
+      "updated": "2026-12-19T05:44:35Z",
+      "created": "2024-05-16T23:08:15Z",
+      "description": "A portable version of LEGO Island (1997)",
+      "categories": [
+        "game"
+      ],
+      "license": "lgpl-3.0",
+      "license_name": "GNU Lesser General Public License v3.0",
+      "github": "isledecomp/isle-portable",
+      "source": "https://github.com/isledecomp/isle-portable",
+      "download_page": "https://github.com/isledecomp/isle-portable/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "isle.3dsx": {
+          "size": 3075656,
+          "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "ludo3ds",
+      "title": "Ludo3DS",
+      "author": "StackZ",
+      "version": "v0.4.0",
+      "updated": "2021-01-24T23:00:01Z",
+      "created": "2020-10-11T22:29:51Z",
+      "description": "Ein Ludo klon für den Nintendo 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "SuperSaiyajinStackZ/Ludo3DS",
+      "source": "https://github.com/SuperSaiyajinStackZ/Ludo3DS",
+      "download_page": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "Ludo3DS.3dsx": {
+          "size": 547428,
+          "url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/releases/download/v0.4.0/Ludo3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "mario-kart-64-3ds",
+      "title": "mario-kart-64-3ds",
+      "author": "estebanpdn",
+      "version": "v2.0",
+      "updated": "2026-10-23T21:14:28Z",
+      "created": "2026-08-04T19:39:14Z",
+      "description": "Native Nintendo 3DS port work based on the Mario Kart 64 decompilation.",
+      "categories": [
+        "game"
+      ],
+      "github": "EstebanPdN/mario-kart-64-3ds",
+      "source": "https://github.com/EstebanPdN/mario-kart-64-3ds",
+      "download_page": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "mk64-3ds-v2.0.3dsx": {
+          "size": 49700432,
+          "url": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/download/v2.0/mk64-3ds-v2.0.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "mars",
+      "title": "Mars",
+      "author": "Bot Studio",
+      "version": "v1.0.0",
+      "updated": "2024-01-05T01:51:12Z",
+      "created": "2024-01-04T17:25:16Z",
+      "description": "Mars3DS, a lost retro shooter ;)",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "BotRandomness/Mars3DS",
+      "source": "https://github.com/BotRandomness/Mars3DS",
+      "download_page": "https://github.com/BotRandomness/Mars3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Mars3D.3dsx": {
+          "size": 713384,
+          "url": "https://github.com/BotRandomness/Mars3DS/releases/download/v1.0.0/Mars3D.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "minicraft3ds",
+      "title": "Minicraft3DS",
+      "author": "Adrien Besnier",
+      "version": "2.1.0",
+      "updated": "2026-08-24T04:31:10Z",
+      "created": "2025-12-04T19:05:43Z",
+      "description": "3DS Homebrew port of Notch's ludum dare game \"Minicraft\"",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "KaliLugu/Minicraft3DS",
+      "source": "https://github.com/KaliLugu/Minicraft3DS",
+      "download_page": "https://github.com/KaliLugu/Minicraft3DS/releases",
+      "llm_generation": "minor",
+      "downloads": {
+        "Minicraft3DS.3dsx": {
+          "size": 5030804,
+          "url": "https://github.com/KaliLugu/Minicraft3DS/releases/download/2.1.0/Minicraft3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "nintendo-3ds-speedmaze",
+      "title": "Nintendo-3DS-SpeedMaze",
+      "author": "lartodor",
+      "version": "V1.1.0",
+      "updated": "2026-05-13T19:05:21Z",
+      "created": "2026-05-09T15:40:57Z",
+      "description": "A maze speedrunning game with built in timers.",
+      "categories": [
+        "game"
+      ],
+      "github": "lartodor/Nintendo-3DS-SpeedMaze",
+      "source": "https://github.com/lartodor/Nintendo-3DS-SpeedMaze",
+      "download_page": "https://github.com/lartodor/Nintendo-3DS-SpeedMaze/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "speedmaze.3dsx": {
+          "size": 151772,
+          "url": "https://github.com/lartodor/Nintendo-3DS-SpeedMaze/releases/download/V1.1.0/speedmaze.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "openbor-3ds",
+      "title": "openbor-3ds",
+      "author": "MrHuu",
+      "version": "v0.0.6",
+      "updated": "2022-08-24T21:57:13Z",
+      "created": "2019-09-13T15:28:55Z",
+      "description": "OpenBOR is the ultimate 2D side scrolling engine for beat em' ups, shooters, and more! ",
+      "categories": [
+        "game"
+      ],
+      "license": "bsd-3-clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "github": "MrHuu/openbor-3ds",
+      "source": "https://github.com/MrHuu/openbor-3ds",
+      "download_page": "https://github.com/MrHuu/openbor-3ds/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "OpenBOR.3dsx": {
+          "size": 1723876,
+          "url": "https://github.com/MrHuu/openbor-3ds/releases/download/v0.0.6/OpenBOR.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "papas-pizzeria",
+      "title": "Papa's Pizzeria",
+      "author": "Zylonity",
+      "version": "v0.6-alpha",
+      "updated": "2026-08-11T20:53:48Z",
+      "created": "2024-12-20T20:01:00Z",
+      "description": "Making a port of Flipline studio's Papa's pizzeria for the 3DS to use with homebrew",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "zylonity/PapasPizzeria-n3DS",
+      "source": "https://github.com/zylonity/PapasPizzeria-n3DS",
+      "download_page": "https://github.com/zylonity/PapasPizzeria-n3DS/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "PapasPizzeria-n3DS.3dsx": {
+          "size": 13673708,
+          "url": "https://github.com/zylonity/PapasPizzeria-n3DS/releases/download/v0.6-alpha/PapasPizzeria-n3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "petpal",
+      "title": "PetPal",
+      "author": "PetPal Team, DisLoPik",
+      "version": "0.1.7",
+      "updated": "2026-08-06T11:38:32Z",
+      "created": "2026-06-20T15:29:20Z",
+      "description": "A virtual StreePass pet for Nintendo 3DS ",
+      "categories": [
+        "game",
+        "app"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "PetPal-Team/PetPal",
+      "source": "https://github.com/PetPal-Team/PetPal",
+      "download_page": "https://github.com/PetPal-Team/PetPal/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "PetPal.3dsx": {
+          "size": 31272004,
+          "url": "https://github.com/PetPal-Team/PetPal/releases/download/0.1.7/PetPal.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "pong-pokemon",
+      "title": "Pong Pokemon",
+      "author": "Sunrase",
+      "version": "4.0",
+      "updated": "2024-06-13T14:28:35Z",
+      "created": "2024-06-07T20:01:10Z",
+      "description": "A pong game for 3ds with Pokemon as main theme.",
+      "categories": [
+        "game"
+      ],
+      "github": "Sunrase/Pong-Pokemon-3ds",
+      "source": "https://github.com/Sunrase/Pong-Pokemon-3ds",
+      "download_page": "https://github.com/Sunrase/Pong-Pokemon-3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Pong_Pokemon.3dsx": {
+          "size": 39198876,
+          "url": "https://github.com/Sunrase/Pong-Pokemon-3ds/releases/download/4.0/Pong_Pokemon.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "postal-1-3ds",
+      "title": "Postal 1 3DS",
+      "author": "Taifu",
+      "version": "1.0.0",
+      "updated": "2026-09-17T20:33:40Z",
+      "created": "2026-07-04T17:51:09Z",
+      "description": "An open-source, work-in-progress port of Postal 1 for Nintendo 3DS, built from the publicly available Postal source code. Original Postal 1 assets are required and are not included. (When the black screen appears, press START.) ",
+      "categories": [
+        "app",
+        "game"
+      ],
+      "license": "gpl-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "github": "Taifuoguru/Postal-1-3DS",
+      "source": "https://github.com/Taifuoguru/Postal-1-3DS",
+      "download_page": "https://github.com/Taifuoguru/Postal-1-3DS/releases",
+      "llm_generation": "minor",
+      "downloads": {
+        "postal1-3ds.3dsx": {
+          "size": 2429928,
+          "url": "https://github.com/Taifuoguru/Postal-1-3DS/releases/download/1.0.0/postal1-3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "prboom",
+      "title": "PrBoom+",
+      "author": "Voxel",
+      "version": "v1.0.0",
+      "updated": "2023-07-10T14:40:04Z",
+      "created": "2023-06-11T17:58:31Z",
+      "description": "A port of PrBoom+ for the Nintendo 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "github": "Voxel9/PrBoom-Plus-3DS",
+      "source": "https://github.com/Voxel9/PrBoom-Plus-3DS",
+      "download_page": "https://github.com/Voxel9/PrBoom-Plus-3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "PrBoom-Plus.3dsx": {
+          "size": 2328352,
+          "url": "https://github.com/Voxel9/PrBoom-Plus-3DS/releases/download/v1.0.0/PrBoom-Plus.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "rollthedice-3ds",
+      "title": "RollTheDice-3DS",
+      "author": "Defit",
+      "version": "v1.0.1",
+      "updated": "2024-12-30T10:37:44Z",
+      "created": "2024-12-29T22:45:34Z",
+      "description": "Simple Homebrew application for Nintendo 3DS that simulates the roll of a dice",
+      "categories": [
+        "game",
+        "app"
+      ],
+      "github": "DefeatOf13/RollTheDice-3DS",
+      "source": "https://github.com/DefeatOf13/RollTheDice-3DS",
+      "download_page": "https://github.com/DefeatOf13/RollTheDice-3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "RollTheDice-3DS.3dsx": {
+          "size": 122448,
+          "url": "https://github.com/DefeatOf13/RollTheDice-3DS/releases/download/v1.0.1/RollTheDice-3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "slider3ds",
+      "title": "Slider3DS",
+      "author": "boomo",
+      "version": "v0.1",
+      "updated": "2026-11-01T00:38:06Z",
+      "created": "2026-10-11T15:07:09Z",
+      "description": "A 3DS port of the puzzle sliding game, Slider",
+      "categories": [
+        "game"
+      ],
+      "github": "randomerz/Slider3DS",
+      "source": "https://github.com/randomerz/Slider3DS",
+      "download_page": "https://github.com/randomerz/Slider3DS/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "slider3ds.3dsx": {
+          "size": 18612932,
+          "url": "https://github.com/randomerz/Slider3DS/releases/download/v0.1/slider3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "sliderpong",
+      "title": "SliderPong",
+      "author": "CacahueteDev",
+      "version": "v1.0.1",
+      "updated": "2025-08-31T20:03:56Z",
+      "created": "2025-08-31T18:03:51Z",
+      "description": "A Pong game with the volume and 3D sliders as controls, for the New 3DS !",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "CacahueteSansSel/SliderPong",
+      "source": "https://github.com/CacahueteSansSel/SliderPong",
+      "download_page": "https://github.com/CacahueteSansSel/SliderPong/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "SliderPong.3dsx": {
+          "size": 315380,
+          "url": "https://github.com/CacahueteSansSel/SliderPong/releases/download/v1.0.1/SliderPong.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "smw3ds",
+      "title": "smw3ds",
+      "author": "VibeMonkey999",
+      "version": "v1.2.0",
+      "updated": "2026-12-13T10:46:42Z",
+      "created": "2026-11-26T17:38:04Z",
+      "description": "Native 3DS port of Super Mario World",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "VibeMonkey999/smw3ds",
+      "source": "https://github.com/VibeMonkey999/smw3ds",
+      "download_page": "https://github.com/VibeMonkey999/smw3ds/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "smw3ds.3dsx": {
+          "size": 2398336,
+          "url": "https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "snake-for-3ds",
+      "title": "Snake for 3DS",
+      "author": "Zachary-Rude",
+      "version": "v1.3",
+      "updated": "2023-10-11T23:32:53Z",
+      "created": "2023-10-09T14:21:52Z",
+      "description": "A basic Snake clone for 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "Zachary-Rude/Snake-for-3DS",
+      "source": "https://github.com/Zachary-Rude/Snake-for-3DS",
+      "download_page": "https://github.com/Zachary-Rude/Snake-for-3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "snake.3dsx": {
+          "size": 148172,
+          "url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/download/v1.3/snake.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "snakes",
+      "title": "Snakes",
+      "author": "DDews",
+      "version": "0.2.5",
+      "updated": "2017-01-24T22:01:22Z",
+      "created": "2017-01-06T21:56:01Z",
+      "description": "Local play snake game for 3DS homebrew/cfw",
+      "categories": [
+        "game"
+      ],
+      "github": "DDews/Snakes",
+      "source": "https://github.com/DDews/Snakes",
+      "download_page": "https://github.com/DDews/Snakes/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "snakes.3dsx": {
+          "size": 327356,
+          "url": "https://github.com/DDews/Snakes/releases/download/0.2.5/snakes.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "sonic-1--2",
+      "title": "Sonic 1 / 2",
+      "author": "JeffRuLz",
+      "version": "v1.3.0",
+      "updated": "2022-10-08T20:05:50Z",
+      "created": "2021-01-28T00:52:25Z",
+      "description": "Port of Sonic 1 and 2 to the 3DS, based on Rubberduckycooly's Sonic 1/2 (2013) decompilation",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "JeffRuLz/Sonic-1-2-2013-Decompilation",
+      "source": "https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation",
+      "download_page": "https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "Sonic1.3dsx": {
+          "size": 1051460,
+          "url": "https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation/releases/download/v1.3.0/Sonic1.3dsx"
+        },
+        "Sonic1_rev01.3dsx": {
+          "size": 1051676,
+          "url": "https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation/releases/download/v1.3.0/Sonic1_rev01.3dsx"
+        },
+        "Sonic2.3dsx": {
+          "size": 1051460,
+          "url": "https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation/releases/download/v1.3.0/Sonic2.3dsx"
+        },
+        "Sonic2_rev01.3dsx": {
+          "size": 1051676,
+          "url": "https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation/releases/download/v1.3.0/Sonic2_rev01.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "sonic-cd",
+      "title": "Sonic CD",
+      "author": "Voxel",
+      "version": "v1.2.1",
+      "updated": "2026-09-21T18:48:53Z",
+      "created": "2023-02-02T06:44:28Z",
+      "description": "An updated 3DS port of the Sonic CD (2011) Decompilation",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "Voxel9/Sonic-CD-11-3DS-Redux",
+      "source": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux",
+      "download_page": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "SonicCD.3dsx": {
+          "size": 1313632,
+          "url": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux/releases/download/v1.2.1/SonicCD.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "sonic-mania",
+      "title": "Sonic Mania",
+      "author": "Alex",
+      "version": "v1.1.0",
+      "updated": "2025-05-08T00:17:23Z",
+      "created": "2022-08-16T22:06:31Z",
+      "description": "Sonic Mania (n3DS only)",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "SaturnSH2x2/RSDKv5-Decompilation",
+      "source": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation",
+      "download_page": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "SonicMania.3dsx": {
+          "size": 3015400,
+          "url": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation/releases/download/v1.1.0/SonicMania.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "space-invaders",
+      "title": "Space Invaders",
+      "author": "Constantin Păun",
+      "version": "v1.0.0",
+      "updated": "2024-12-18T23:52:26Z",
+      "created": "2024-12-18T23:38:46Z",
+      "description": "A simple space invaders clone",
+      "categories": [
+        "game"
+      ],
+      "github": "ConstantinZpher/Space-Invaders-3DS",
+      "source": "https://github.com/ConstantinZpher/Space-Invaders-3DS",
+      "download_page": "https://github.com/ConstantinZpher/Space-Invaders-3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "space_invaders.3dsx": {
+          "size": 200544,
+          "url": "https://github.com/ConstantinZpher/Space-Invaders-3DS/releases/download/v1.0.0/space_invaders.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "stackmill",
+      "title": "StackMill",
+      "author": "StackZ",
+      "version": "v0.5.0",
+      "updated": "2022-01-24T21:23:43Z",
+      "created": "2021-06-29T23:49:38Z",
+      "description": "A clone of the mill game for Nintendo 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "SuperSaiyajinStackZ/StackMill",
+      "source": "https://github.com/SuperSaiyajinStackZ/StackMill",
+      "download_page": "https://github.com/SuperSaiyajinStackZ/StackMill/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "StackMill.3dsx": {
+          "size": 287548,
+          "url": "https://github.com/SuperSaiyajinStackZ/StackMill/releases/download/v0.5.0/StackMill.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "star-haven",
+      "title": "Star Haven",
+      "author": "SecondaryLifer",
+      "version": "v1.4.1",
+      "updated": "2026-12-06T15:38:00Z",
+      "created": "2026-10-14T16:42:45Z",
+      "description": "Native Nintendo 3DS port of Paper Mario (N64), built from the decompilation. Bring your own ROM.",
+      "categories": [
+        "game"
+      ],
+      "github": "SecondaryLifer/StarHaven",
+      "source": "https://github.com/SecondaryLifer/StarHaven",
+      "download_page": "https://github.com/SecondaryLifer/StarHaven/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "StarHaven.3dsx": {
+          "size": 14938160,
+          "url": "https://github.com/SecondaryLifer/StarHaven/releases/download/v1.4.1/StarHaven.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "starcruiser7",
+      "title": "StarCruiser7",
+      "author": "dotMizi",
+      "version": "v1.1.0",
+      "updated": "2026-10-24T15:57:46Z",
+      "created": "2022-10-10T14:21:56Z",
+      "description": "StarCruiser7 is a first-person space combat simulator for the 3DS game console",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "dotMizi/StarCruiser7",
+      "source": "https://github.com/dotMizi/StarCruiser7",
+      "download_page": "https://github.com/dotMizi/StarCruiser7/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "StarCruiser7.3dsx": {
+          "size": 1167312,
+          "url": "https://github.com/dotMizi/StarCruiser7/releases/download/v1.1.0/StarCruiser7.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "supra-mayro-bross-3ds",
+      "title": "Supra Mayro Bross 3DS",
+      "author": "MisakiP_",
+      "version": "v1.0.0",
+      "updated": "2026-10-17T19:32:17Z",
+      "created": "2026-10-17T19:04:38Z",
+      "description": "resceu princes from bigger gumba (Supra Mayro Bross: Legend of the Lost Kingdom remake for the Nintendo 3DS)",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "Misakii-P/supra-mayro-bross-3ds",
+      "source": "https://github.com/Misakii-P/supra-mayro-bross-3ds",
+      "download_page": "https://github.com/Misakii-P/supra-mayro-bross-3ds/releases",
+      "llm_generation": "minor",
+      "downloads": {
+        "mayro.3dsx": {
+          "size": 1515440,
+          "url": "https://github.com/Misakii-P/supra-mayro-bross-3ds/releases/download/v1.0.0/mayro.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "talk-with-okelote",
+      "title": "talk with okelote",
+      "author": "igor360",
+      "version": "release",
+      "updated": "2026-08-13T19:18:32Z",
+      "created": "2026-08-13T18:42:48Z",
+      "description": "want to talk with somebody? talk with okelote!",
+      "categories": [
+        "game"
+      ],
+      "license": "wtfpl",
+      "license_name": "DO WHAT THE SEAL YOU WANT TO PUBLIC LICENSE",
+      "source": "https://codeberg.org/igor360/talk-with-okelote",
+      "download_page": "https://codeberg.org/igor360/talk-with-okelote/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "talk with okelote!.3dsx": {
+          "size": 4114376,
+          "url": "https://codeberg.org/igor360/talk-with-okelote/releases/download/release/talk%20with%20okelote%21.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "tasmanquest",
+      "title": "TasmanQuest",
+      "author": "Nawias",
+      "version": "1.0.0",
+      "updated": "2023-09-13T00:00:00Z",
+      "created": "2023-09-01T00:00:00Z",
+      "description": "Join Taśman in his quest to wrap everything in TAŚMAN Sealed duct tape!",
+      "categories": [
+        "game"
+      ],
+      "download_page": "https://nawias.itch.io/tasmanquest",
+      "llm_generation": "unknown",
+      "downloads": {
+        "TasmanQuest.3dsx": {
+          "size": 10399904,
+          "url": "http://nawiasdev.eu/tasmanquest/TasmanQuest.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "terminal-clicker",
+      "title": "Terminal Clicker",
+      "author": "Sophie",
+      "version": "v1.1-fsrelease",
+      "updated": "2026-04-17T19:10:35Z",
+      "created": "2025-01-30T15:43:53Z",
+      "description": "Terminal Interface Clicker for the 3ds",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "PyJulian/termiclicker3ds",
+      "source": "https://github.com/necanna/termiclicker3ds",
+      "download_page": "https://github.com/PyJulian/termiclicker3ds/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "TerminalClicker.3dsx": {
+          "size": 189488,
+          "url": "https://github.com/necanna/termiclicker3ds/releases/download/v1.1-fsrelease/TerminalClicker.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "th06-3ds-native",
+      "title": "th06-3ds-native",
+      "author": "Faveing2",
+      "version": "v1.3.0",
+      "updated": "2026-12-10T20:21:09Z",
+      "created": "2026-09-15T19:19:58Z",
+      "description": "A port of GensokyouClub's 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h) (Touhou 6) decompilation to the Nintendo 3ds using Citro3d",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "Faveing2/th06-3ds-native",
+      "source": "https://github.com/Faveing2/th06-3ds-native",
+      "download_page": "https://github.com/Faveing2/th06-3ds-native/releases",
+      "llm_generation": "minor",
+      "downloads": {
+        "th06-3ds-native.3dsx": {
+          "size": 2981804,
+          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.3.0/th06-3ds-native.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "tjap_3ds",
+      "title": "TJAP_3DS",
+      "author": "TogeToge & MarioGames",
+      "version": "v2.4.5A",
+      "updated": "2026-12-07T04:13:19Z",
+      "created": "2024-07-27T07:58:35Z",
+      "description": "TJAPlayer for 3DS - Music game of the TJA file.",
+      "categories": [
+        "game"
+      ],
+      "github": "LuMariGames/TJAP_3DS",
+      "source": "https://github.com/LuMariGames/TJAP_3DS",
+      "download_page": "https://github.com/LuMariGames/TJAP_3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "TJAP_3DS.3dsx": {
+          "size": 10304128,
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5A/TJAP_3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "touch-keys",
+      "title": "Touch Keys",
+      "author": "LuMariGames",
+      "version": "v2.1.1",
+      "updated": "2025-05-14T21:19:38Z",
+      "created": "2025-02-20T08:51:44Z",
+      "description": "押して擦る！お手軽音ゲー",
+      "categories": [
+        "game"
+      ],
+      "github": "LuMariGames/Touch-Keys",
+      "source": "https://github.com/LuMariGames/Touch-Keys",
+      "download_page": "https://github.com/LuMariGames/Touch-Keys/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "Touch-Keys.3dsx": {
+          "size": 367896,
+          "url": "https://github.com/LuMariGames/Touch-Keys/releases/download/v2.1.1/Touch-Keys.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "tougelike",
+      "title": "Tougelike",
+      "author": "noeljustin",
+      "version": "v0.1.74",
+      "updated": "2026-11-30T20:58:27Z",
+      "created": "2026-11-10T16:26:25Z",
+      "description": "Night racing roguelike on Japanese mountain roads.",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "njlent/tougelike-3ds-pub",
+      "source": "https://github.com/njlent/tougelike-3ds-pub",
+      "download_page": "https://github.com/njlent/tougelike-3ds-pub/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "tougelike.3dsx": {
+          "size": 52628516,
+          "url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "tux-paddle",
+      "title": "Tux Paddle!",
+      "author": "effL",
+      "version": "v1.3",
+      "updated": "2026-12-06T09:10:25Z",
+      "created": "2026-07-14T20:34:55Z",
+      "description": "A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere! runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.",
+      "categories": [
+        "game"
+      ],
+      "license": "Main App: lgpl-3.0 / mit /fonts: cc by-sa 3.0 / sil ofl ",
+      "license_name": "Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts: CC BY-SA 3.0 / SIL Open Font License ",
+      "github": "git-effl/Tux-Paddle",
+      "source": "https://github.com/git-effl/Tux-Paddle",
+      "download_page": "https://github.com/git-effl/Tux-Paddle/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "tuxpaddle.3dsx": {
+          "size": 35744124,
+          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "wordle-terminal-3ds",
+      "title": "Wordle Terminal 3DS",
+      "author": "HiggyTiggy",
+      "version": "1.0.0",
+      "updated": "2025-06-11T02:36:22Z",
+      "created": "2025-06-11T01:49:38Z",
+      "description": "A bare-bones Wordle port for the 3DS.",
+      "categories": [
+        "game"
+      ],
+      "license": "apache-2.0",
+      "license_name": "Apache License 2.0",
+      "github": "TheHighTide/WordleTerminal3DS",
+      "source": "https://github.com/TheHighTide/WordleTerminal3DS",
+      "download_page": "https://github.com/TheHighTide/WordleTerminal3DS/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "HTWordleTerminal.3dsx": {
+          "size": 166376,
+          "url": "https://github.com/TheHighTide/WordleTerminal3DS/releases/download/1.0.0/HTWordleTerminal.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "xash3ds",
+      "title": "Xash3DS",
+      "author": "Felipe Izzo",
+      "version": "v0.2",
+      "updated": "2019-09-14T21:28:17Z",
+      "created": "2019-02-25T00:42:43Z",
+      "description": "A port of Xash3D-FWGS for the Nintendo 3DS",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "masterfeizz/Xash3DS",
+      "source": "https://github.com/masterfeizz/Xash3DS",
+      "download_page": "https://github.com/masterfeizz/Xash3DS/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "Xash3DS.3dsx": {
+          "size": 2967756,
+          "url": "https://github.com/masterfeizz/Xash3DS/releases/download/v0.2/Xash3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "yahtzee3ds",
+      "title": "Yahtzee3DS",
+      "author": "Théo B.",
+      "version": "v1.0.1",
+      "updated": "2018-06-27T16:13:08Z",
+      "created": "2018-06-24T22:22:29Z",
+      "description": "A 3ds homebrew game of Yahtzee, featuring multi-console multiplayer",
+      "categories": [
+        "game"
+      ],
+      "license": "gpl-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "LiquidFenrir/Yahtzee3DS",
+      "source": "https://github.com/LiquidFenrir/Yahtzee3DS",
+      "download_page": "https://github.com/LiquidFenrir/Yahtzee3DS/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "Yahtzee3DS.3dsx": {
+          "size": 295640,
+          "url": "https://github.com/LiquidFenrir/Yahtzee3DS/releases/download/v1.0.1/Yahtzee3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "yet-another-flappy-bird",
+      "title": "Yet Another Flappy Bird",
+      "author": "Artyom",
+      "version": "v1.1",
+      "updated": "2025-06-29T15:10:21Z",
+      "created": "2025-06-22T19:54:52Z",
+      "description": "Flappy Bird for Nintendo 3DS. With Vertical Orientation. Homebrew",
+      "categories": [
+        "game"
+      ],
+      "license": "mit",
+      "license_name": "MIT License",
+      "github": "MillKeny/flappy",
+      "source": "https://github.com/MillKeny/flappy",
+      "download_page": "https://github.com/MillKeny/flappy/releases",
+      "llm_generation": "unknown",
+      "downloads": {
+        "flappy.3dsx": {
+          "size": 492020,
+          "url": "https://github.com/MillKeny/flappy/releases/download/v1.1/flappy.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "yet-another-mario-kart-clone-3ds",
+      "title": "Yet Another Mario Kart Clone 3DS",
+      "author": "PabloMK7",
+      "version": "v0.2",
+      "updated": "2021-05-13T16:09:21Z",
+      "created": "2021-03-14T09:40:28Z",
+      "description": "A Mario Kart game clone for the 3DS, made with the intention to mimic the feeling of a Mario Kart game using Mario Kart 7 as the inspiration",
+      "categories": [
+        "game"
+      ],
+      "license": "other",
+      "license_name": "Other",
+      "github": "mariohackandglitch/YAMKC_3DS",
+      "source": "https://github.com/PabloMK7/YAMKC_3DS",
+      "download_page": "https://github.com/mariohackandglitch/YAMKC_3DS/releases",
+      "llm_generation": "no",
+      "downloads": {
+        "YAMKC_3DS.3dsx": {
+          "size": 7114120,
+          "url": "https://github.com/PabloMK7/YAMKC_3DS/releases/download/v0.2/YAMKC_3DS.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "zelda-alttp-3ds",
+      "title": "zelda-alttp-3ds",
+      "author": "estebanpdn",
+      "version": "v4.1",
+      "updated": "2026-11-11T05:20:13Z",
+      "created": "2026-07-27T22:06:01Z",
+      "description": "Nintendo 3DS dual-screen port of Zelda A Link to the Past based on zelda3",
+      "categories": [
+        "game"
+      ],
+      "github": "EstebanPdN/zelda-alttp-3ds",
+      "source": "https://github.com/EstebanPdN/zelda-alttp-3ds",
+      "download_page": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "zelda3-3ds-v4.1.3dsx": {
+          "size": 8836848,
+          "url": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/download/v4.1/zelda3-3ds-v4.1.3dsx"
+        }
+      }
+    },
+    {
+      "slug": "zelda-tmc-3ds",
+      "title": "zelda-tmc-3ds",
+      "author": "estebanpdn",
+      "version": "v2.2",
+      "updated": "2026-10-18T09:05:14Z",
+      "created": "2026-08-01T17:14:00Z",
+      "description": "Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori.",
+      "categories": [
+        "game"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "github": "EstebanPdN/zelda-tmc-3ds",
+      "source": "https://github.com/EstebanPdN/zelda-tmc-3ds",
+      "download_page": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases",
+      "llm_generation": "yes",
+      "downloads": {
+        "tmc-3ds-v2.2.3dsx": {
+          "size": 4975192,
+          "url": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/download/v2.2/tmc-3ds-v2.2.3dsx"
+        }
+      }
+    }
+  ]
+}

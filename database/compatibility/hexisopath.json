@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "hexisopath",
+      "version": "v1.1.0",
+      "sha256": "f6cc3fd27e24241e37010b1415418325ba38a501f2a43a2586afc20f2f4f3425",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Played a full turn for white (raised a tile, moved a piece onto it) and passed to black. Two players on one device."
+    }
+  ]
+}

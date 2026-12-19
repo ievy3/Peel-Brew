@@ -1,0 +1,49 @@
+{
+  "id": "2048-3d",
+  "universal_db": null,
+  "title": "2048-3D",
+  "developer": "Jasper Peters",
+  "category": "puzzle",
+  "install_name": "2048-3D.3dsx",
+  "page": "https://github.com/MrJPGames/2048-3D",
+  "license": {
+    "spdx": "GPL-3.0-only",
+    "url": "https://github.com/MrJPGames/2048-3D/blob/HEAD/LICENCE",
+    "reviewed": "2026-12-19",
+    "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+  },
+  "description": {
+    "en": "Slide numbered tiles and merge equal ones to reach 2048 and beyond.",
+    "ko": "숫자 타일을 밀어 같은 수끼리 합치는 퍼즐입니다. 2048과 그 너머를 노려 보세요.",
+    "zh-cn": "滑动数字方块，合并相同的数字，目标是 2048 甚至更高。",
+    "zh-hant": "滑動數字方塊，合併相同的數字，目標是 2048 甚至更高。"
+  },
+  "controls": "D-pad: slide, X: restart, START: quit",
+  "players": "1",
+  "extra_data": false,
+  "writes": [],
+  "images": {
+    "icon": {
+      "file": "images/2048-3d-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/2048-3d-play.png",
+      "license": "GPL-3.0-only",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "0.3.2",
+    "released": "2016-02-13",
+    "url": "https://github.com/MrJPGames/2048-3D/releases/download/0.3.2/2048-3D.3dsx",
+    "size": 446104,
+    "sha256": "575530a07b11a04abb2b265b98b3d1759aaab7ccf2ddbb2bdd0d79a31b0ed646",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "No score and no saving. The icon of the repository is not used because its origin is not stated.",
+    "Follows the idea of 2048 by Gabriele Cirulli (MIT)."
+  ]
+}

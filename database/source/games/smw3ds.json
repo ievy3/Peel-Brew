@@ -1,0 +1,58 @@
+{
+  "id": "smw3ds",
+  "universal_db": "smw3ds",
+  "title": "smw3ds",
+  "developer": "VibeMonkey999",
+  "category": "platformer",
+  "install_name": "smw3ds.3dsx",
+  "page": "https://github.com/VibeMonkey999/smw3ds",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/VibeMonkey999/smw3ds/blob/HEAD/LICENSE.txt",
+    "reviewed": "2026-12-19",
+    "sha256": "38956edaa09c908230e6a9e1bc7c96c015a0fb34bda27fd946d900547173a099"
+  },
+  "description": {
+    "en": "A native port of Super Mario World with save states.",
+    "ko": "Super Mario World를 옮긴 것으로, 상태 저장을 지원합니다.",
+    "zh-cn": "Super Mario World 的原生移植，支持即时存档。",
+    "zh-hant": "Super Mario World 的原生移植，支援即時存檔。"
+  },
+  "controls": "As on the SNES. Touch the bottom screen for the menu",
+  "players": "1-2",
+  "extra_data": true,
+  "port": {
+    "original": "Super Mario World (SNES, USA)",
+    "files": "smw.sfc",
+    "folder": "peel/save/Azahar/sdmc/3ds/smw3ds",
+    "setup": {}
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/smw3ds/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/smw3ds-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/smw3ds-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.2.0",
+    "released": "2026-12-13",
+    "url": "https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds.3dsx",
+    "size": 2398336,
+    "sha256": "d16239a44058baa246988eef121ec7d15cf382fafae4815c62a3d361bd6c0148",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Three sound files derive from AddmusicK and are for non-commercial use.",
+    "Started in Peel without data: asks for the ROM with its own file list."
+  ]
+}

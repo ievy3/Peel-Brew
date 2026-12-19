@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "pet-the-cat",
+      "version": "v0.3.0",
+      "sha256": "d6a0449d91c0ae558a4e3e149597b7457dcb2c27a3aac23b8a702cb1d41db629",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Petted 104 cats, bought a multiplier, saved and quit, and found the same numbers after starting again."
+    }
+  ]
+}

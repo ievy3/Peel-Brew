@@ -1,0 +1,63 @@
+{
+  "id": "doomrpg",
+  "universal_db": null,
+  "title": "Doom RPG RE",
+  "developer": "iNdioNicarao",
+  "category": "rpg",
+  "install_name": "DoomRPG.3dsx",
+  "page": "https://github.com/iNdioNicarao/DoomRPG-RE-3DS",
+  "license": {
+    "spdx": "GPL-3.0-only",
+    "url": "https://github.com/iNdioNicarao/DoomRPG-RE-3DS/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "description": {
+    "en": "A turn-based role-playing game in the Doom world, from 2005.",
+    "ko": "2005년에 나온 Doom 세계관의 턴제 RPG입니다.",
+    "zh-cn": "2005 年推出的 Doom 世界观回合制 RPG。",
+    "zh-hant": "2005 年推出的 Doom 世界觀回合制 RPG。"
+  },
+  "controls": "D-pad: move, A: attack or use, L/R: strafe, X/Y: weapon, START: menu",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Doom RPG (phone, BREW version)",
+    "files": "doomrpg.bar",
+    "folder": "peel/save/Azahar/sdmc/3ds/doomrpg",
+    "setup": {
+      "en": "Unpack doomrpg.bar on a PC first and copy the loose files.",
+      "ko": "먼저 PC에서 doomrpg.bar를 풀고 안의 파일들을 복사하세요.",
+      "zh-cn": "请先在电脑上解包 doomrpg.bar，再复制其中的文件。",
+      "zh-hant": "請先在電腦上解開 doomrpg.bar，再複製其中的檔案。"
+    }
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/doomrpg/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/doomrpg-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/doomrpg-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.1.2",
+    "released": "2026-09-19",
+    "url": "https://github.com/iNdioNicarao/DoomRPG-RE-3DS/releases/download/v1.1.2/DoomRPG.3dsx",
+    "size": 1097192,
+    "sha256": "c882db2db066d1eae7dca220f1fae47f249604a8680049a00db336f96e6018fd",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The project README links to game data: never repeat that link.",
+    "Started in Peel without data: says which file is missing."
+  ]
+}

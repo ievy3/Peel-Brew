@@ -1,0 +1,11 @@
+/build/
+/release/
+/database/generated/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+/private/
+/database/source/held.json
+/tests/device/local.env
+/assets/out/

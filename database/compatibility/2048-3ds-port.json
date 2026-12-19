@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "2048-3ds-port",
+      "version": "v1.1.1",
+      "sha256": "fba1c58729e08699bb364be77055077dd28b832f5c971036e1609cc500f6dfc0",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Merged tiles with the D-pad up to 64 (592 points)."
+    }
+  ]
+}

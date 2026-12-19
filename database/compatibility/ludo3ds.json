@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "ludo3ds",
+      "version": "v0.4.0",
+      "sha256": "149a8242f74d77a1e8c28a14e51e4b9c62d9df9821b7c7a13425ddf0cc00147a",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Played about 40 turns against the second player; figures left home and went round the board."
+    }
+  ]
+}

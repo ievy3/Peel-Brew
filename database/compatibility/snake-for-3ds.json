@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "snake-for-3ds",
+      "version": "v1.3",
+      "sha256": "3b5347f3b7f2a49bf3a622b06d0b9ab1f02ff5e24409861c81e6c5ddbddb0abf",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Steered with the D-pad and ate four times (score 4), then game over."
+    }
+  ]
+}

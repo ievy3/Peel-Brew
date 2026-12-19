@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "pickr",
+      "version": "1.1.1-1",
+      "sha256": "e71bf4ac75d2f4580adef0de29d867cb4bb2dc68453947dab9145f0dd1f1ab73",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Found the odd square twelve times in a row by touch, up to level 12, and lost a life when time ran out. 60 FPS."
+    }
+  ]
+}

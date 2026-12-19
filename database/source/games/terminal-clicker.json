@@ -1,0 +1,49 @@
+{
+  "id": "terminal-clicker",
+  "universal_db": "terminal-clicker",
+  "title": "Terminal Clicker",
+  "developer": "Sophie (necanna)",
+  "category": "idle",
+  "install_name": "Terminal Clicker.3dsx",
+  "page": "https://github.com/necanna/termiclicker3ds",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/necanna/termiclicker3ds/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "693fb1087518b10e4fa3eed4e6095a187305dc5ce4f902542e67bab47bc60605"
+  },
+  "description": {
+    "en": "A tiny text-only clicker game with upgrades.",
+    "ko": "글자로만 된 화면에서 점수를 모아 업그레이드하는 아주 작은 클리커 게임입니다.",
+    "zh-cn": "纯文字界面的小型点击放置游戏，可购买升级。",
+    "zh-hant": "純文字介面的小型點擊放置遊戲，可購買升級。"
+  },
+  "controls": "See in-game text",
+  "players": "1",
+  "extra_data": false,
+  "writes": [
+    "sdmc:/termiclicker.dat"
+  ],
+  "images": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/necanna/termiclicker3ds/fa6dc7e28d4abbbc9c7ae9062d3e460f47863ad5/TerminalClicker/icon.png",
+      "license": "MIT",
+      "basis": "file in the licensed source repository",
+      "sha256": "70095c93577423a5863d638f081897037b0b9c5329dc55033071a23974d9738c"
+    },
+    "screenshot": {
+      "file": "images/terminal-clicker-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.1-fsrelease",
+    "released": "2026-04-17",
+    "url": "https://github.com/necanna/termiclicker3ds/releases/download/v1.1-fsrelease/TerminalClicker.3dsx",
+    "size": 189488,
+    "sha256": "979c368ee0221a770be6414a612c04421134e387f43f73123274c09ea400fd46",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "pieceduel",
+  "universal_db": null,
+  "title": "PieceDuel",
+  "developer": "lafiabrew",
+  "category": "board",
+  "install_name": "PieceDuel.3dsx",
+  "page": "https://github.com/lafiabrew/3ds_pieceduel",
+  "license": {
+    "spdx": "MIT",
+    "url": "https://github.com/lafiabrew/3ds_pieceduel/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "196eb5d141b7f062064ced5edb9653651214083bc3de78d6d1409504c94bae33"
+  },
+  "description": {
+    "en": "Line up four pieces that share a trait. You choose the piece your opponent must place.",
+    "ko": "공통점이 있는 말 네 개를 한 줄로 놓는 게임입니다. 상대가 놓을 말을 내가 고릅니다.",
+    "zh-cn": "将四颗有共同特征的棋子连成一线。对手要下的棋子由你来选。",
+    "zh-hant": "將四顆有共同特徵的棋子連成一線。對手要下的棋子由你來選。"
+  },
+  "controls": "Touch or D-pad: choose, A: confirm, B: back, X: switch area",
+  "players": "1-2",
+  "extra_data": false,
+  "writes": [
+    "sdmc:/3ds/pieceduel/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/pieceduel-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/pieceduel-play.png",
+      "license": "MIT",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "v1.0.0",
+    "released": "2026-11-02",
+    "url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.3dsx",
+    "size": 298092,
+    "sha256": "afa1bcd1a2735b735bd3c79fa54a7828f929382332c3a536ed494f67640227b6",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Drawn in code, no sound.",
+    "The optional web mode uses plain HTTP; play alone needs no network."
+  ]
+}

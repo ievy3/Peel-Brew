@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "id": "eggstrike",
+      "version": "v1.0.0",
+      "sha256": "004d67c2cbf6c98c32be59d507b6e4cc505a8c88e7e1e87e6fda01de75ec086b",
+      "peel": "0.2.10",
+      "device": "RG DS Plus",
+      "os": "0.8.0",
+      "date": "2026-12-19",
+      "launch": true,
+      "reached": "gameplay",
+      "controls": true,
+      "graphics": true,
+      "sound": null,
+      "issues": {},
+      "grade": "playable",
+      "played": "Started a practice match against six computer players, fired, was beaten and reached the respawn screen at 60 FPS. The match was not finished."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cube-adventures",
+  "universal_db": "cube-adventures",
+  "title": "Cube Adventures",
+  "developer": "HiggyTiggy",
+  "category": "platformer",
+  "install_name": "Cube Adventures.3dsx",
+  "page": "https://github.com/TheHighTide/CubeAdventures",
+  "license": {
+    "spdx": "Apache-2.0",
+    "url": "https://github.com/TheHighTide/CubeAdventures/blob/HEAD/LICENSE",
+    "reviewed": "2026-12-19",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "description": {
+    "en": "A small 2D platformer. Guide the red cube through each level without touching lava.",
+    "ko": "빨간 큐브를 움직여 용암을 피하며 단계를 통과하는 작은 2D 플랫폼 게임입니다.",
+    "zh-cn": "小巧的 2D 平台游戏：操控红色方块，避开熔岩通过每一关。",
+    "zh-hant": "小巧的 2D 平台遊戲：操控紅色方塊，避開熔岩通過每一關。"
+  },
+  "controls": "D-pad: move, A: jump, START: menu",
+  "players": "1",
+  "extra_data": false,
+  "writes": [
+    "sdmc:/cube_adventures_save.dat"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/cube-adventures-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/cube-adventures-play.png",
+      "license": "Apache-2.0",
+      "basis": "our own capture of the running game"
+    }
+  },
+  "pin": {
+    "version": "0.1.0",
+    "released": "2025-03-29",
+    "url": "https://github.com/TheHighTide/CubeAdventures/releases/download/0.1.0/CubeAdventures.3dsx",
+    "size": 165200,
+    "sha256": "29fabf8db54154ad04dc9c35b07df19e97f671454e246ac9b09e1b9d42ffc88e",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "The Universal-DB image is the author avatar, not game art: never use it."
+  ]
+}

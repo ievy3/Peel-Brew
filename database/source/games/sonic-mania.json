@@ -1,0 +1,57 @@
+{
+  "id": "sonic-mania",
+  "universal_db": "sonic-mania",
+  "title": "Sonic Mania",
+  "developer": "SaturnSH2x2",
+  "category": "platformer",
+  "install_name": "SonicMania.3dsx",
+  "page": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation",
+  "license": {
+    "spdx": "RSDK-NC",
+    "url": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation/blob/HEAD/LICENSE.md",
+    "reviewed": "2026-12-19",
+    "sha256": "ed1139e9fe16b99b4af1d38327a168729b3eb2c290eb88586ca9f139a61d5b19"
+  },
+  "description": {
+    "en": "A decompilation of Sonic Mania. Made for the New 3DS.",
+    "ko": "Sonic Mania를 디컴파일해 옮긴 것입니다. New 3DS용입니다.",
+    "zh-cn": "Sonic Mania 的反编译移植，面向 New 3DS。",
+    "zh-hant": "Sonic Mania 的反組譯移植，面向 New 3DS。"
+  },
+  "controls": "D-pad: move, A/B/X/Y: jump, START: pause",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Sonic Mania (PC)",
+    "files": "Data.rsdk",
+    "folder": "peel/save/Azahar/sdmc/3ds/SonicMania",
+    "setup": {}
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/SonicMania/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/sonic-mania-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/sonic-mania-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.1.0",
+    "released": "2025-05-08",
+    "url": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation/releases/download/v1.1.0/SonicMania.3dsx",
+    "size": 3015400,
+    "sha256": "0c1c38fb31c0a0041b37a188c3c645afe8e03d4db768b2cb021f399881d92e0e",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Started in Peel without data: black screen, nothing that tells a missing file from a crash."
+  ]
+}

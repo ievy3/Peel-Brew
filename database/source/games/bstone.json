@@ -1,0 +1,64 @@
+{
+  "id": "bstone",
+  "universal_db": null,
+  "title": "Blake Stone 3DS",
+  "developer": "xXNukem, Boris I. Bendovsky",
+  "category": "shooter",
+  "install_name": "Blake Stone 3DS.3dsx",
+  "page": "https://github.com/xXNukem/bstone-3ds",
+  "license": {
+    "spdx": "GPL-2.0-or-later",
+    "url": "https://github.com/xXNukem/bstone-3ds/blob/HEAD/LICENSE.txt",
+    "reviewed": "2026-12-19",
+    "sha256": "d32647c581bcc3264177246c6e42c2e5b1bd27fcb4b100aebed1b50194dbe849"
+  },
+  "description": {
+    "en": "An engine for the 1993 shooter Blake Stone, with a live map. Violent.",
+    "ko": "1993년 슈팅 게임 Blake Stone의 엔진입니다. 아래 화면에 지도가 나옵니다. 폭력적입니다.",
+    "zh-cn": "1993 年射击游戏 Blake Stone 的引擎，下屏显示地图。含暴力内容。",
+    "zh-hant": "1993 年射擊遊戲 Blake Stone 的引擎，下螢幕顯示地圖。含暴力內容。"
+  },
+  "controls": "Circle Pad: move, L/R: strafe, A: fire, B: open, X: map",
+  "players": "1",
+  "extra_data": true,
+  "port": {
+    "original": "Blake Stone: Aliens of Gold (DOS)",
+    "files": "*.BS6 or *.BS1",
+    "folder": "peel/save/Azahar/sdmc/3ds/bstone/games/aog",
+    "setup": {
+      "en": "Planet Strike (*.VSI) goes into games/ps instead.",
+      "ko": "Planet Strike(*.VSI)는 games/ps 폴더에 넣으세요.",
+      "zh-cn": "Planet Strike（*.VSI）请放入 games/ps。",
+      "zh-hant": "Planet Strike（*.VSI）請放入 games/ps。"
+    }
+  },
+  "sound": true,
+  "writes": [
+    "sdmc:/3ds/bstone/"
+  ],
+  "images": {
+    "icon": {
+      "file": "images/bstone-icon.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing"
+    },
+    "screenshot": {
+      "file": "images/bstone-art.png",
+      "license": "GPL-3.0-or-later",
+      "basis": "our own drawing, not a screenshot"
+    }
+  },
+  "pin": {
+    "version": "v1.0.2",
+    "released": "2026-12-02",
+    "url": "https://github.com/xXNukem/bstone-3ds/releases/download/v1.0.2/bstone.3dsx",
+    "size": 1893472,
+    "sha256": "d5995b0ba6ddde0eba5294233a791c35638edd823a0f77d6dc3c572658eba541",
+    "reviewed": "2026-12-19"
+  },
+  "review_notes": [
+    "Holds a 768-byte palette and a lighting table from the engine source; no art, sound or levels.",
+    "The free shareware episode also works.",
+    "Started in Peel without data: its launcher lists the missing files."
+  ]
+}

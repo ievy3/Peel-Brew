@@ -16,7 +16,8 @@ extern const Text discover, library, settings, search, all, noResults, noResults
     card, free, of, downloading, verifying, attempt, done, doneHint, failed, version, developer, released, size, license, players,
     controls, compat, tested, notTested, knownIssues, category, theme, dark, light, sort, byName, byDate, language, system, defaultCard, ask,
     imageCache, clearCache, cleared, database, games, find, app, credits, storage, notInserted, sourcePage, menu, erase, space, show, type,
-    offline, yoursNote, changedNote, unlistedNote, updateNote, file, ports, needOriginal, needNote, needFiles, needFolder, needShow, needThen, saveFailed, catalogBroken, homebrewNote;
+    offline, yoursNote, changedNote, unlistedNote, updateNote, file, ports, needOriginal, needNote, needFiles, needFolder, needShow, needThen, saveFailed, catalogBroken, homebrewNote,
+    checkNow, checkOnOpen, checking, listNote, listCurrent, listUpdated, listFailed, listFailedNote, newApp, newAppNote;
 extern const Text grade[4];         // in the order of Grade
 constexpr int CATEGORIES = 11;
 extern const Text category_[CATEGORIES];

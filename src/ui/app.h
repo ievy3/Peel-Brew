@@ -9,6 +9,7 @@
 #include <utility>
 #include <vector>
 #include "../database/catalog.h"
+#include "../database/update.h"
 #include "../download/download.h"
 #include "../settings.h"
 #include "../storage/storage.h"
@@ -35,6 +36,8 @@ public:
     bool dirty[2] = {true, true};
     bool quit = false, openPeel = false;
     bool busy() const { return bool(download); }
+    bool checking() const { return listUpdate || reportList; }
+    void stopChecking() { listUpdate.reset(); }     // before Peel 3DS takes this process over
 
 private:
     enum Scene { Discover, Ports, Library, Setup, SCENES };
@@ -68,12 +71,29 @@ private:
     long minute = -1;
     bool online = true;
 
+    std::unique_ptr<ListUpdate> listUpdate;         // looking for a newer list, or done and waiting for a quiet moment
+    bool ownList = false;                           // the list in use was downloaded, not the one in the app
+    bool askedList = false, reportList = false;     // the user asked: say how it went
+    ListUpdate::Outcome listOutcome = ListUpdate::Outcome::Current;
+    Failure listFailure = Failure::None;
+    double lookAgain = 0, deafUntil = 0;            // deaf: a message has just opened by itself, so a press was not meant for it
+    bool tellingApp = false;
+
     const char* t(const Text& w) const { return w.in[lang]; }
     void touch() { dirty[0] = dirty[1] = true; }
     void applyLanguage();
-    void rescan();
+    void rescan(Catalog* next = nullptr);           // next: takes the place of the list in use
     bool refreshCards();                // true: another card is in, the lists were read again
     void cleanCards();
+    void loadList();
+    void lookForList();
+    void finishList();                  // only while no menu or download holds on to a game
+    bool quiet() const { return !download && menus.empty() && !searching && !credits; }
+    bool newerApp() const;
+    void tellNewApp();
+    void closeMenu();                   // by the user
+    std::string listFolder() const { return paths.state + "/list"; }
+    std::string gamePicture(const std::string& name) const;
     void refilter(const std::string& keep = {});
     void saveSettings();
     const Game* selected() const;

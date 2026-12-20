@@ -38,6 +38,23 @@ with tempfile.TemporaryDirectory() as t:
         return r, json.loads((t / 'database/generated/catalog.json').read_text(encoding='utf-8'))['games'] if r.returncode == 0 and not args else []
 
     r, games = build(ok); check([g['id'] for g in games] == ['stackmill'] and len(games[0]['images']) == 2, 'a tested game is built: ' + r.stderr)
+    online = t / 'database/online/v1'
+    (t / 'program').write_bytes(b'\x7fELF'.ljust(18, b'\0') + b'\xb7\0' + b'0.1.0-dev')
+    built = t / 'database/generated/catalog.json'
+    first = json.loads(built.read_text(encoding='utf-8'))
+    check(run('pbdb.py', 'publish').returncode == 0 and (online / 'catalog.json').read_bytes() == built.read_bytes(), 'publish')
+    check(sorted(p.name for p in (online / 'images').iterdir()) == sorted(first['pictures']) == ['stackmill-icon.png', 'stackmill-screenshot.png'], 'published pictures')
+    build(ok); check(built.read_bytes() == (online / 'catalog.json').read_bytes(), 'nothing new: the same list')
+    run('pbdb.py', 'build', '--app', '0.2.0'); later = json.loads(built.read_text(encoding='utf-8'))
+    check(later['app'] == '0.2.0' and later['revision'] > first['revision'] and later['content'] == first['content'], 'news of a new store')
+    check(run('pbdb.py', 'build', '--app', 'x y').returncode, 'bad app version')
+    (images / 'stackmill-icon.png').write_bytes(b'new'); check(run('pbdb.py', 'publish').returncode, 'a picture changed after the build')
+    check('changed since the build' in run('package.py', t / 'program', '--out', t / 'out').stderr, 'no package with another picture')
+    build(ok); check(json.loads(built.read_text(encoding='utf-8'))['content'] != first['content'], 'a new picture is a new list')
+    check(run('pbdb.py', 'publish').returncode == 0 and (online / 'images/stackmill-icon.png').read_bytes() == b'new', 'the new picture is published')
+    newest = json.loads(built.read_text(encoding='utf-8'))['revision']
+    (online / 'catalog.json').write_text(json.dumps(first), encoding='utf-8'); (images / 'stackmill-icon.png').write_bytes(b'png')
+    build(ok); check(json.loads(built.read_text(encoding='utf-8'))['revision'] > newest, 'taking a published list back needs a higher revision')
     program = t / 'program'; program.write_bytes(b'\x7fELF'.ljust(18, b'\0') + b'\xb7\0' + b'0.1.0-dev')
     z = run('package.py', program, '--out', t / 'out'); check(z.returncode == 0, 'package: ' + z.stderr)
     import zipfile

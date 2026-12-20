@@ -33,3 +33,13 @@ def record(id, data, version):
 files = [record('mars3ds', body, by['mars3ds']['version']), record('ludo3ds', body, 'v0.3.0')]
 (home / '.peel-brew.json').write_text(json.dumps({'schema': 1, 'files': files}))
 (home / 'My own homebrew with a rather long file name 한글 测试.3dsx').write_bytes(b'3DSX' + bytes(5000))
+
+# A newer list with one more game and news of a newer store, read when a render asks for it
+new = json.loads(json.dumps(by['mars3ds']))
+new.update(id='brand-new', title='A brand new game', file='Brand New.3dsx', images={'icon': 'brand-new-icon.png'}, released='2027-01-01')
+picture = (gen / 'images/mars3ds-icon.png').read_bytes()
+(tmp / 'list/images').mkdir(parents=True)
+(tmp / 'list/images/brand-new-icon.png').write_bytes(picture)
+later = {**cat, 'revision': cat['revision'] + 1, 'version': '2027.01.01', 'app': '0.2.0', 'games': cat['games'] + [new],
+         'pictures': {**cat['pictures'], 'brand-new-icon.png': {'sha256': sha(picture), 'size': len(picture)}}}
+(tmp / 'list/catalog.json').write_text(json.dumps(later, ensure_ascii=False), encoding='utf-8')

@@ -20,15 +20,15 @@ mkdir -p "$out" "$tmp/assets"
 cp -r assets/images assets/fonts "$tmp/assets/"
 openssl req -x509 -newkey rsa:2048 -nodes -days 2 -subj /CN=localhost -addext subjectAltName=DNS:localhost \
     -keyout "$tmp/key.pem" -out "$tmp/cert.pem" 2>/dev/null
-python3 tests/server.py "$tmp/cert.pem" "$tmp/key.pem" "$tmp/port" & server=$!
+python3 tests/server.py "$tmp/cert.pem" "$tmp/key.pem" "$tmp/port" "$tmp/list" & server=$!
 for _ in $(seq 100); do [ -s "$tmp/port" ] && break; sleep 0.1; done
 python3 tests/fixture.py "$tmp" "$(cat "$tmp/port")"
 run() {
     local size=$1 lang=$2 theme=${3:-dark}; local id=$2-${1%x*}; [ $theme = dark ] || id=$id-$theme
     local root=$tmp/root-$id state=$tmp/state-$id p=$out/$id
     cp -r "$tmp/cards" "$root"; mkdir -p "$state"
-    printf 'language = %s\ntheme = %s\n' $lang $theme > "$state/settings.conf"
-    sed "s|@|$p-|" tests/screens.txt | PEEL_BREW_TEST_FONTS=$fonts PEEL_BREW_TEST_CA=$tmp/cert.pem \
+    printf 'language = %s\ntheme = %s\nupdates = off\n' $lang $theme > "$state/settings.conf"
+    sed "s|@|$p-|" tests/screens.txt | PEEL_BREW_TEST_LIST=https://localhost:$(cat "$tmp/port")/list/ PEEL_BREW_TEST_FONTS=$fonts PEEL_BREW_TEST_CA=$tmp/cert.pem \
         nice "$base/host/peel-brew-host" --size "$size" --assets "$tmp/assets" --state "$state" --root "$root" --system /dev/null \
         --peel "$tmp/port" > "$p.log" 2>&1 || { echo "== $id"; grep -E 'OVERFLOW|OFF|stopped|fit|failed' "$p.log" | sort -u; return 1; }
 }

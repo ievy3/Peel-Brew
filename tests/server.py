@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""HTTPS server on localhost that misbehaves on purpose. usage: server.py CERT KEY PORTFILE"""
+"""HTTPS server on localhost that misbehaves on purpose. usage: server.py CERT KEY PORTFILE [LISTS]
+LISTS: a folder served under /list/, for the game list."""
 import http.server, os, ssl, sys, threading, time
 
 
@@ -44,7 +45,14 @@ class Handler(http.server.BaseHTTPRequestHandler):
             seen[p] = seen.get(p, 0) + 1
             first = seen[p] == 1
         start = int(self.headers['Range'][6:].split('-')[0]) if 'Range' in self.headers else 0
-        if p == '/v2':
+        if p.startswith('/list/') and len(sys.argv) > 4 and '..' not in p:
+            f = os.path.join(sys.argv[4], p[6:])
+            if os.path.isfile(f):
+                b = open(f, 'rb').read()
+                self.head(200, len(b)); self.wfile.write(b)
+            else:
+                self.head(404, 4); self.wfile.write(b'gone')
+        elif p == '/v2':
             self.head(200, len(V2)); self.wfile.write(V2)
         elif p == '/redirect':
             self.head(302, 0, Location='/ok')

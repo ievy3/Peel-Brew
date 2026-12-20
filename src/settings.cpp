@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: MIT
 #include "settings.h"
-#include <fcntl.h>
-#include <unistd.h>
+#include "storage/storage.h"
 #include <cstdio>
 #include <fstream>
 #include <map>
@@ -36,22 +35,17 @@ Settings Settings::load(const std::string& path) {
     s.card = p["card"] == "1" ? 1 : p["card"] == "2" ? 2 : 0;
     s.light = p["theme"] == "light";
     s.newest = p["sort"] == "newest";
+    s.lookForList = p["updates"] != "off";
+    s.toldApp = p["told"].substr(0, 24);
     s.cacheMb = p["cache"] == "4" ? 4 : p["cache"] == "16" ? 16 : 8;
     return s;
 }
 
 bool Settings::save(const std::string& path) const {
-    char text[160];
-    const int n = snprintf(text, sizeof text, "language = %s\ntheme = %s\ncard = %s\nsort = %s\ncache = %d\n", language < 0 ? "system" : LANGUAGE_CODES[language],
-        light ? "light" : "dark", card == 1 ? "1" : card == 2 ? "2" : "ask", newest ? "newest" : "name", cacheMb);
-    const auto tmp = path + ".new";
-    const int fd = open(tmp.c_str(), O_WRONLY | O_CREAT | O_TRUNC | O_NOFOLLOW | O_CLOEXEC, 0644);
-    if (fd < 0) return false;
-    const bool ok = write(fd, text, size_t(n)) == n && !fsync(fd);
-    close(fd);
-    if (ok && !rename(tmp.c_str(), path.c_str())) return true;
-    unlink(tmp.c_str());
-    return false;
+    char text[256];
+    const int n = snprintf(text, sizeof text, "language = %s\ntheme = %s\ncard = %s\nsort = %s\ncache = %d\nupdates = %s\ntold = %s\n", language < 0 ? "system" : LANGUAGE_CODES[language],
+        light ? "light" : "dark", card == 1 ? "1" : card == 2 ? "2" : "ask", newest ? "newest" : "name", cacheMb, lookForList ? "on" : "off", toldApp.c_str());
+    return n > 0 && n < int(sizeof text) && replaceFile(path, text);
 }
 
 int Settings::effectiveLanguage(const std::string& systemConf) const {

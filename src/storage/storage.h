@@ -89,3 +89,5 @@ public:
 
 std::string hashFile(int fd, const std::atomic<bool>* stop = nullptr);     // empty on a read error or when stopped
 std::string partName(const std::string& id);
+// Writes a whole file of our own: after a power cut either the old or the new text is there.
+bool replaceFile(const std::string& path, const std::string& text);

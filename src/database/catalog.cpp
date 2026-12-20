@@ -2,6 +2,8 @@
 #include "catalog.h"
 #include <algorithm>
 #include <cctype>
+#include <cstdio>
+#include <cstdlib>
 #include <cstring>
 #include <fstream>
 #include <iterator>
@@ -31,21 +33,46 @@ bool allowedUrl(const std::string& url, bool redirect) {
     return redirect && (host == "release-assets.githubusercontent.com" || host == "objects.githubusercontent.com");
 }
 
+bool listUrl(const std::string& url) {
+#ifdef PEEL_BREW_TEST
+    if (!url.compare(0, 18, "https://localhost:")) return true;
+#endif
+    const std::string base = LIST_ADDRESS;
+    if (url.compare(0, base.size(), base) || url.find("..") != std::string::npos) return false;
+    return std::all_of(url.begin() + long(base.size()), url.end(), [](unsigned char c) { return c < 128 && (isalnum(c) || c == '-' || c == '.' || c == '/'); });
+}
+
+bool newerVersion(const std::string& a, const std::string& b) {
+    int x[3] = {}, y[3] = {};
+    if (sscanf(a.c_str(), "%6d.%6d.%6d", x, x + 1, x + 2) != 3 || sscanf(b.c_str(), "%6d.%6d.%6d", y, y + 1, y + 2) != 3) return false;
+    for (int i = 0; i < 3; ++i) if (x[i] != y[i]) return x[i] > y[i];
+    return a.find('-') == std::string::npos && b.find('-') != std::string::npos;
+}
+
+static bool isHash(const std::string& s) { return s.size() == 64 && s.find_first_not_of("0123456789abcdef") == std::string::npos; }
+
 static Grade grade(const std::string& s) {
     return s == "playable" ? Grade::Playable : s == "partial" ? Grade::Partial : s == "broken" ? Grade::Broken : Grade::Untested;
 }
 
 Catalog Catalog::load(const std::string& path) {
-    static const char* codes[LANGUAGES] = {"en", "ko", "zh-cn", "zh-hant"};
     std::ifstream in(path, std::ios::binary);
     if (!in) throw std::runtime_error("catalogue missing");
     std::string text(std::istreambuf_iterator<char>(in), {});
-    if (text.size() > 4 * 1024 * 1024) throw std::runtime_error("catalogue too large");
+    return parse(text);
+}
+
+Catalog Catalog::parse(const std::string& text) {
+    static const char* codes[LANGUAGES] = {"en", "ko", "zh-cn", "zh-hant"};
+    if (text.size() > MAX_LIST) throw std::runtime_error("catalogue too large");
     const auto root = json::parse(text);
     if (root["schema"].integer() != 1) throw std::runtime_error("catalogue schema not supported");
     Catalog c;
     c.version = root["version"].str();
     c.content = root["content"].str();
+    c.revision = std::max<int64_t>(0, root["revision"].integer());
+    c.app = root["app"].str();
+    if (c.app.size() > 24 || c.app.find_first_not_of("0123456789abcdefghijklmnopqrstuvwxyz.-") != std::string::npos) c.app.clear();
     std::set<std::string> ids, files;
     for (const auto& g : root["games"].items) {
         Game o;
@@ -72,12 +99,16 @@ Catalog Catalog::load(const std::string& path) {
         };
         auto lower = o.file;
         std::transform(lower.begin(), lower.end(), lower.begin(), [](unsigned char ch) { return char(tolower(ch)); });
-        const bool hash = o.sha256.size() == 64 && o.sha256.find_first_not_of("0123456789abcdef") == std::string::npos;
-        if (!safeId(o.id) || !safeFileName(o.file) || !hash || !allowedUrl(o.url, false) || o.title.empty() ||
+        if (!safeId(o.id) || !safeFileName(o.file) || !isHash(o.sha256) || !allowedUrl(o.url, false) || o.title.empty() ||
             (!o.original.empty() && (o.dataFiles.empty() || o.dataFolder.empty())) ||
             o.size <= 0 || o.size > MAX_FILE || g["format"].str() != "3dsx" || !ids.insert(o.id).second || !files.insert(lower).second)
             throw std::runtime_error("catalogue entry rejected: " + o.id);
         o.icon = image("icon"); o.screenshot = image("screenshot");
+        for (auto& name : {o.icon, o.screenshot}) {
+            const auto& p = root["pictures"][name];
+            const Picture picture{p["sha256"].str(), p["size"].integer()};
+            if (!name.empty() && isHash(picture.sha256) && picture.size > 0 && picture.size <= int64_t(MAX_PICTURE)) c.pictures[name] = picture;
+        }
         c.games.push_back(std::move(o));
     }
     if (c.games.empty()) throw std::runtime_error("catalogue is empty");

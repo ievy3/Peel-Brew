@@ -1,0 +1,2136 @@
+{
+  "schema": 1,
+  "version": "2026.12.20",
+  "revision": 202612200127,
+  "content": "e76ff54930f4",
+  "app": "0.1.0-dev",
+  "license": "GPL-3.0-or-later",
+  "credit": "Data from Universal-DB by Universal-Team",
+  "pictures": {
+    "2048-3d-icon.png": {
+      "sha256": "b2665991bf585212cb554772cd9e0690480d1bb1971e8ceafe3ea30185e3f89f",
+      "size": 2332
+    },
+    "2048-3d-screenshot.png": {
+      "sha256": "598dca83559343b89ea9521ed2e54e8994e020be38569ba19989de83dbc2532a",
+      "size": 5834
+    },
+    "2048-3ds-port-icon.png": {
+      "sha256": "dd6dcfdd56e1b5e8ad2c8c4e3bd95e6a81c5e6db2d409a445a572bc38bdef420",
+      "size": 2758
+    },
+    "2048-3ds-port-screenshot.png": {
+      "sha256": "e5be912048d4a36419f85ddb7594373fe961063ecc3b78643dcfe1dc1bf9401e",
+      "size": 3698
+    },
+    "3delf-icon.png": {
+      "sha256": "e3f7376157f22fe03cf821b6bcf9e46d5d09aceb39b92f81896fee41a0d4a757",
+      "size": 214
+    },
+    "3delf-screenshot.png": {
+      "sha256": "5f2d1db7f873534c8781b3352f756212ec1fc2d5b671c746c5baf0f4989cb282",
+      "size": 20938
+    },
+    "acww-port-icon.png": {
+      "sha256": "c3e84d20dc7ed71d9cd1d27280a24aa9b41533b8798d445f12a27b82b08b4c59",
+      "size": 2135
+    },
+    "acww-port-screenshot.png": {
+      "sha256": "a6d1b6606c1fd291fe2368f9eb67e2ff6a8dd451c278fb69e0e0b4f369bf512a",
+      "size": 17185
+    },
+    "bstone-icon.png": {
+      "sha256": "749421dc2e8d85bc690b4978d60ff5b5d81fab872070b63679c53c01a5943c8c",
+      "size": 1395
+    },
+    "bstone-screenshot.png": {
+      "sha256": "63527da48c699161c51a879b48f2973add31f74201c6cce984693087bf708cbf",
+      "size": 30825
+    },
+    "bugdom-icon.png": {
+      "sha256": "0e5c3cba28a2fea778297d40acc086527314b239e2e2ecd3dd872197c9626298",
+      "size": 3173
+    },
+    "bugdom-screenshot.png": {
+      "sha256": "6a3594260b5d7178818b86203e9098c2183dd2584225b2d36641e558329b94ee",
+      "size": 177004
+    },
+    "chess-quest-icon.png": {
+      "sha256": "ea17e8a3d04d35f9ae021831faabc7fc8e5a6b638fee0e2001665d57c04851dc",
+      "size": 2011
+    },
+    "chess-quest-screenshot.png": {
+      "sha256": "2e8b98c7e93323f5516b9f59d4fb023abefc10b6a5785fb679310ec0f7dcf591",
+      "size": 32871
+    },
+    "cro-mag-rally-icon.png": {
+      "sha256": "c8f96acfa84a57fe94092bfd626f171c93b14e35c376a360fd92717822b0c453",
+      "size": 2845
+    },
+    "cro-mag-rally-screenshot.png": {
+      "sha256": "d72fb0fca86f4324755654491b49a41e5bbf9eaf6def5b677e10cb0bcbc3c06d",
+      "size": 149754
+    },
+    "ctr-3d-icon.png": {
+      "sha256": "8cd5d5769533b9355be225bf7994204583f9a1dfc558e7d53d37bd84e3f8d9ee",
+      "size": 2244
+    },
+    "ctr-3d-screenshot.png": {
+      "sha256": "f8ff1233450737af6552cdd12ab42ab0261bb0016d2476965292ece0b6ff7019",
+      "size": 29222
+    },
+    "cube-adventures-icon.png": {
+      "sha256": "dd58b54ea2ecf46019d3921fd2b6a77e3c5205ee897dcc4ca47961c27eece888",
+      "size": 1723
+    },
+    "cube-adventures-screenshot.png": {
+      "sha256": "43c3d52acc30313752b37b4ca6b1d79ea87552fa2b4220925aadcc466eec2c7c",
+      "size": 2047
+    },
+    "dethrace-icon.png": {
+      "sha256": "99615de6a7191928d3beb9e3c15156c35845693852d006f14838ef68dbf4d487",
+      "size": 2454
+    },
+    "dethrace-screenshot.png": {
+      "sha256": "762e785c25743b8ec1a277b5785ea49b6ea08a4bf0a086cd32550c9e3bd6e3af",
+      "size": 21654
+    },
+    "devilutionx-icon.png": {
+      "sha256": "5aa2a8de51b559e266fb4aae735e8e59b37065fe9932b593d0aec81ef2781603",
+      "size": 2027
+    },
+    "devilutionx-screenshot.png": {
+      "sha256": "2768d78c460f3be388a16507f4fde3c7ae53494ced4966b8044c068d8a1477bb",
+      "size": 20970
+    },
+    "doomrpg-icon.png": {
+      "sha256": "3aa0889b6a1c03da3f618cb713d611cd805b6fab2c3346e460f5424224fd9a63",
+      "size": 1525
+    },
+    "doomrpg-screenshot.png": {
+      "sha256": "d6f9b17c31ddfc61e89a3c4e93e48948ebde9020559660fddfb5e8eb2d83a261",
+      "size": 22662
+    },
+    "eggstrike-icon.png": {
+      "sha256": "d0729aea04a5e3cf26614bbc8cb9c0dd72fe6bf299e2020ba0ae254e9614a838",
+      "size": 2075
+    },
+    "eggstrike-screenshot.png": {
+      "sha256": "22f9b8b11b8527807bd5c6dcb99a7f26b40394928bd74e9236a093e0d2d416a1",
+      "size": 41779
+    },
+    "freeciv3ds-icon.png": {
+      "sha256": "a5181e443f25d9fdd7ad4b1ccd3cf916e5386a99e12e6e17ad9536ffe995a4a1",
+      "size": 5157
+    },
+    "freeciv3ds-screenshot.png": {
+      "sha256": "e6918f24ed3605e3e38b84b967ebb7bfdf1627196f9f96072af51aef2ab5b7ff",
+      "size": 29327
+    },
+    "gdiffuser-icon.png": {
+      "sha256": "94fcb006989311a98d9e3ffa1867232cc2d404bfe7b25bd1efc24e5c63ae140a",
+      "size": 2034
+    },
+    "gdiffuser-screenshot.png": {
+      "sha256": "d105bb4fe46b59e2e489e22b89574772b7f0c7703abb7c25a514f8612bba44fc",
+      "size": 36261
+    },
+    "hexisopath-icon.png": {
+      "sha256": "485d2e178422ed9b2071ffc2ab04da9d038fe2fa4bd5a33e104f238c368a0b34",
+      "size": 3088
+    },
+    "hexisopath-screenshot.png": {
+      "sha256": "23b151eedf2ded94d4933f1aab42e6c267b29b2f1322adc46af4d17f96fdfbd8",
+      "size": 12620
+    },
+    "hk3ds-icon.png": {
+      "sha256": "b4eb0d14e64237de38a86fd978a6cd700335d978f22fb157c68a7cca67e505dd",
+      "size": 2494
+    },
+    "hk3ds-screenshot.png": {
+      "sha256": "54d8bb7bd9c6a20501f8802ca8820986ee7135202de51a95646aae0e69013e8f",
+      "size": 26033
+    },
+    "jfsw-icon.png": {
+      "sha256": "d52f01c8e258394e7feb8b60ae0f606f2deff80738d0b60b254b525ca316bddb",
+      "size": 2365
+    },
+    "jfsw-screenshot.png": {
+      "sha256": "b22c61e89f260c492a84d3ad3b8cd9ea5126a855890ff05e99dd1026af40f839",
+      "size": 19403
+    },
+    "ludo3ds-icon.png": {
+      "sha256": "c7bfca90ae91a79dfbd37af12be01a3fdabf6bd323f3e5d87f5c0667f25cf83e",
+      "size": 2112
+    },
+    "ludo3ds-screenshot.png": {
+      "sha256": "591baf6a5ac9742616ae6bc32e0bdd069adac29ec5fa5002cd127a3ab255f532",
+      "size": 14691
+    },
+    "many-bricks-icon.png": {
+      "sha256": "2b8f93b17ae930dfae17421067d8290f2d2eb5346e8e9ae1c49e291652875bc5",
+      "size": 2565
+    },
+    "many-bricks-screenshot.png": {
+      "sha256": "bf55e02033493f764b4e4befc64b7b9b89da02b8df0fd83948df219463658f54",
+      "size": 27206
+    },
+    "mars3ds-icon.png": {
+      "sha256": "28e1423f6fd2408cccca83ec87e51c394e915385f10b5ccb39476c3404dab17b",
+      "size": 1284
+    },
+    "mars3ds-screenshot.png": {
+      "sha256": "240ad8128a50a96d022de0291c71ef879f2f490decd38f64c640d48f9fe07bb5",
+      "size": 38646
+    },
+    "mazethingie-icon.png": {
+      "sha256": "8a6ab530b87592e62f813d9b101a73584fedf586e48f835393c34d54a0161e6a",
+      "size": 2112
+    },
+    "mazethingie-screenshot.png": {
+      "sha256": "3e28f05bcf32846fc4b2a007dba69d100ce50da38054599696a61caf28d254d5",
+      "size": 3020
+    },
+    "nblood-icon.png": {
+      "sha256": "3ad24e154c9c31582c61f34db3a4816fb63f84e033e7405a700caa577cd63b74",
+      "size": 2338
+    },
+    "nblood-screenshot.png": {
+      "sha256": "d1cdbf7db1a99a79205ff6bfafcce2786cfc9a2fcfe8611ac97d56da01c6ec97",
+      "size": 22723
+    },
+    "pet-the-cat-icon.png": {
+      "sha256": "c60b721b9fdb6f37d57563a43f5e8ee9ca2e8e3f38980f433f104425a16cd441",
+      "size": 2559
+    },
+    "pet-the-cat-screenshot.png": {
+      "sha256": "4dbe7889e2df70147251ef644c53c4de31a325faf69025d37d14580e9ac63e9a",
+      "size": 3323
+    },
+    "pickr-icon.png": {
+      "sha256": "c5bc1aca6aa2ce11462bb57f2e2441de53dd2444f6a18b43a95d06a1dbf80db3",
+      "size": 2207
+    },
+    "pickr-screenshot.png": {
+      "sha256": "ba28d2624dbfe2b496ff65ba3b266aa95eada040cc813ecdbf44c1d88425eb09",
+      "size": 3395
+    },
+    "pieceduel-icon.png": {
+      "sha256": "db1d00992b52908248bcbe6469dbe0d8fe48c3982648c69cb32b2dda7dc310d4",
+      "size": 2194
+    },
+    "pieceduel-screenshot.png": {
+      "sha256": "90de15f714bd09f4fa721cac5d0522e6ab16c3c05bcd3ea76c569f16c802e184",
+      "size": 17924
+    },
+    "postal-1-icon.png": {
+      "sha256": "1c3321716d8f03bf5eb764406d6bfa041c0234b6d4a5853b62a80e198adc7874",
+      "size": 1593
+    },
+    "postal-1-screenshot.png": {
+      "sha256": "b2d1e7835dec96201a8df0b8b3b13ccf51264ed42721baad6255c07640c71615",
+      "size": 14555
+    },
+    "prboom-plus-icon.png": {
+      "sha256": "9b3a23fec5b4741547f42dd7f956616986b0e7de70d9a38682c921104520c2c9",
+      "size": 2462
+    },
+    "prboom-plus-screenshot.png": {
+      "sha256": "ea1d385121694732be46e33dede367b0f1c9dc12da93cee4780d5be234f7a4ea",
+      "size": 20399
+    },
+    "project-3ds-icon.png": {
+      "sha256": "a1a5a1704cab7f5d65abeee0a05d6056e0a8a6c36030ba155c3d91d6d1d84d8c",
+      "size": 2474
+    },
+    "project-3ds-screenshot.png": {
+      "sha256": "a0f69be47880f44dbf9807cdd9ae6a9f0130e189ba7a20b05a7a54f988263cf1",
+      "size": 25073
+    },
+    "quake3ds-icon.png": {
+      "sha256": "829fb3dfff38e88ec1c2794fcc07f3b1d4e7f258a56f95f3f86ebf95fcea674b",
+      "size": 2187
+    },
+    "quake3ds-screenshot.png": {
+      "sha256": "ebfff04761e1b63bb510c4c5edcce253b013d37310ea19ff7824b7830feaeac3",
+      "size": 42130
+    },
+    "rubido-icon.png": {
+      "sha256": "1215685116c10c2027b0385e5d038a9c4b2aeb3857c2881f944cc0e3675f08fd",
+      "size": 3244
+    },
+    "rubido-screenshot.png": {
+      "sha256": "e4db23cd2aef940bd2294b909efdcf118bace718903a85943bccb5a1db988ffa",
+      "size": 19033
+    },
+    "sm-3ds-icon.png": {
+      "sha256": "530a59f08c65684c140579d1ed53bd8d221ee15b001c43b51131f69418441f02",
+      "size": 2637
+    },
+    "sm-3ds-screenshot.png": {
+      "sha256": "61bb04e044a4ca5ac9ab778d2dc90d66177cea7e3838d4f6b17d78df16a32a65",
+      "size": 31439
+    },
+    "smw3ds-icon.png": {
+      "sha256": "d470f846b3cf4ce5ee7fe6bf831e3988507f9566a6f4dfa9a9fb94c49650d81f",
+      "size": 2559
+    },
+    "smw3ds-screenshot.png": {
+      "sha256": "a9cb9aef448fef60285adb7817a9246d3699d953b23357630f2d9f3c3509db6d",
+      "size": 19128
+    },
+    "snake-for-3ds-icon.png": {
+      "sha256": "f87c98c6b50fc7b9d8e9016fe6bfebfe7513d173b4c4531c6be1e4d3a98af532",
+      "size": 144
+    },
+    "snake-for-3ds-screenshot.png": {
+      "sha256": "1846c05fdf9cd67b03e7cf46d5fb3604b704155606805a9a0d5105db1e8bed16",
+      "size": 10234
+    },
+    "sonic-cd-icon.png": {
+      "sha256": "8e58e231c1bed82da1d6857f20e01d7f231f41217270e74cd06716c443813e9f",
+      "size": 2185
+    },
+    "sonic-cd-screenshot.png": {
+      "sha256": "8e31b2985d8adcb99bd16203dff6a57db4df8a6e318389e957b7603f449db789",
+      "size": 30309
+    },
+    "sonic-mania-icon.png": {
+      "sha256": "e245418a1d90dabdff43106b8a10f90904f7a716411370b983ba6afaaa087329",
+      "size": 2877
+    },
+    "sonic-mania-screenshot.png": {
+      "sha256": "0ed9cb6c9570fe2ecc79cff3d69c78204f573719c5706cf41df32bb93a3b3ddd",
+      "size": 27756
+    },
+    "stackmill-icon.png": {
+      "sha256": "bae981991f4c73cd958d805e259727ea886b8fd1fb1eff285786be6b9f3c1fc2",
+      "size": 1915
+    },
+    "stackmill-screenshot.png": {
+      "sha256": "437cab588f106653576de6d285454780ae680f6101238989b53ecc3821bda9a3",
+      "size": 40287
+    },
+    "terminal-clicker-icon.png": {
+      "sha256": "2be9af88fd51ea6ff27f2ad5d4e54961764a54706612b67a289517d7ef848ea9",
+      "size": 641
+    },
+    "terminal-clicker-screenshot.png": {
+      "sha256": "f4b4b0f178090a81a73a5555fc4abda88227838253ca08ed3cfb6c7c3096bfc8",
+      "size": 5674
+    },
+    "th06-icon.png": {
+      "sha256": "2ef9eab6285eb6be443761c157b81b4c2ee7f1e5ca12c68aed0d8b8a9fb45a1a",
+      "size": 5418
+    },
+    "th06-screenshot.png": {
+      "sha256": "1bea273d83c9eefbb6d2a15cf3400085b9665f90ad9e4def30bf76fd0de88fa5",
+      "size": 40231
+    },
+    "xash3ds-icon.png": {
+      "sha256": "d1806c2d48ea200cce5865c5d3c3e3f3e88471f6bf6c2c64d55f15185f3aa138",
+      "size": 2010
+    },
+    "xash3ds-screenshot.png": {
+      "sha256": "dc544c56e7f792727d0a0cb956667291b6a628db83a4438da4e36efab1e32a2c",
+      "size": 31184
+    },
+    "z3r-3ds-icon.png": {
+      "sha256": "8d90fcc08c8df82b919014a0f891959eafc85eb02bfb3f0c37753698768d4307",
+      "size": 2453
+    },
+    "z3r-3ds-screenshot.png": {
+      "sha256": "d3aa57a0525800d79f6dac6ceaa866675f5c0f8e26833696261b434a6bfb314b",
+      "size": 20972
+    },
+    "znax-icon.png": {
+      "sha256": "4db64c2b7aa69a2b5c1e75468e9bbaac100d2e128b7965a7ab741b9ba5c22ba7",
+      "size": 2640
+    },
+    "znax-screenshot.png": {
+      "sha256": "a21385af31f02cf39aabf04d72e3c96b330459f657cc8c1c99efe2f2330b8503",
+      "size": 11092
+    }
+  },
+  "games": [
+    {
+      "id": "2048-3ds-port",
+      "title": "2048 3DS Port",
+      "developer": "Carlos '0rientd' Henrique",
+      "category": "puzzle",
+      "description": {
+        "en": "Slide the tiles and merge equal numbers until you reach 2048.",
+        "ko": "타일을 밀어 같은 숫자를 합치며 2048을 만드는 퍼즐입니다.",
+        "zh-cn": "滑动方块，合并相同数字，直到拼出 2048。",
+        "zh-hant": "滑動方塊，合併相同數字，直到拼出 2048。"
+      },
+      "controls": "D-pad",
+      "players": "1",
+      "version": "v1.1.1",
+      "released": "2026-03-19",
+      "size": 136500,
+      "sha256": "fba1c58729e08699bb364be77055077dd28b832f5c971036e1609cc500f6dfc0",
+      "url": "https://github.com/0rientd/2048-port-3ds/releases/download/v1.1.1/2048-port-3ds.3dsx",
+      "file": "2048 3DS Port.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/0rientd/2048-port-3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/0rientd/2048-port-3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "2048-3ds-port-icon.png",
+        "screenshot": "2048-3ds-port-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "2048-3d",
+      "title": "2048-3D",
+      "developer": "Jasper Peters",
+      "category": "puzzle",
+      "description": {
+        "en": "Slide numbered tiles and merge equal ones to reach 2048 and beyond.",
+        "ko": "숫자 타일을 밀어 같은 수끼리 합치는 퍼즐입니다. 2048과 그 너머를 노려 보세요.",
+        "zh-cn": "滑动数字方块，合并相同的数字，目标是 2048 甚至更高。",
+        "zh-hant": "滑動數字方塊，合併相同的數字，目標是 2048 甚至更高。"
+      },
+      "controls": "D-pad: slide, X: restart, START: quit",
+      "players": "1",
+      "version": "0.3.2",
+      "released": "2016-02-13",
+      "size": 446104,
+      "sha256": "575530a07b11a04abb2b265b98b3d1759aaab7ccf2ddbb2bdd0d79a31b0ed646",
+      "url": "https://github.com/MrJPGames/2048-3D/releases/download/0.3.2/2048-3D.3dsx",
+      "file": "2048-3D.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/MrJPGames/2048-3D",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/MrJPGames/2048-3D/blob/HEAD/LICENCE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "2048-3d-icon.png",
+        "screenshot": "2048-3d-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "3delf",
+      "title": "3DElf",
+      "developer": "StackZ",
+      "category": "card",
+      "description": {
+        "en": "A card game where everyone builds number rows outward from the elevens. Play with the computer or pass the device around. Choose English on first start.",
+        "ko": "11번 카드부터 숫자를 양쪽으로 이어 붙이는 카드게임입니다. 컴퓨터와 하거나 여럿이 돌아가며 할 수 있습니다. 첫 실행 때 영어를 고를 수 있습니다.",
+        "zh-cn": "从 11 开始向两侧依次接龙的数字纸牌游戏。可与电脑对战或多人轮流游玩。首次启动时可选择英语。",
+        "zh-hant": "從 11 開始向兩側依序接龍的數字紙牌遊戲。可與電腦對戰或多人輪流遊玩。首次啟動時可選擇英語。"
+      },
+      "controls": "Touch or D-pad + A",
+      "players": "1+",
+      "version": "v0.2.0",
+      "released": "2020-10-07",
+      "size": 501220,
+      "sha256": "e30e6557410b8948561e314991aba3cfa8d6cdb5d7fd47c9c0af56513a15bbed",
+      "url": "https://github.com/SuperSaiyajinStackZ/3DElf/releases/download/v0.2.0/3DElf.3dsx",
+      "file": "3DElf.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SuperSaiyajinStackZ/3DElf",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/SuperSaiyajinStackZ/3DElf/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "3delf-icon.png",
+        "screenshot": "3delf-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "acww-port",
+      "title": "acww-port",
+      "developer": "toomium, Lucina",
+      "category": "adventure",
+      "description": {
+        "en": "A port of Animal Crossing: Wild World with a wide screen.",
+        "ko": "Animal Crossing: Wild World를 넓은 화면으로 즐기는 이식판입니다.",
+        "zh-cn": "支持宽屏的 Animal Crossing: Wild World 移植版。",
+        "zh-hant": "支援寬螢幕的 Animal Crossing: Wild World 移植版。"
+      },
+      "controls": "Circle Pad: walk, buttons and touch as on the DS",
+      "players": "1",
+      "version": "v0.5.0",
+      "released": "2026-12-02",
+      "size": 4854240,
+      "sha256": "52ee70a7381a22df9c19c8c070709e7994030344ba5a80d0c9db2fd0ec94c5a6",
+      "url": "https://github.com/toomium/acww-port/releases/download/v0.5.0/acww.3dsx",
+      "file": "acww-port.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/toomium/acww-port",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/toomium/acww-port/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Animal Crossing: Wild World (DS, USA Rev 1)",
+        "files": "game.nds",
+        "folder": "peel/save/Azahar/sdmc/3ds/acww",
+        "setup": {
+          "en": "Copy your ROM and name it game.nds.",
+          "ko": "롬을 복사하고 이름을 game.nds로 바꾸세요.",
+          "zh-cn": "复制 ROM 并改名为 game.nds。",
+          "zh-hant": "複製 ROM 並改名為 game.nds。"
+        }
+      },
+      "images": {
+        "icon": "acww-port-icon.png",
+        "screenshot": "acww-port-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "bstone",
+      "title": "Blake Stone 3DS",
+      "developer": "xXNukem, Boris I. Bendovsky",
+      "category": "shooter",
+      "description": {
+        "en": "An engine for the 1993 shooter Blake Stone, with a live map. Violent.",
+        "ko": "1993년 슈팅 게임 Blake Stone의 엔진입니다. 아래 화면에 지도가 나옵니다. 폭력적입니다.",
+        "zh-cn": "1993 年射击游戏 Blake Stone 的引擎，下屏显示地图。含暴力内容。",
+        "zh-hant": "1993 年射擊遊戲 Blake Stone 的引擎，下螢幕顯示地圖。含暴力內容。"
+      },
+      "controls": "Circle Pad: move, L/R: strafe, A: fire, B: open, X: map",
+      "players": "1",
+      "version": "v1.0.2",
+      "released": "2026-12-02",
+      "size": 1893472,
+      "sha256": "d5995b0ba6ddde0eba5294233a791c35638edd823a0f77d6dc3c572658eba541",
+      "url": "https://github.com/xXNukem/bstone-3ds/releases/download/v1.0.2/bstone.3dsx",
+      "file": "Blake Stone 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/xXNukem/bstone-3ds",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/xXNukem/bstone-3ds/blob/HEAD/LICENSE.txt",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Blake Stone: Aliens of Gold (DOS)",
+        "files": "*.BS6 or *.BS1",
+        "folder": "peel/save/Azahar/sdmc/3ds/bstone/games/aog",
+        "setup": {
+          "en": "Planet Strike (*.VSI) goes into games/ps instead.",
+          "ko": "Planet Strike(*.VSI)는 games/ps 폴더에 넣으세요.",
+          "zh-cn": "Planet Strike（*.VSI）请放入 games/ps。",
+          "zh-hant": "Planet Strike（*.VSI）請放入 games/ps。"
+        }
+      },
+      "images": {
+        "icon": "bstone-icon.png",
+        "screenshot": "bstone-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "bugdom",
+      "title": "Bugdom",
+      "developer": "Pangea Software, carrotcreamsoup",
+      "category": "adventure",
+      "description": {
+        "en": "Save the ladybugs in this 3D adventure from 1999. The complete game, released again with permission.",
+        "ko": "1999년 3D 어드벤처로, 무당벌레를 구하는 게임입니다. 허가를 받아 전체가 다시 공개되었습니다.",
+        "zh-cn": "1999 年的 3D 冒险游戏，拯救瓢虫。经许可重新发布的完整游戏。",
+        "zh-hant": "1999 年的 3D 冒險遊戲，拯救瓢蟲。經許可重新發布的完整遊戲。"
+      },
+      "controls": "D-pad: move, A: jump, B: roll up, Y: kick, X: buddy bug",
+      "players": "1",
+      "version": "v1.0.0",
+      "released": "2025-01-25",
+      "size": 37538584,
+      "sha256": "079bad458f09b83bd98de9b66f24ecb28aedbc5842dff3fee2a9a0fb2f2ff7a9",
+      "url": "https://github.com/carrotcreamsoup/Bugdom/releases/download/v1.0.0/Bugdom.3dsx",
+      "file": "Bugdom.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/carrotcreamsoup/Bugdom",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://github.com/carrotcreamsoup/Bugdom/blob/HEAD/LICENSE.md",
+      "extra_data": false,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": ""
+      },
+      "images": {
+        "icon": "bugdom-icon.png",
+        "screenshot": "bugdom-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "chess-quest",
+      "title": "Chess Quest 3DS",
+      "developer": "LunaSkyx",
+      "category": "board",
+      "description": {
+        "en": "Chess against 12 computer opponents, with training. Online play is optional.",
+        "ko": "컴퓨터 상대 12명과 두는 체스입니다. 연습 기능도 있습니다. 온라인 대국은 선택입니다.",
+        "zh-cn": "与 12 个电脑对手下国际象棋，并有训练功能。在线对局为可选。",
+        "zh-hant": "與 12 個電腦對手下西洋棋，並有訓練功能。線上對局為可選。"
+      },
+      "controls": "Touch: move pieces, X: flip board, L/R: step through moves, START: menu",
+      "players": "1",
+      "version": "v0.9.1",
+      "released": "2026-11-23",
+      "size": 2294764,
+      "sha256": "fb34dd0023c04fbde9a95df4f60482a74a28397a60bea84c068c5450486fe58b",
+      "url": "https://github.com/LunaSkyx/ChessQuest3ds/releases/download/v0.9.1/ChessQuest3DS.3dsx",
+      "file": "Chess Quest 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/LunaSkyx/ChessQuest3ds",
+      "license": "GPL-3.0-or-later",
+      "license_url": "https://github.com/LunaSkyx/ChessQuest3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": true,
+      "port": {},
+      "images": {
+        "icon": "chess-quest-icon.png",
+        "screenshot": "chess-quest-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "cro-mag-rally",
+      "title": "Cro-Mag Rally",
+      "developer": "Pangea Software, carrotcreamsoup",
+      "category": "racing",
+      "description": {
+        "en": "A Stone Age kart racer from 2000. The complete game, released again with permission.",
+        "ko": "2000년에 나온 석기시대 카트 레이싱입니다. 허가를 받아 전체가 다시 공개되었습니다.",
+        "zh-cn": "2000 年的石器时代卡丁车竞速。经许可重新发布的完整游戏。",
+        "zh-hant": "2000 年的石器時代卡丁車競速。經許可重新發布的完整遊戲。"
+      },
+      "controls": "Circle Pad: steer, A: forward, B: reverse, Y: brake, L/R: throw",
+      "players": "1",
+      "version": "v1.1.0",
+      "released": "2024-07-02",
+      "size": 95645400,
+      "sha256": "ac46e25e1ab15baafa7ca5dbf427836b9aa638b0ee4ab6b73b9303cf0cf01a3f",
+      "url": "https://github.com/carrotcreamsoup/CroMagRally/releases/download/3ds-v1.1.0/CroMagRally.3dsx",
+      "file": "CroMagRally.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/carrotcreamsoup/CroMagRally",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://github.com/carrotcreamsoup/CroMagRally/blob/HEAD/LICENSE.md",
+      "extra_data": false,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": ""
+      },
+      "images": {
+        "icon": "cro-mag-rally-icon.png",
+        "screenshot": "cro-mag-rally-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "ctr-3d",
+      "title": "CTR-3D",
+      "developer": "zando95",
+      "category": "racing",
+      "description": {
+        "en": "A beta port of Crash Team Racing. Made for the New 3DS.",
+        "ko": "Crash Team Racing의 베타 이식판입니다. New 3DS용입니다.",
+        "zh-cn": "Crash Team Racing 的测试版移植，面向 New 3DS。",
+        "zh-hant": "Crash Team Racing 的測試版移植，面向 New 3DS。"
+      },
+      "controls": "A: use weapon, B: accelerate, Y: brake, L/R: hop and slide",
+      "players": "1",
+      "version": "beta-1.1",
+      "released": "2026-11-17",
+      "size": 4452244,
+      "sha256": "b7775567ecbcaa142b26e54237601cbd6d3e835114f26ff754d56ed0222fefd1",
+      "url": "https://github.com/zando95/CTR-3D/releases/download/beta-1.1/ctr_native-beta-1.1.3dsx",
+      "file": "CTR-3D.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/zando95/CTR-3D",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/zando95/CTR-3D/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Crash Team Racing (PS1, USA)",
+        "files": "ctr-u.bin",
+        "folder": "peel/save/Azahar/sdmc/3ds/ctr_native/assets",
+        "setup": {
+          "en": "A raw disc image (BIN) of the USA disc, renamed to ctr-u.bin.",
+          "ko": "미국판 디스크의 BIN 이미지를 ctr-u.bin으로 이름을 바꿔 넣으세요.",
+          "zh-cn": "美版光盘的 BIN 镜像，重命名为 ctr-u.bin。",
+          "zh-hant": "美版光碟的 BIN 映像，重新命名為 ctr-u.bin。"
+        }
+      },
+      "images": {
+        "icon": "ctr-3d-icon.png",
+        "screenshot": "ctr-3d-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "cube-adventures",
+      "title": "Cube Adventures",
+      "developer": "HiggyTiggy",
+      "category": "platformer",
+      "description": {
+        "en": "A small 2D platformer. Guide the red cube through each level without touching lava.",
+        "ko": "빨간 큐브를 움직여 용암을 피하며 단계를 통과하는 작은 2D 플랫폼 게임입니다.",
+        "zh-cn": "小巧的 2D 平台游戏：操控红色方块，避开熔岩通过每一关。",
+        "zh-hant": "小巧的 2D 平台遊戲：操控紅色方塊，避開熔岩通過每一關。"
+      },
+      "controls": "D-pad: move, A: jump, START: menu",
+      "players": "1",
+      "version": "0.1.0",
+      "released": "2025-03-29",
+      "size": 165200,
+      "sha256": "29fabf8db54154ad04dc9c35b07df19e97f671454e246ac9b09e1b9d42ffc88e",
+      "url": "https://github.com/TheHighTide/CubeAdventures/releases/download/0.1.0/CubeAdventures.3dsx",
+      "file": "Cube Adventures.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/TheHighTide/CubeAdventures",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/TheHighTide/CubeAdventures/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "cube-adventures-icon.png",
+        "screenshot": "cube-adventures-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "dethrace",
+      "title": "Dethrace",
+      "developer": "MrHuu",
+      "category": "racing",
+      "description": {
+        "en": "A reverse-engineered Carmageddon. Violent. Made for the New 3DS.",
+        "ko": "Carmageddon을 분석해 다시 만든 것입니다. 폭력적이며 New 3DS용입니다.",
+        "zh-cn": "逆向重制的 Carmageddon，内容暴力，面向 New 3DS。",
+        "zh-hant": "逆向重製的 Carmageddon，內容暴力，面向 New 3DS。"
+      },
+      "controls": "Circle Pad: drive, A: handbrake, START: launch or confirm",
+      "players": "1",
+      "version": "v0.0.2",
+      "released": "2026-08-16",
+      "size": 1783432,
+      "sha256": "fe4e0351c276500a070ed6f8d3b430840fbb885024b884568cb2e7f0dd8023bd",
+      "url": "https://github.com/MrHuu/dethrace-3ds/releases/download/v0.0.2/dethrace.3dsx",
+      "file": "Dethrace.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/MrHuu/dethrace-3ds",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/MrHuu/dethrace-3ds/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Carmageddon (PC, 1997)",
+        "files": "CARMA/",
+        "folder": "peel/save/Azahar/sdmc/3ds/dethrace",
+        "setup": {
+          "en": "Copy the whole game folder and name it CARMA.",
+          "ko": "게임 폴더를 통째로 복사하고 이름을 CARMA로 하세요.",
+          "zh-cn": "复制整个游戏文件夹并命名为 CARMA。",
+          "zh-hant": "複製整個遊戲資料夾並命名為 CARMA。"
+        }
+      },
+      "images": {
+        "icon": "dethrace-icon.png",
+        "screenshot": "dethrace-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "devilutionx",
+      "title": "DevilutionX",
+      "developer": "Diasurgical",
+      "category": "rpg",
+      "description": {
+        "en": "Diablo on modern systems. Hellfire also works with its own files.",
+        "ko": "Diablo를 요즘 기기에서 실행합니다. Hellfire도 해당 파일이 있으면 됩니다.",
+        "zh-cn": "在现代系统上运行 Diablo。若有相应文件也支持 Hellfire。",
+        "zh-hant": "在現代系統上執行 Diablo。若有相應檔案也支援 Hellfire。"
+      },
+      "controls": "Circle Pad: move, A: attack or talk, B: spell, X: pick up, L/R: potions",
+      "players": "1 (online: more)",
+      "version": "1.5.5",
+      "released": "2025-10-30",
+      "size": 13942660,
+      "sha256": "13550e71c8c3d0cc11d37bfcaead96b9b5477f3455d3b16f3cd2a761da49055c",
+      "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-3ds.3dsx",
+      "file": "DevilutionX.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/diasurgical/DevilutionX",
+      "license": "Sustainable-Use-1.0",
+      "license_url": "https://github.com/diasurgical/DevilutionX/blob/HEAD/LICENSE.md",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Diablo (PC)",
+        "files": "DIABDAT.MPQ",
+        "folder": "peel/save/Azahar/sdmc/3ds/devilutionx",
+        "setup": {}
+      },
+      "images": {
+        "icon": "devilutionx-icon.png",
+        "screenshot": "devilutionx-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "doomrpg",
+      "title": "Doom RPG RE",
+      "developer": "iNdioNicarao",
+      "category": "rpg",
+      "description": {
+        "en": "A turn-based role-playing game in the Doom world, from 2005.",
+        "ko": "2005년에 나온 Doom 세계관의 턴제 RPG입니다.",
+        "zh-cn": "2005 年推出的 Doom 世界观回合制 RPG。",
+        "zh-hant": "2005 年推出的 Doom 世界觀回合制 RPG。"
+      },
+      "controls": "D-pad: move, A: attack or use, L/R: strafe, X/Y: weapon, START: menu",
+      "players": "1",
+      "version": "v1.1.2",
+      "released": "2026-09-19",
+      "size": 1097192,
+      "sha256": "c882db2db066d1eae7dca220f1fae47f249604a8680049a00db336f96e6018fd",
+      "url": "https://github.com/iNdioNicarao/DoomRPG-RE-3DS/releases/download/v1.1.2/DoomRPG.3dsx",
+      "file": "DoomRPG.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/iNdioNicarao/DoomRPG-RE-3DS",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/iNdioNicarao/DoomRPG-RE-3DS/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Doom RPG (phone, BREW version)",
+        "files": "doomrpg.bar",
+        "folder": "peel/save/Azahar/sdmc/3ds/doomrpg",
+        "setup": {
+          "en": "Unpack doomrpg.bar on a PC first and copy the loose files.",
+          "ko": "먼저 PC에서 doomrpg.bar를 풀고 안의 파일들을 복사하세요.",
+          "zh-cn": "请先在电脑上解包 doomrpg.bar，再复制其中的文件。",
+          "zh-hant": "請先在電腦上解開 doomrpg.bar，再複製其中的檔案。"
+        }
+      },
+      "images": {
+        "icon": "doomrpg-icon.png",
+        "screenshot": "doomrpg-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "eggstrike",
+      "title": "EggStrike 3DS",
+      "developer": "Prevolve",
+      "category": "shooter",
+      "description": {
+        "en": "A first-person shooter between armed eggs, with seven maps, six modes and computer players.",
+        "ko": "총을 든 달걀끼리 싸우는 1인칭 슈팅입니다. 맵 7개와 모드 6개가 있고 컴퓨터와 겨룹니다.",
+        "zh-cn": "持枪鸡蛋之间的第一人称射击，有七张地图、六种模式和电脑对手。",
+        "zh-hant": "持槍雞蛋之間的第一人稱射擊，有七張地圖、六種模式和電腦對手。"
+      },
+      "controls": "Circle Pad: move, touch drag: look, R: fire, L: aim, A: jump, B: reload",
+      "players": "1",
+      "version": "v1.0.0",
+      "released": "2026-11-25",
+      "size": 464876,
+      "sha256": "004d67c2cbf6c98c32be59d507b6e4cc505a8c88e7e1e87e6fda01de75ec086b",
+      "url": "https://github.com/PrevolveCodes/EggStrike3DS/releases/download/v1.0.0/EggStrike3DS.3dsx",
+      "file": "EggStrike3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/PrevolveCodes/EggStrike3DS",
+      "license": "MIT",
+      "license_url": "https://github.com/PrevolveCodes/EggStrike3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": true,
+      "port": {},
+      "images": {
+        "icon": "eggstrike-icon.png",
+        "screenshot": "eggstrike-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "freeciv3ds",
+      "title": "Freeciv 3DS",
+      "developer": "xPsycho999",
+      "category": "strategy",
+      "description": {
+        "en": "Found cities, research technology and deal with rival nations in this port of the open-source strategy game Freeciv.",
+        "ko": "도시를 세우고 기술을 연구하며 다른 문명과 겨루는 오픈소스 전략 게임 Freeciv의 이식판입니다.",
+        "zh-cn": "开源策略游戏 Freeciv 的移植版：建立城市、研究科技，与其他文明竞争。",
+        "zh-hant": "開源策略遊戲 Freeciv 的移植版：建立城市、研究科技，與其他文明競爭。"
+      },
+      "controls": "Touch + D-pad, A: end turn",
+      "players": "1",
+      "version": "v0.2.0",
+      "released": "2026-07-15",
+      "size": 10317124,
+      "sha256": "e428d337b8930e51c566cb17ac8da20d3e3afa6f619b87b19a8db2fc1a78d770",
+      "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.2.0/3ds_port.3dsx",
+      "file": "Freeciv 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/xPsycho999/freeciv3ds",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/xPsycho999/freeciv3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "freeciv3ds-icon.png",
+        "screenshot": "freeciv3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {
+          "en": "Creating a world takes about 25 seconds.",
+          "ko": "새 세계를 만드는 데 25초쯤 걸립니다.",
+          "zh-cn": "生成世界约需 25 秒。",
+          "zh-hant": "生成世界約需 25 秒。"
+        }
+      }
+    },
+    {
+      "id": "gdiffuser",
+      "title": "G-Diffuser 3DS",
+      "developer": "cruxxxxxx, Zorkats, inspectredc",
+      "category": "racing",
+      "description": {
+        "en": "A port of the 1998 racing game F-Zero X.",
+        "ko": "1998년 레이싱 게임 F-Zero X의 이식판입니다.",
+        "zh-cn": "1998 年赛车游戏 F-Zero X 的移植版。",
+        "zh-hant": "1998 年賽車遊戲 F-Zero X 的移植版。"
+      },
+      "controls": "Circle Pad: steer, A: accelerate, B: boost, L/R: slide, START: pause",
+      "players": "1-4",
+      "version": "v1.2.0",
+      "released": "2026-11-04",
+      "size": 4765140,
+      "sha256": "d0187ed2507335fb749f6ddf67ce94da4dd6b0e2d9864caec9f5b484d9b209e7",
+      "url": "https://github.com/cruxxxxxx/gdx-3ds/releases/download/v1.2.0/G-Diffuser-3DS-O3DS.3dsx",
+      "file": "G-Diffuser 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/cruxxxxxx/gdx-3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/cruxxxxxx/gdx-3ds/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "F-Zero X (N64, USA)",
+        "files": "fzerox.o2r, gdiffuser.o2r",
+        "folder": "peel/save/Azahar/sdmc/3ds/gdiffuser",
+        "setup": {
+          "en": "Make both files from your ROM on a PC with the project's tool.",
+          "ko": "PC에서 프로젝트의 도구로 롬에서 두 파일을 만드세요.",
+          "zh-cn": "请在电脑上用项目的工具从 ROM 生成这两个文件。",
+          "zh-hant": "請在電腦上用專案的工具從 ROM 產生這兩個檔案。"
+        }
+      },
+      "images": {
+        "icon": "gdiffuser-icon.png",
+        "screenshot": "gdiffuser-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "hexisopath",
+      "title": "HexIsoPath",
+      "developer": "Théo B.",
+      "category": "puzzle",
+      "description": {
+        "en": "A strategy board game on hexagonal tiles that can be raised and lowered. Hold SELECT in the game for instructions.",
+        "ko": "높이를 바꿀 수 있는 육각 타일 위에서 겨루는 전략 보드게임입니다. 게임에서 SELECT를 누르고 있으면 설명이 나옵니다.",
+        "zh-cn": "在可升降的六角地块上进行的策略棋盘游戏。游戏中按住 SELECT 可查看说明。",
+        "zh-hant": "在可升降的六角地塊上進行的策略棋盤遊戲。遊戲中按住 SELECT 可查看說明。"
+      },
+      "controls": "Hold SELECT for help",
+      "players": "2",
+      "version": "v1.1.0",
+      "released": "2018-01-02",
+      "size": 302852,
+      "sha256": "f6cc3fd27e24241e37010b1415418325ba38a501f2a43a2586afc20f2f4f3425",
+      "url": "https://github.com/LiquidFenrir/HexIsoPath/releases/download/v1.1.0/HexIsoPath.3dsx",
+      "file": "HexIsoPath.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/LiquidFenrir/HexIsoPath",
+      "license": "MIT",
+      "license_url": "https://github.com/LiquidFenrir/HexIsoPath/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "hexisopath-icon.png",
+        "screenshot": "hexisopath-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "hk3ds",
+      "title": "HK3DS",
+      "developer": "silviognotti",
+      "category": "adventure",
+      "description": {
+        "en": "An unofficial port of Hollow Knight with its own engine.",
+        "ko": "자체 엔진으로 만든 Hollow Knight의 비공식 이식판입니다.",
+        "zh-cn": "使用自制引擎的 Hollow Knight 非官方移植版。",
+        "zh-hant": "使用自製引擎的 Hollow Knight 非官方移植版。"
+      },
+      "controls": "Circle Pad: move, B: jump, Y: nail, A: focus, R: dash, START: pause",
+      "players": "1",
+      "version": "v1.2.5",
+      "released": "2026-12-18",
+      "size": 1157528,
+      "sha256": "e849dbeac1390530254763143fd049a07bb4dffd6a89375298d089af2045784a",
+      "url": "https://github.com/silviognotti/HK3DS/releases/download/v1.2.5/hk3ds.3dsx",
+      "file": "HK3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/silviognotti/HK3DS",
+      "license": "MIT",
+      "license_url": "https://github.com/silviognotti/HK3DS/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Hollow Knight (PC, Steam or GOG)",
+        "files": "hk3ds_std.romfs",
+        "folder": "peel/save/Azahar/sdmc/3ds/hk3ds",
+        "setup": {
+          "en": "Make the file on a PC with HK3DS Setup. It takes hours and 25 GB.",
+          "ko": "PC에서 HK3DS Setup으로 만드세요. 몇 시간과 25GB가 필요합니다.",
+          "zh-cn": "请在电脑上用 HK3DS Setup 生成，需要数小时和 25 GB 空间。",
+          "zh-hant": "請在電腦上用 HK3DS Setup 產生，需要數小時和 25 GB 空間。"
+        }
+      },
+      "images": {
+        "icon": "hk3ds-icon.png",
+        "screenshot": "hk3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "quake3ds",
+      "title": "ioQuake3DS",
+      "developer": "MasterFeizz",
+      "category": "shooter",
+      "description": {
+        "en": "An engine for Quake III Arena with bots. Made for the New 3DS.",
+        "ko": "Quake III Arena를 봇과 함께 즐기는 엔진입니다. New 3DS용입니다.",
+        "zh-cn": "用于 Quake III Arena 的引擎，支持电脑对手。面向 New 3DS。",
+        "zh-hant": "用於 Quake III Arena 的引擎，支援電腦對手。面向 New 3DS。"
+      },
+      "controls": "Circle Pad: move, C-Stick or touch: look, buttons set in q3config.cfg",
+      "players": "1",
+      "version": "v1.2.0",
+      "released": "2022-10-30",
+      "size": 1744148,
+      "sha256": "bf1f02a7bb541131ccb654688d2d89a7db97d1530917663265b5f8df688f4e68",
+      "url": "https://github.com/masterfeizz/ioQuake3DS/releases/download/v1.2.0/Quake3DS.3dsx",
+      "file": "Quake3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/masterfeizz/ioQuake3DS",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/masterfeizz/ioQuake3DS/blob/HEAD/COPYING.txt",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Quake III Arena (PC, 1.32)",
+        "files": "pak0.pk3 - pak8.pk3",
+        "folder": "peel/save/Azahar/sdmc/ioq3/baseq3",
+        "setup": {}
+      },
+      "images": {
+        "icon": "quake3ds-icon.png",
+        "screenshot": "quake3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "jfsw",
+      "title": "JFShadowWarrior",
+      "developer": "MrHuu",
+      "category": "shooter",
+      "description": {
+        "en": "An engine for the 1997 shooter Shadow Warrior. Violent.",
+        "ko": "1997년 슈팅 게임 Shadow Warrior의 엔진입니다. 폭력적입니다.",
+        "zh-cn": "1997 年射击游戏 Shadow Warrior 的引擎，内容暴力。",
+        "zh-hant": "1997 年射擊遊戲 Shadow Warrior 的引擎，內容暴力。"
+      },
+      "controls": "Circle Pad: move, A/R: fire, X: jump, Y: open, B: crouch",
+      "players": "1",
+      "version": "v0.0.3",
+      "released": "2021-09-05",
+      "size": 1424108,
+      "sha256": "bfd5b0b3fc672e8dd0e5dd09c5ca5a60d39ef101b6b122859b9ace1fdd6f9bf9",
+      "url": "https://github.com/MrHuu/jfsw-3ds/releases/download/v0.0.3/jfsw.3dsx",
+      "file": "JFShadowWarrior.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/MrHuu/jfsw-3ds",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/MrHuu/jfsw-3ds/blob/HEAD/GPL.TXT",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Shadow Warrior (PC, 1997)",
+        "files": "sw.grp",
+        "folder": "peel/save/Azahar/sdmc/3ds/jfsw",
+        "setup": {}
+      },
+      "images": {
+        "icon": "jfsw-icon.png",
+        "screenshot": "jfsw-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "ludo3ds",
+      "title": "Ludo3DS",
+      "developer": "StackZ",
+      "category": "board",
+      "description": {
+        "en": "Roll the dice and race your pieces around the board before the others get home. Computer players are available.",
+        "ko": "주사위를 굴려 말을 먼저 집에 들여보내는 보드게임입니다. 컴퓨터 상대를 넣을 수 있습니다.",
+        "zh-cn": "掷骰子，抢先把自己的棋子全部送回终点的棋盘游戏。可加入电脑玩家。",
+        "zh-hant": "擲骰子，搶先把自己的棋子全部送回終點的棋盤遊戲。可加入電腦玩家。"
+      },
+      "controls": "Touch or D-pad + A",
+      "players": "1+",
+      "version": "v0.4.0",
+      "released": "2021-01-24",
+      "size": 547428,
+      "sha256": "149a8242f74d77a1e8c28a14e51e4b9c62d9df9821b7c7a13425ddf0cc00147a",
+      "url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/releases/download/v0.4.0/Ludo3DS.3dsx",
+      "file": "Ludo3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SuperSaiyajinStackZ/Ludo3DS",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/SuperSaiyajinStackZ/Ludo3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "ludo3ds-icon.png",
+        "screenshot": "ludo3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "many-bricks",
+      "title": "Many Bricks 3DS",
+      "developer": "Xiaoguai",
+      "category": "arcade",
+      "description": {
+        "en": "Brick breaker with thousands of tiny bricks, up to 256 balls and 108 levels. The text is in Chinese.",
+        "ko": "아주 작은 벽돌 수천 개를 최대 256개의 공으로 깨는 게임입니다. 108단계이며 글자는 중국어입니다.",
+        "zh-cn": "万砖齐发：数千块小砖、最多 256 个球、108 个关卡的打砖块游戏。",
+        "zh-hant": "萬磚齊發：數千塊小磚、最多 256 個球、108 個關卡的打磚塊遊戲。"
+      },
+      "controls": "Touch drag or D-pad: move, A: launch, START: pause",
+      "players": "1",
+      "version": "v1.1.1",
+      "released": "2026-10-21",
+      "size": 276332,
+      "sha256": "c745c6accaa000ed3fc23eef314dad4d4747649d8c77f1ca18d1277acd19caad",
+      "url": "https://github.com/463861437/many-bricks-3ds/releases/download/v1.1.1/many-bricks-3ds.3dsx",
+      "file": "Many Bricks 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/463861437/many-bricks-3ds",
+      "license": "GPL-3.0-or-later",
+      "license_url": "https://github.com/463861437/many-bricks-3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": true,
+      "port": {},
+      "images": {
+        "icon": "many-bricks-icon.png",
+        "screenshot": "many-bricks-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "mars3ds",
+      "title": "Mars3DS",
+      "developer": "Bot Studio",
+      "category": "shooter",
+      "description": {
+        "en": "A retro-style shooter. Run, jump and shoot your way across Mars and collect mushrooms. There is no sound.",
+        "ko": "화성을 달리고 뛰고 쏘며 버섯을 모으는 복고풍 슈팅 게임입니다. 소리는 없습니다.",
+        "zh-cn": "复古风格射击游戏：在火星上奔跑、跳跃、射击并收集蘑菇。游戏没有声音。",
+        "zh-hant": "復古風格射擊遊戲：在火星上奔跑、跳躍、射擊並收集蘑菇。遊戲沒有聲音。"
+      },
+      "controls": "D-pad / Circle Pad: move, A: shoot, B: jump",
+      "players": "1",
+      "version": "v1.0.0",
+      "released": "2024-01-05",
+      "size": 713384,
+      "sha256": "00fb87d97ecb866a99902740ab67e38e05f81d74295e0c3774eb62b90b0a335b",
+      "url": "https://github.com/BotRandomness/Mars3DS/releases/download/v1.0.0/Mars3D.3dsx",
+      "file": "Mars3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/BotRandomness/Mars3DS",
+      "license": "MIT",
+      "license_url": "https://github.com/BotRandomness/Mars3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "mars3ds-icon.png",
+        "screenshot": "mars3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "mazethingie",
+      "title": "Mazethingie",
+      "developer": "Willems Davy",
+      "category": "puzzle",
+      "description": {
+        "en": "Find the way out of a maze that is new every time. Its size can be changed.",
+        "ko": "매번 새로 만들어지는 미로에서 출구를 찾는 게임입니다. 미로 크기를 바꿀 수 있습니다.",
+        "zh-cn": "在每次都不同的迷宫中寻找出口，迷宫大小可以调整。",
+        "zh-hant": "在每次都不同的迷宮中尋找出口，迷宮大小可以調整。"
+      },
+      "controls": "D-pad: move, A: confirm, B: title screen",
+      "players": "1",
+      "version": "v1.1",
+      "released": "2026-12-11",
+      "size": 143244,
+      "sha256": "0573b82e390c6f772a875d6a327edf4daef29f740632305aec961665905273dc",
+      "url": "https://github.com/joyrider3774/mazethingie_embedded/releases/download/v1.1/3DS_Mazethingie.3dsx",
+      "file": "Mazethingie.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/joyrider3774/mazethingie_embedded",
+      "license": "MIT",
+      "license_url": "https://github.com/joyrider3774/mazethingie_embedded/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "mazethingie-icon.png",
+        "screenshot": "mazethingie-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "nblood",
+      "title": "NBlood",
+      "developer": "MrHuu",
+      "category": "shooter",
+      "description": {
+        "en": "An engine for the 1997 horror shooter Blood. Violent. Early version.",
+        "ko": "1997년 공포 슈팅 Blood의 엔진입니다. 폭력적이며 초기 버전입니다.",
+        "zh-cn": "1997 年恐怖射击游戏 Blood 的引擎，内容暴力，早期版本。",
+        "zh-hant": "1997 年恐怖射擊遊戲 Blood 的引擎，內容暴力，早期版本。"
+      },
+      "controls": "Circle Pad: move, A: jump, B: open, R: fire, L: other fire",
+      "players": "1",
+      "version": "v0.0.1",
+      "released": "2022-12-11",
+      "size": 1204144,
+      "sha256": "3b818ae111312c51483ac09733241c27a984cdd04c56de1eb4d99ae7ed5cb5ea",
+      "url": "https://github.com/MrHuu/jfblood-3ds/releases/download/v0.0.1/nblood.3dsx",
+      "file": "NBlood.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/MrHuu/jfblood-3ds",
+      "license": "GPL-2.0-only",
+      "license_url": "https://github.com/MrHuu/jfblood-3ds/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Blood (PC, DOS version)",
+        "files": "*.RFF, *.DAT, *.ART, BLOOD.INI",
+        "folder": "peel/save/Azahar/sdmc/3ds/NBlood",
+        "setup": {}
+      },
+      "images": {
+        "icon": "nblood-icon.png",
+        "screenshot": "nblood-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "pet-the-cat",
+      "title": "Pet the cat!",
+      "developer": "Tom Olivier",
+      "category": "idle",
+      "description": {
+        "en": "A small text clicker. Pet cats, then buy multipliers and petting machines.",
+        "ko": "글자로만 된 작은 클리커 게임입니다. 고양이를 쓰다듬어 모은 수로 배수와 자동 기계를 사세요.",
+        "zh-cn": "小型文字点击游戏。抚摸猫咪，再购买倍率和自动抚摸机。",
+        "zh-hant": "小型文字點擊遊戲。撫摸貓咪，再購買倍率和自動撫摸機。"
+      },
+      "controls": "A: pet, B: buy multiplier, X: buy machine, START: save and quit",
+      "players": "1",
+      "version": "v0.3.0",
+      "released": "2024-03-12",
+      "size": 881960,
+      "sha256": "d6a0449d91c0ae558a4e3e149597b7457dcb2c27a3aac23b8a702cb1d41db629",
+      "url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui/releases/download/v0.3.0/pet_the_cat_3ds_tui.3dsx",
+      "file": "Pet the cat.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui",
+      "license": "MIT",
+      "license_url": "https://github.com/Pet-the-cat/pet_the_cat_3ds_tui/blob/HEAD/LICENSE.md",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "pet-the-cat-icon.png",
+        "screenshot": "pet-the-cat-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "pickr",
+      "title": "Pickr",
+      "developer": "Bernardo Giordano",
+      "category": "puzzle",
+      "description": {
+        "en": "Find the one square with a slightly different colour before time runs out.",
+        "ko": "색이 조금 다른 네모 하나를 시간 안에 찾는 게임입니다.",
+        "zh-cn": "在时间用完之前，找出颜色略有不同的方块。",
+        "zh-hant": "在時間用完之前，找出顏色略有不同的方塊。"
+      },
+      "controls": "Touch: pick a square, A: start, B: quit",
+      "players": "1",
+      "version": "1.1.1-1",
+      "released": "2018-07-17",
+      "size": 175392,
+      "sha256": "e71bf4ac75d2f4580adef0de29d867cb4bb2dc68453947dab9145f0dd1f1ab73",
+      "url": "https://github.com/FlagBrew/Pickr/releases/download/1.1.1-1/Pickr.3dsx",
+      "file": "Pickr.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/FlagBrew/Pickr",
+      "license": "MIT",
+      "license_url": "https://github.com/FlagBrew/Pickr/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "pickr-icon.png",
+        "screenshot": "pickr-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "pieceduel",
+      "title": "PieceDuel",
+      "developer": "lafiabrew",
+      "category": "board",
+      "description": {
+        "en": "Line up four pieces that share a trait. You choose the piece your opponent must place.",
+        "ko": "공통점이 있는 말 네 개를 한 줄로 놓는 게임입니다. 상대가 놓을 말을 내가 고릅니다.",
+        "zh-cn": "将四颗有共同特征的棋子连成一线。对手要下的棋子由你来选。",
+        "zh-hant": "將四顆有共同特徵的棋子連成一線。對手要下的棋子由你來選。"
+      },
+      "controls": "Touch or D-pad: choose, A: confirm, B: back, X: switch area",
+      "players": "1-2",
+      "version": "v1.0.0",
+      "released": "2026-11-02",
+      "size": 298092,
+      "sha256": "afa1bcd1a2735b735bd3c79fa54a7828f929382332c3a536ed494f67640227b6",
+      "url": "https://github.com/lafiabrew/3ds_pieceduel/releases/download/v1.0.0/3ds_pieceduel.3dsx",
+      "file": "PieceDuel.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/lafiabrew/3ds_pieceduel",
+      "license": "MIT",
+      "license_url": "https://github.com/lafiabrew/3ds_pieceduel/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "pieceduel-icon.png",
+        "screenshot": "pieceduel-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "postal-1",
+      "title": "Postal 1 3DS",
+      "developer": "Taifuoguru",
+      "category": "shooter",
+      "description": {
+        "en": "A port of the violent 1997 action game. For adults.",
+        "ko": "1997년 액션 게임의 이식판입니다. 폭력적인 성인용 게임입니다.",
+        "zh-cn": "1997 年暴力动作游戏的移植版，仅限成人。",
+        "zh-hant": "1997 年暴力動作遊戲的移植版，僅限成人。"
+      },
+      "controls": "Circle Pad: move, C-Stick or touch: aim, R: fire, L: grenade",
+      "players": "1",
+      "version": "1.0.0",
+      "released": "2026-09-17",
+      "size": 2429928,
+      "sha256": "0a6d3e766c38fcb831f3a98796cf47e2c362c1948a183606c19cf9c8fd856a29",
+      "url": "https://github.com/Taifuoguru/Postal-1-3DS/releases/download/1.0.0/postal1-3ds.3dsx",
+      "file": "Postal 1.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Taifuoguru/Postal-1-3DS",
+      "license": "GPL-2.0-only",
+      "license_url": "https://github.com/Taifuoguru/Postal-1-3DS/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Postal (PC, 1997)",
+        "files": "res.sak, shell.sak, game.sak, *.fnt, POSTAL.INI",
+        "folder": "peel/save/Azahar/sdmc/3ds/postal/data",
+        "setup": {
+          "en": "Press START if the screen stays black at first.",
+          "ko": "처음에 검은 화면이 계속되면 START를 누르세요.",
+          "zh-cn": "若开始时一直黑屏，请按 START。",
+          "zh-hant": "若開始時一直黑屏，請按 START。"
+        }
+      },
+      "images": {
+        "icon": "postal-1-icon.png",
+        "screenshot": "postal-1-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "prboom-plus",
+      "title": "PrBoom+",
+      "developer": "Voxel9",
+      "category": "shooter",
+      "description": {
+        "en": "An engine for the classic Doom games.",
+        "ko": "고전 Doom 시리즈를 실행하는 엔진입니다.",
+        "zh-cn": "用于运行经典 Doom 系列的引擎。",
+        "zh-hant": "用於執行經典 Doom 系列的引擎。"
+      },
+      "controls": "Circle Pad: move, A: fire, Y: use, X: next weapon, L/R: turn",
+      "players": "1",
+      "version": "v1.0.0",
+      "released": "2023-07-10",
+      "size": 2328352,
+      "sha256": "8c7ade2469d6754209e342702a940838750c01848ab62790644df78961036ade",
+      "url": "https://github.com/Voxel9/PrBoom-Plus-3DS/releases/download/v1.0.0/PrBoom-Plus.3dsx",
+      "file": "PrBoom-Plus.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Voxel9/PrBoom-Plus-3DS",
+      "license": "GPL-2.0-or-later",
+      "license_url": "https://github.com/Voxel9/PrBoom-Plus-3DS/blob/HEAD/COPYING",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Doom or Doom II (PC)",
+        "files": "doom.wad / doom2.wad / tnt.wad / plutonia.wad",
+        "folder": "peel/save/Azahar/sdmc/3ds/PrBoom-Plus",
+        "setup": {
+          "en": "Extract PrBoom-Plus-3DS.zip from the project page into the sdmc folder too.",
+          "ko": "프로젝트 페이지의 PrBoom-Plus-3DS.zip도 sdmc 폴더에 풀어야 합니다.",
+          "zh-cn": "还需将项目页面的 PrBoom-Plus-3DS.zip 解压到 sdmc 文件夹。",
+          "zh-hant": "還需將專案頁面的 PrBoom-Plus-3DS.zip 解壓縮到 sdmc 資料夾。"
+        }
+      },
+      "images": {
+        "icon": "prboom-plus-icon.png",
+        "screenshot": "prboom-plus-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "project-3ds",
+      "title": "Project 3DS",
+      "developer": "j-v, Hydr8gon",
+      "category": "arcade",
+      "description": {
+        "en": "A rhythm game that plays the songs of Project DIVA.",
+        "ko": "Project DIVA의 노래를 연주하는 리듬 게임입니다.",
+        "zh-cn": "播放 Project DIVA 歌曲的节奏游戏。",
+        "zh-hant": "播放 Project DIVA 歌曲的節奏遊戲。"
+      },
+      "controls": "A/B/X/Y or D-pad: notes, L/R: slides, START: pause",
+      "players": "1",
+      "version": "v0.2.0",
+      "released": "2026-12-15",
+      "size": 908724,
+      "sha256": "06bb71771975de811e42f3ecc9ff13a8432d5f062e1ae5f0f65628527fa1d0e5",
+      "url": "https://github.com/j-v/Project-3DS/releases/download/v0.2.0/project-3ds-v0.2.0.3dsx",
+      "file": "Project 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/j-v/Project-3DS",
+      "license": "GPL-3.0-or-later",
+      "license_url": "https://github.com/j-v/Project-3DS/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Project DIVA Future Tone or Mega Mix",
+        "files": "dsc/*.dsc, ogg/*.ogg, db/*_db.txt",
+        "folder": "peel/save/Azahar/sdmc/project-ds",
+        "setup": {
+          "en": "Extract the charts and songs from your copy on a PC.",
+          "ko": "PC에서 가지고 있는 게임의 채보와 노래를 추출하세요.",
+          "zh-cn": "请在电脑上从自己的游戏中提取谱面和歌曲。",
+          "zh-hant": "請在電腦上從自己的遊戲中擷取譜面和歌曲。"
+        }
+      },
+      "images": {
+        "icon": "project-3ds-icon.png",
+        "screenshot": "project-3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "rubido",
+      "title": "Rubido",
+      "developer": "Willems Davy",
+      "category": "board",
+      "description": {
+        "en": "Peg solitaire. Jump over pegs to remove them and try to leave only one.",
+        "ko": "말을 뛰어넘어 하나씩 없애는 페그 솔리테어입니다. 마지막에 하나만 남겨 보세요.",
+        "zh-cn": "孔明棋。跳过棋子将其移除，尽量只留下一颗。",
+        "zh-hant": "孔明棋。跳過棋子將其移除，盡量只留下一顆。"
+      },
+      "controls": "D-pad: move, A: choose a peg, B: title screen",
+      "players": "1",
+      "version": "v1.1",
+      "released": "2026-12-11",
+      "size": 356848,
+      "sha256": "0e071b247442130d80a550e5e6e9ef4b4e273b4efbed6c38cde22d3b0500edbd",
+      "url": "https://github.com/joyrider3774/rubido_embedded/releases/download/v1.1/3DS_Rubido.3dsx",
+      "file": "Rubido.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/joyrider3774/rubido_embedded",
+      "license": "MIT",
+      "license_url": "https://github.com/joyrider3774/rubido_embedded/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "rubido-icon.png",
+        "screenshot": "rubido-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "sm-3ds",
+      "title": "sm-3ds",
+      "developer": "tinaut1986",
+      "category": "adventure",
+      "description": {
+        "en": "A port of Super Metroid that uses both screens.",
+        "ko": "두 화면을 모두 쓰는 Super Metroid 이식판입니다.",
+        "zh-cn": "使用双屏的 Super Metroid 移植版。",
+        "zh-hant": "使用雙螢幕的 Super Metroid 移植版。"
+      },
+      "controls": "D-pad: move, A: jump, B: run, X: fire, L/R: aim",
+      "players": "1",
+      "version": "v1.0.11",
+      "released": "2026-12-08",
+      "size": 3907916,
+      "sha256": "9e3e4c53a14509798939c7517892ddca3e41b7f16237cf0dd736eb14c05c1841",
+      "url": "https://github.com/tinaut1986/sm-3ds/releases/download/v1.0.11/sm-3ds.3dsx",
+      "file": "sm-3ds.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/tinaut1986/sm-3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/tinaut1986/sm-3ds/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Super Metroid (SNES, Japan/USA)",
+        "files": "*.sfc",
+        "folder": "peel/save/Azahar/sdmc/3ds/Super Metroid 3DS",
+        "setup": {}
+      },
+      "images": {
+        "icon": "sm-3ds-icon.png",
+        "screenshot": "sm-3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "smw3ds",
+      "title": "smw3ds",
+      "developer": "VibeMonkey999",
+      "category": "platformer",
+      "description": {
+        "en": "A native port of Super Mario World with save states.",
+        "ko": "Super Mario World를 옮긴 것으로, 상태 저장을 지원합니다.",
+        "zh-cn": "Super Mario World 的原生移植，支持即时存档。",
+        "zh-hant": "Super Mario World 的原生移植，支援即時存檔。"
+      },
+      "controls": "As on the SNES. Touch the bottom screen for the menu",
+      "players": "1-2",
+      "version": "v1.2.0",
+      "released": "2026-12-13",
+      "size": 2398336,
+      "sha256": "d16239a44058baa246988eef121ec7d15cf382fafae4815c62a3d361bd6c0148",
+      "url": "https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds.3dsx",
+      "file": "smw3ds.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/VibeMonkey999/smw3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/VibeMonkey999/smw3ds/blob/HEAD/LICENSE.txt",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Super Mario World (SNES, USA)",
+        "files": "smw.sfc",
+        "folder": "peel/save/Azahar/sdmc/3ds/smw3ds",
+        "setup": {}
+      },
+      "images": {
+        "icon": "smw3ds-icon.png",
+        "screenshot": "smw3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "snake-for-3ds",
+      "title": "Snake for 3DS",
+      "developer": "Zachary-Rude",
+      "category": "arcade",
+      "description": {
+        "en": "Classic snake. Eat, grow longer and avoid running into yourself. It speeds up as your score rises.",
+        "ko": "먹이를 먹고 길어지면서 자기 몸을 피하는 고전 뱀 게임입니다. 점수가 오르면 점점 빨라집니다.",
+        "zh-cn": "经典贪吃蛇：吃食物变长，避免撞到自己。得分越高速度越快。",
+        "zh-hant": "經典貪食蛇：吃食物變長，避免撞到自己。得分越高速度越快。"
+      },
+      "controls": "D-pad",
+      "players": "1",
+      "version": "v1.3",
+      "released": "2023-10-11",
+      "size": 148172,
+      "sha256": "3b5347f3b7f2a49bf3a622b06d0b9ab1f02ff5e24409861c81e6c5ddbddb0abf",
+      "url": "https://github.com/Zachary-Rude/Snake-for-3DS/releases/download/v1.3/snake.3dsx",
+      "file": "Snake for 3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Zachary-Rude/Snake-for-3DS",
+      "license": "MIT",
+      "license_url": "https://github.com/Zachary-Rude/Snake-for-3DS/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "snake-for-3ds-icon.png",
+        "screenshot": "snake-for-3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "sonic-cd",
+      "title": "Sonic CD (2011)",
+      "developer": "Voxel9",
+      "category": "platformer",
+      "description": {
+        "en": "A decompilation of the 2011 version of Sonic CD.",
+        "ko": "2011년판 Sonic CD를 디컴파일해 옮긴 것입니다.",
+        "zh-cn": "2011 年版 Sonic CD 的反编译移植。",
+        "zh-hant": "2011 年版 Sonic CD 的反組譯移植。"
+      },
+      "controls": "D-pad: move, A/B/Y: jump, START: pause",
+      "players": "1",
+      "version": "v1.2.1",
+      "released": "2026-09-21",
+      "size": 1313632,
+      "sha256": "bd6ebc8a477456b634b9588e83d1af0c72919edb561266df6f11827b0f4410fb",
+      "url": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux/releases/download/v1.2.1/SonicCD.3dsx",
+      "file": "SonicCD.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux",
+      "license": "RSDK-NC",
+      "license_url": "https://github.com/Voxel9/Sonic-CD-11-3DS-Redux/blob/HEAD/LICENSE.md",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Sonic CD (2011, mobile or PC)",
+        "files": "Data.rsdk",
+        "folder": "peel/save/Azahar/sdmc/3ds/SonicCD",
+        "setup": {
+          "en": "Data.rsdk is inside the app package of the mobile version.",
+          "ko": "Data.rsdk는 모바일판 앱 패키지 안에 있습니다.",
+          "zh-cn": "Data.rsdk 位于移动版的应用安装包内。",
+          "zh-hant": "Data.rsdk 位於行動版的應用程式安裝包內。"
+        }
+      },
+      "images": {
+        "icon": "sonic-cd-icon.png",
+        "screenshot": "sonic-cd-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "sonic-mania",
+      "title": "Sonic Mania",
+      "developer": "SaturnSH2x2",
+      "category": "platformer",
+      "description": {
+        "en": "A decompilation of Sonic Mania. Made for the New 3DS.",
+        "ko": "Sonic Mania를 디컴파일해 옮긴 것입니다. New 3DS용입니다.",
+        "zh-cn": "Sonic Mania 的反编译移植，面向 New 3DS。",
+        "zh-hant": "Sonic Mania 的反組譯移植，面向 New 3DS。"
+      },
+      "controls": "D-pad: move, A/B/X/Y: jump, START: pause",
+      "players": "1",
+      "version": "v1.1.0",
+      "released": "2025-05-08",
+      "size": 3015400,
+      "sha256": "0c1c38fb31c0a0041b37a188c3c645afe8e03d4db768b2cb021f399881d92e0e",
+      "url": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation/releases/download/v1.1.0/SonicMania.3dsx",
+      "file": "SonicMania.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation",
+      "license": "RSDK-NC",
+      "license_url": "https://github.com/SaturnSH2x2/RSDKv5-Decompilation/blob/HEAD/LICENSE.md",
+      "extra_data": true,
+      "sound": true,
+      "port": {
+        "is": true,
+        "original": "Sonic Mania (PC)",
+        "files": "Data.rsdk",
+        "folder": "peel/save/Azahar/sdmc/3ds/SonicMania",
+        "setup": {}
+      },
+      "images": {
+        "icon": "sonic-mania-icon.png",
+        "screenshot": "sonic-mania-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "stackmill",
+      "title": "StackMill",
+      "developer": "StackZ",
+      "category": "board",
+      "description": {
+        "en": "Nine men's morris. Line up three stones to take one of your opponent's. Play against the computer or a friend on the same device.",
+        "ko": "돌 세 개를 한 줄로 놓아 상대의 돌을 빼앗는 보드게임입니다. 컴퓨터와 겨루거나 한 기기로 둘이 할 수 있습니다.",
+        "zh-cn": "将三枚棋子连成一线即可吃掉对手一子的棋盘游戏。可与电脑对战，也可双人共用一台设备。",
+        "zh-hant": "將三枚棋子連成一線即可吃掉對手一子的棋盤遊戲。可與電腦對戰，也可雙人共用一台裝置。"
+      },
+      "controls": "Touch or D-pad + A",
+      "players": "1-2",
+      "version": "v0.5.0",
+      "released": "2022-01-24",
+      "size": 287548,
+      "sha256": "0714369f849e2bad223736926d17059f6f883f3248fbe8179f1e430fd957e6ce",
+      "url": "https://github.com/SuperSaiyajinStackZ/StackMill/releases/download/v0.5.0/StackMill.3dsx",
+      "file": "StackMill.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/SuperSaiyajinStackZ/StackMill",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/SuperSaiyajinStackZ/StackMill/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "stackmill-icon.png",
+        "screenshot": "stackmill-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "terminal-clicker",
+      "title": "Terminal Clicker",
+      "developer": "Sophie (necanna)",
+      "category": "idle",
+      "description": {
+        "en": "A tiny text-only clicker game with upgrades.",
+        "ko": "글자로만 된 화면에서 점수를 모아 업그레이드하는 아주 작은 클리커 게임입니다.",
+        "zh-cn": "纯文字界面的小型点击放置游戏，可购买升级。",
+        "zh-hant": "純文字介面的小型點擊放置遊戲，可購買升級。"
+      },
+      "controls": "See in-game text",
+      "players": "1",
+      "version": "v1.1-fsrelease",
+      "released": "2026-04-17",
+      "size": 189488,
+      "sha256": "979c368ee0221a770be6414a612c04421134e387f43f73123274c09ea400fd46",
+      "url": "https://github.com/necanna/termiclicker3ds/releases/download/v1.1-fsrelease/TerminalClicker.3dsx",
+      "file": "Terminal Clicker.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/necanna/termiclicker3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/necanna/termiclicker3ds/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "terminal-clicker-icon.png",
+        "screenshot": "terminal-clicker-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    },
+    {
+      "id": "th06",
+      "title": "Touhou 6: Embodiment of Scarlet Devil",
+      "developer": "Faveing2",
+      "category": "shooter",
+      "description": {
+        "en": "A vertical bullet-hell shooter from 2002.",
+        "ko": "2002년에 나온 세로 탄막 슈팅 게임입니다.",
+        "zh-cn": "2002 年推出的纵向弹幕射击游戏。",
+        "zh-hant": "2002 年推出的縱向彈幕射擊遊戲。"
+      },
+      "controls": "D-pad: move, A: shoot, B: bomb, L/R: focus, START: menu",
+      "players": "1",
+      "version": "v1.3.0",
+      "released": "2026-12-10",
+      "size": 2981804,
+      "sha256": "51291456b5e13f9861ee70e56da7fb186880a8338f2cd1183e76f77d1ca2a2cc",
+      "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.3.0/th06-3ds-native.3dsx",
+      "file": "Touhou 6.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/Faveing2/th06-3ds-native",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/Faveing2/th06-3ds-native/blob/HEAD/LICENSE",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Touhou 6 (PC, 1.02)",
+        "files": "*.DAT (6), bgm/, msgothic.ttc",
+        "folder": "peel/save/Azahar/sdmc/th06",
+        "setup": {
+          "en": "Keep the Japanese file names as they are.",
+          "ko": "일본어 파일 이름을 바꾸지 말고 그대로 넣으세요.",
+          "zh-cn": "请保留原有的日文文件名。",
+          "zh-hant": "請保留原有的日文檔名。"
+        }
+      },
+      "images": {
+        "icon": "th06-icon.png",
+        "screenshot": "th06-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "xash3ds",
+      "title": "Xash3DS",
+      "developer": "MasterFeizz",
+      "category": "shooter",
+      "description": {
+        "en": "An engine that runs Half-Life. An early version with known problems.",
+        "ko": "Half-Life를 실행하는 엔진입니다. 초기 버전이라 알려진 문제가 있습니다.",
+        "zh-cn": "可运行 Half-Life 的引擎。早期版本，存在已知问题。",
+        "zh-hant": "可執行 Half-Life 的引擎。早期版本，存在已知問題。"
+      },
+      "controls": "Circle Pad: move, R: fire, B: jump, Y: use, ZR: reload",
+      "players": "1",
+      "version": "v0.2",
+      "released": "2019-09-14",
+      "size": 2967756,
+      "sha256": "994ee8f6acfbdfacdf6daff263efca9b051ffc94344c0409d735fc0d276f8ab6",
+      "url": "https://github.com/masterfeizz/Xash3DS/releases/download/v0.2/Xash3DS.3dsx",
+      "file": "Xash3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/masterfeizz/Xash3DS",
+      "license": "GPL-3.0-only",
+      "license_url": "https://github.com/masterfeizz/Xash3DS/blob/HEAD/COPYING",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Half-Life (PC)",
+        "files": "valve/, extras.pak",
+        "folder": "peel/save/Azahar/sdmc/xash3d",
+        "setup": {
+          "en": "Copy the whole valve folder. Put extras.pak from the Xash3D project inside it.",
+          "ko": "valve 폴더를 통째로 복사하고, Xash3D 프로젝트의 extras.pak을 그 안에 넣으세요.",
+          "zh-cn": "复制整个 valve 文件夹，并将 Xash3D 项目的 extras.pak 放入其中。",
+          "zh-hant": "複製整個 valve 資料夾，並將 Xash3D 專案的 extras.pak 放入其中。"
+        }
+      },
+      "images": {
+        "icon": "xash3ds-icon.png",
+        "screenshot": "xash3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "z3r-3ds",
+      "title": "Z3R-3DS",
+      "developer": "ProbablyRohan",
+      "category": "adventure",
+      "description": {
+        "en": "A port of A Link to the Past. An early version.",
+        "ko": "A Link to the Past의 이식판입니다. 초기 버전입니다.",
+        "zh-cn": "A Link to the Past 的移植版，尚处早期。",
+        "zh-hant": "A Link to the Past 的移植版，尚處早期。"
+      },
+      "controls": "D-pad: move, A/B/X/Y and L/R as on the SNES",
+      "players": "1",
+      "version": "v0.2.4",
+      "released": "2026-07-19",
+      "size": 2536756,
+      "sha256": "b2ef4a328e345055bb392e095b057928a40743ede9427f3e79e11d845a3c697b",
+      "url": "https://github.com/ProbablyRohan/Z3R-3ds/releases/download/v0.2.4/zelda3.3dsx",
+      "file": "Z3R-3DS.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/ProbablyRohan/Z3R-3ds",
+      "license": "MIT",
+      "license_url": "https://github.com/ProbablyRohan/Z3R-3ds/blob/HEAD/LICENSE.txt",
+      "extra_data": true,
+      "sound": false,
+      "port": {
+        "is": true,
+        "original": "Zelda: A Link to the Past (SNES, USA)",
+        "files": "zelda3_assets.dat, zelda3.ini",
+        "folder": "peel/save/Azahar/sdmc/3ds/zelda3",
+        "setup": {
+          "en": "Make zelda3_assets.dat from your ROM on a PC with the project's tool.",
+          "ko": "프로젝트의 도구로 PC에서 롬을 변환해 zelda3_assets.dat를 만드세요.",
+          "zh-cn": "请在电脑上用项目工具从 ROM 生成 zelda3_assets.dat。",
+          "zh-hant": "請在電腦上用專案工具從 ROM 產生 zelda3_assets.dat。"
+        }
+      },
+      "images": {
+        "icon": "z3r-3ds-icon.png",
+        "screenshot": "z3r-3ds-screenshot.png"
+      },
+      "compat": {
+        "grade": "untested"
+      }
+    },
+    {
+      "id": "znax",
+      "title": "Znax",
+      "developer": "Willems Davy",
+      "category": "puzzle",
+      "description": {
+        "en": "Pick four blocks of one colour as corners to clear the rectangle between them before time runs out.",
+        "ko": "같은 색 블록 네 개를 모서리로 골라 그 안을 지우는 퍼즐입니다. 시간 제한이 있습니다.",
+        "zh-cn": "选四个同色方块作为四角，在时间用完之前清除其中的区域。",
+        "zh-hant": "選四個同色方塊作為四角，在時間用完之前清除其中的區域。"
+      },
+      "controls": "D-pad: move, A: choose, B: back",
+      "players": "1",
+      "version": "v1.1",
+      "released": "2026-12-11",
+      "size": 253796,
+      "sha256": "5a2e4a79134291f6d69bdf7657629ac33b0b29c52df2a29a9b548804bf98da05",
+      "url": "https://github.com/joyrider3774/znax_embedded/releases/download/v1.1/3DS_Znax.3dsx",
+      "file": "Znax.3dsx",
+      "format": "3dsx",
+      "page": "https://github.com/joyrider3774/znax_embedded",
+      "license": "MIT",
+      "license_url": "https://github.com/joyrider3774/znax_embedded/blob/HEAD/LICENSE",
+      "extra_data": false,
+      "sound": false,
+      "port": {},
+      "images": {
+        "icon": "znax-icon.png",
+        "screenshot": "znax-screenshot.png"
+      },
+      "compat": {
+        "grade": "playable",
+        "peel": "0.2.10",
+        "device": "RG DS Plus",
+        "os": "0.8.0",
+        "date": "2026-12-19",
+        "issues": {}
+      }
+    }
+  ]
+}

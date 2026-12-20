@@ -10,6 +10,7 @@
   images      fetch and convert licensed icons and screenshots, each pinned to a commit and a SHA-256 (--pin ID)
   build       write database/generated/catalog.json for the app package
               (--include-untested writes catalog-test.json, for tests only)
+  publish     copy the built list to database/online, where installed stores look for it after a push
   all         licenses, urls, checksums, compat, images, build
 
 Three kinds of data never mix: the upstream snapshot (replaced by fetch), our records in source/games and
@@ -25,6 +26,7 @@ SNAPSHOT = DB / 'source' / 'universal-db.json'
 GAMES = DB / 'source' / 'games'
 COMPAT = DB / 'compatibility'
 OUT = DB / 'generated'
+ONLINE = DB / 'online' / 'v1'            # what installed stores read; its address is in src/database/catalog.h
 CACHE = ROOT / 'build' / 'db-cache'
 FULL = 'https://db.universal-team.net/data/full.json'
 AGENT = 'peel-brew-db/0.1'
@@ -454,11 +456,46 @@ def cmd_build(a):
         target.unlink(missing_ok=True)
         raise Fail('no tested game yet, so there is no catalogue')
     out.sort(key=lambda x: x['title'].lower())
-    body = json.dumps(out, ensure_ascii=False, sort_keys=True).encode()
-    dump(target, {'schema': 1, 'version': a.version or datetime.date.today().strftime('%Y.%m.%d'),
-                                'content': hashlib.sha256(body).hexdigest()[:12],
-                                'credit': 'Data from Universal-DB by Universal-Team', 'games': out})
+    pictures = {}
+    for name in sorted(n for g in out for n in g['images'].values()):
+        data = (OUT / 'images' / name).read_bytes()
+        pictures[name] = {'sha256': hashlib.sha256(data).hexdigest(), 'size': len(data)}
+    last = load(ONLINE / 'catalog.json') if (ONLINE / 'catalog.json').is_file() else {}
+    content = hashlib.sha256(json.dumps([out, pictures], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+    if target.is_file() and load(target).get('revision', 0) > last.get('revision', 0):
+        last = load(target)                # a list that was withdrawn here, or is not published yet: stores may have it
+    app = a.app or last.get('app', '')
+    if not re.fullmatch(r'(\d+\.\d+\.\d+(-[a-z0-9.]+)?)?', app):
+        raise Fail(f'not an app version: {app}')
+    if (content, app) == (last.get('content'), last.get('app')) and a.version in (None, last['version']):
+        version, revision = last['version'], last['revision']      # nothing new: installed stores need not change
+    else:
+        now = datetime.datetime.now(datetime.timezone.utc)
+        version = a.version or now.strftime('%Y.%m.%d')
+        revision = max(int(now.strftime('%Y%m%d%H%M')), last.get('revision', 0) + 1)
+    dump(target, {'schema': 1, 'version': version, 'revision': revision, 'content': content, 'app': app,
+                  'license': 'GPL-3.0-or-later', 'credit': 'Data from Universal-DB by Universal-Team', 'pictures': pictures, 'games': out})
     print(f'{len(out)} games in {target.name}')
+
+
+def cmd_publish(a):
+    built = load(OUT / 'catalog.json')
+    last = load(ONLINE / 'catalog.json') if (ONLINE / 'catalog.json').is_file() else {'revision': 0}
+    if built['revision'] < last['revision']:
+        raise Fail('the published list is newer: run build first')
+    for name, p in built['pictures'].items():
+        data = (OUT / 'images' / name).read_bytes()
+        if hashlib.sha256(data).hexdigest() != p['sha256']:
+            raise Fail(f'{name} changed since the build: run build again')
+        if len(data) > 1 << 20:
+            raise Fail(f'{name} is larger than the app accepts')
+        if not (ONLINE / 'images' / name).is_file() or (ONLINE / 'images' / name).read_bytes() != data:
+            write(ONLINE / 'images' / name, data)
+    for p in (ONLINE / 'images').glob('*.png'):
+        if p.name not in built['pictures']:
+            p.unlink()
+    write(ONLINE / 'catalog.json', (OUT / 'catalog.json').read_bytes())
+    print(f"revision {built['revision']}: {len(built['games'])} games, {len(built['pictures'])} pictures. Stores see it once it is on GitHub.")
 
 
 def cmd_all(a):
@@ -476,6 +513,7 @@ def main():
     p.add_argument('--replace', action='store_true', help='with --pin: replace an existing pin')
     p.add_argument('--include-untested', action='store_true', help='build: for test builds only')
     p.add_argument('--version', help='build: database version')
+    p.add_argument('--app', help='build: the newest released version of the store, which older ones are told about')
     a = p.parse_args()
     try:
         globals()['cmd_' + a.command](a)

@@ -32,12 +32,86 @@ App::App(Canvas& canvas, Paths p, int wakeFd) : c(canvas), paths(std::move(p)), 
     color::theme(prefs.light);
     c.images.setLimit(size_t(prefs.cacheMb) << 20);
     applyLanguage();
-    try { catalog = Catalog::load(paths.assets + "/database/catalog.json"); }
-    catch (const std::exception& e) { problem = e.what(); fprintf(stderr, "Catalogue: %s\n", e.what()); }
+    loadList();
     cards = store.cards();
     cleanCards();
     rescan();
     if (!problem.empty()) message(t(words::catalogBroken), "", art("empty-64"));
+}
+
+// ---- The list of games ---------------------------------------------------------------------------------------------
+
+// The newer one of the list in the app and the one downloaded earlier. A damaged download never gets in the way.
+void App::loadList() {
+    try { catalog = Catalog::load(paths.assets + "/database/catalog.json"); }
+    catch (const std::exception& e) { problem = e.what(); fprintf(stderr, "Catalogue: %s\n", e.what()); }
+    const auto path = listFolder() + "/catalog.json";
+    if (access(path.c_str(), F_OK)) return;
+    try {
+        auto own = Catalog::load(path);
+        if (!problem.empty() || own.revision > catalog.revision) { catalog = std::move(own); ownList = true; problem.clear(); }
+    } catch (const std::exception& e) { fprintf(stderr, "Downloaded catalogue: %s\n", e.what()); }
+}
+
+void App::lookForList() {
+    const auto address = ListUpdate::address();
+    if (listUpdate && listUpdate->done() && listUpdate->result() == ListUpdate::Outcome::Failed) listUpdate.reset();    // an old answer
+    if (listUpdate || address.empty()) return;
+    listUpdate = std::make_unique<ListUpdate>(address, paths.assets + "/database/images/", listFolder(), catalog.revision, wake);
+    touch();
+}
+
+void App::finishList() {
+    if (listUpdate) {
+        listOutcome = listUpdate->result();
+        const bool failed = listOutcome == ListUpdate::Outcome::Failed;
+        if (listOutcome == ListUpdate::Outcome::Updated) {
+            hits.clear();
+            ownList = true;
+            problem.clear();
+            rescan(&listUpdate->fresh);
+        }
+        if (listOutcome != ListUpdate::Outcome::Current) c.images.clear();      // a picture may have changed under its name
+        listFailure = failed ? listUpdate->reason() : Failure::None;
+        listUpdate.reset();
+        lookAgain = now + (failed ? 600 : 6 * 3600);
+        reportList = askedList;
+        askedList = false;
+        touch();
+    }
+    if (reportList) {
+        reportList = false;
+        using O = ListUpdate::Outcome;
+        if (listOutcome == O::Failed) {
+            const bool known = listFailure == Failure::Certificate || listFailure == Failure::CardWrite;
+            message(t(words::listFailed), t(known ? failureText(listFailure) : words::listFailedNote), listFailure == Failure::CardWrite ? "" : art("offline-64"));
+        }
+        else message(t(listOutcome == O::Updated ? words::listUpdated : words::listCurrent), catalog.version, "");
+    } else if (newerApp() && prefs.toldApp != catalog.app) {
+        tellNewApp();                               // until it was closed, once for every version; the settings keep showing it
+        tellingApp = true;
+        deafUntil = now + 0.7;
+    }
+}
+
+void App::closeMenu() {
+    menus.pop_back();
+    hits.clear();
+    if (!tellingApp) return;
+    tellingApp = false;
+    prefs.toldApp = catalog.app;
+    prefs.save(paths.state + "/settings.conf");
+}
+
+bool App::newerApp() const { return newerVersion(catalog.app, PEEL_BREW_VERSION); }
+
+void App::tellNewApp() {
+    message(string(t(words::newApp)) + ": " + catalog.app, string(t(words::newAppNote)) + "\ngithub.com/ievy3/Peel-Brew-3DS/releases", "");
+}
+
+string App::gamePicture(const string& name) const {
+    const auto own = listFolder() + "/images/" + name;
+    return ownList && !access(own.c_str(), R_OK) ? own : paths.assets + "/database/images/" + name;
 }
 
 void App::applyLanguage() {
@@ -73,10 +147,14 @@ void App::resumed() {
     hits.clear();
 }
 
-void App::rescan() {
-    const Game* g = selected();
-    const string keep = g ? g->id : "";
+void App::rescan(Catalog* next) {
+    // Both lists stay where they are, whichever tab is open.
+    const string keep = cursor[list] < int(shown.size()) ? shown[size_t(cursor[list])]->id : "";
+    const string file = cursor[Library] < int(files.size()) ? files[size_t(cursor[Library])].path : "";
+    shown.clear();                          // they point into the list that may go now
+    if (next) catalog = std::move(*next);
     files = store.scan(cards, catalog);
+    for (size_t i = 0; i < files.size(); ++i) if (files[i].path == file) cursor[Library] = int(i);
     refilter(keep);
 }
 
@@ -373,6 +451,18 @@ void App::settingMenu(int which) {
     case ClearCache:
         c.images.clear();
         return message(t(words::cleared), "", "");
+    case DatabaseInfo:
+        m.title = t(words::database);
+        m.note = t(words::listNote);
+        m.options.push_back({t(words::checkNow), listUpdate ? t(words::checking) : "", false, true, [this] { askedList = true; lookForList(); }});
+        m.options.push_back({t(words::checkOnOpen), "", prefs.lookForList, true, [this] { prefs.lookForList = !prefs.lookForList; saveSettings(); }});
+        m.options.push_back({t(words::close), "", false, true, {}});
+        open(std::move(m));
+        menus.back().cursor = 0;            // the dot marks a switch here, not the current choice
+        return;
+    case AppInfo:
+        if (newerApp()) tellNewApp();
+        return;
     case CreditsRow:
         credits = true; creditsLine = 0;
         return touch();
@@ -390,7 +480,7 @@ void App::typeKey(const string& key) {
 }
 
 void App::press(Button b) {
-    if (b == Button::None) return;
+    if (b == Button::None || (!menus.empty() && now < deafUntil)) return;
     if (download) {
         if (b == Button::B) { download->cancel(); touch(); }
         return;
@@ -403,7 +493,7 @@ void App::press(Button b) {
     if (!menus.empty()) {
         auto& m = menus.back();
         const int n = int(m.options.size());
-        if (b == Button::B) { menus.pop_back(); hits.clear(); return touch(); }
+        if (b == Button::B) { closeMenu(); return touch(); }
         if (b == Button::Up || b == Button::Down) {
             for (int i = 0; i < n; ++i) {
                 m.cursor = (m.cursor + (b == Button::Up ? n - 1 : 1)) % n;
@@ -414,8 +504,7 @@ void App::press(Button b) {
         if (b == Button::A || b == Button::Start) {
             const auto o = m.options[size_t(m.cursor)];
             if (!o.enabled) return;
-            menus.pop_back();
-            hits.clear();
+            closeMenu();
             if (o.run) o.run();
         }
         return touch();
@@ -496,12 +585,15 @@ void App::tick(double time) {
         if (refreshCards()) { menus.clear(); hits.clear(); }
         const bool up = networkUp();
         if (up != online) { online = up; dirty[0] = true; }
+        if (online && prefs.lookForList && now >= lookAgain) lookForList();
     }
+    if (quiet() && (!listUpdate || listUpdate->done())) finishList();
     if (const long m = long(::time(nullptr) / 60); m != minute) { minute = m; dirty[0] = true; }
 }
 
 double App::nextTick(double time) const {
-    const double next = download ? std::min(nextProgress, nextCards) : nextCards;
+    double next = download ? std::min(nextProgress, nextCards) : nextCards;
+    if (deafUntil > now) next = std::min(next, deafUntil);
     return std::max(0.0, next - time);
 }
 
@@ -580,14 +672,14 @@ static uint32_t gradeColor(Grade g) {
 }
 
 bool App::gameIcon(int s, const Game& g, int x, int y, int side) {
-    if (!g.icon.empty() && c.picture(s, paths.assets + "/database/images/" + g.icon, x, y, side, side, false)) return true;
+    if (!g.icon.empty() && c.picture(s, gamePicture(g.icon), x, y, side, side, false)) return true;
     return c.picture(s, art("thumb-48"), x, y, side, side, true);
 }
 
 void App::drawGame(const Game& g, const LocalFile* f) {
     // Two 3DS screens on top of each other are 400x480: exactly this box on the RG DS Plus.
     c.box(0, EDGE, 62, 250, 300, 10, color::card);
-    if (g.screenshot.empty() || !c.picture(0, paths.assets + "/database/images/" + g.screenshot, EDGE, 62, 250, 300, false)) {
+    if (g.screenshot.empty() || !c.picture(0, gamePicture(g.screenshot), EDGE, 62, 250, 300, false)) {
         c.picture(0, art("shot-200x120"), EDGE, 62, 250, 230, true);
         gameIcon(0, g, EDGE + 101, 296, 48);
     }
@@ -790,11 +882,11 @@ void App::drawSettings() {
         case CacheLimit: name = &words::imageCache; value = std::to_string(prefs.cacheMb) + " MiB"; break;
         case ClearCache: name = &words::clearCache; value = sizeText(int64_t(c.images.used())); break;
         case Space1: case Space2: value = cardSpace(cards[size_t(i - Space1)]); break;
-        case DatabaseInfo: name = &words::database; value = catalog.version + "  ·  " + catalog.content; break;
-        case AppInfo: name = &words::app; value = PEEL_BREW_VERSION; break;
+        case DatabaseInfo: name = &words::database; value = listUpdate ? t(words::checking) : catalog.version + "  ·  " + catalog.content; break;
+        case AppInfo: name = &words::app; value = newerApp() ? string(PEEL_BREW_VERSION) + "  →  " + catalog.app : PEEL_BREW_VERSION; break;
         case CreditsRow: name = &words::credits; break;
         }
-        const bool info = i == Space1 || i == Space2 || i == DatabaseInfo || i == AppInfo;
+        const bool info = i == Space1 || i == Space2 || (i == AppInfo && !newerApp());
         row(i, y, SETTING_ROW - 5, i == cursor[Setup], [this] { activate(); });
         c.label(1, name ? t(*name) : cardName(i - Space1 + 1), EDGE + 16, y + 11, 17, color::paper, 290);
         c.label(1, value, 336, y + 12, 15, info ? color::muted : color::orange, 266, 2);

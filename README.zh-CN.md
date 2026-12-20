@@ -69,6 +69,7 @@
 
 ```
 python3 scripts/pbdb.py all              # 游戏数据：获取、许可证、链接、校验值、图片、生成
+python3 scripts/pbdb.py publish          # 把列表复制到 database/online，推送后商店会从那里读取
 bash scripts/build.sh device             # aarch64 程序
 bash tests/run.sh                        # 下载与存储检查（address sanitizer）
 bash scripts/build.sh host && bash scripts/render.sh build/render      # 所有界面，4 种语言，2 种屏幕尺寸

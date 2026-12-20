@@ -70,6 +70,7 @@ In WSL or Linux with `g++-aarch64-linux-gnu` and the arm64 headers of FreeType, 
 
 ```
 python3 scripts/pbdb.py all              # game data: fetch, licences, links, checksums, images, build
+python3 scripts/pbdb.py publish          # copy the list to database/online; stores read it from there after a push
 bash scripts/build.sh device             # the aarch64 program
 bash tests/run.sh                        # download and storage checks (address sanitizer)
 bash scripts/build.sh host && bash scripts/render.sh build/render      # every screen, 4 languages, 2 panel sizes

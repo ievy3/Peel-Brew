@@ -11,7 +11,7 @@ what=${1:?device, host or tests}
 out=${OUT:-/root/build/peel-brew}/$what
 mkdir -p "$out"
 banana=third_party/banana/ui
-core=(src/database/catalog.cpp src/storage/storage.cpp src/network/http.cpp src/download/download.cpp)
+core=(src/database/catalog.cpp src/database/update.cpp src/storage/storage.cpp src/network/http.cpp src/download/download.cpp)
 ui=(src/main.cpp src/settings.cpp src/ui/app.cpp src/ui/canvas.cpp src/ui/strings.cpp)
 raster=$banana/rnds/RndsRaster.cpp
 flags=(-std=c++17 -Wall -Wextra -ffunction-sections -fdata-sections "-ffile-prefix-map=$PWD=." -Isrc -I$banana)

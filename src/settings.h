@@ -8,6 +8,8 @@ struct Settings {
     bool light = false;             // light theme instead of the dark one
     bool newest = false;            // sort by date instead of name
     int cacheMb = 8;                // 4, 8 or 16
+    bool lookForList = true;        // look for a newer list of games when the store opens
+    std::string toldApp;            // the newest app version the user was told about
 
     static Settings load(const std::string& path);
     bool save(const std::string& path) const;

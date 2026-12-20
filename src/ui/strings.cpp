@@ -109,7 +109,21 @@ const Text
     catalogBroken{{"The game database is damaged. Reinstall Peel Brew 3DS.", "게임 데이터베이스가 손상되었습니다. Peel Brew 3DS를 다시 설치하세요.",
         "游戏数据库已损坏，请重新安装 Peel Brew 3DS。", "遊戲資料庫已損壞，請重新安裝 Peel Brew 3DS。"}},
     homebrewNote{{"Games appear in Peel 3DS, not in the BananaOS menu.", "게임은 BananaOS 메뉴가 아니라 Peel 3DS에 나타납니다.",
-        "游戏会出现在 Peel 3DS 中，而不是 BananaOS 菜单。", "遊戲會出現在 Peel 3DS 中，而不是 BananaOS 選單。"}};
+        "游戏会出现在 Peel 3DS 中，而不是 BananaOS 菜单。", "遊戲會出現在 Peel 3DS 中，而不是 BananaOS 選單。"}},
+    checkNow{{"Check now", "지금 확인", "立即检查", "立即檢查"}},
+    checkOnOpen{{"Check when the store opens", "스토어를 열 때 확인", "打开商店时检查", "開啟商店時檢查"}},
+    checking{{"Checking...", "확인 중...", "正在检查...", "正在檢查..."}},
+    listNote{{"New games and new versions come with the list. It is read from the project page on GitHub.",
+        "새 게임과 새 버전은 목록과 함께 추가됩니다. 목록은 GitHub의 프로젝트 페이지에서 받습니다.",
+        "新游戏和新版本会随列表一起更新。列表来自 GitHub 上的项目页面。", "新遊戲和新版本會隨清單一起更新。清單來自 GitHub 上的專案頁面。"}},
+    listCurrent{{"The game list is up to date.", "최신 게임 목록입니다.", "游戏列表已是最新。", "遊戲清單已是最新。"}},
+    listUpdated{{"The game list was updated.", "게임 목록을 업데이트했습니다.", "游戏列表已更新。", "遊戲清單已更新。"}},
+    listFailed{{"The game list could not be checked.", "게임 목록을 확인하지 못했습니다.", "无法检查游戏列表。", "無法檢查遊戲清單。"}},
+    listFailedNote{{"The list you have keeps working. Check Wi-Fi or try again later.", "지금 있는 목록은 그대로 쓸 수 있습니다. Wi-Fi를 확인하거나 나중에 다시 시도하세요.",
+        "现有列表仍可正常使用。请检查 Wi-Fi 或稍后重试。", "現有清單仍可正常使用。請檢查 Wi-Fi 或稍後重試。"}},
+    newApp{{"New store version", "스토어 새 버전", "商店新版本", "商店新版本"}},
+    newAppNote{{"Download the new ZIP on a PC or phone and install it like the first time:", "PC나 휴대폰에서 새 ZIP을 받아 처음 설치할 때처럼 설치하세요.",
+        "请在电脑或手机上下载新的 ZIP，并按首次安装的方式安装：", "請在電腦或手機上下載新的 ZIP，並依首次安裝的方式安裝："}};
 
 const Text grade[4] = {
     {{"Playable", "플레이 가능", "可游玩", "可遊玩"}},

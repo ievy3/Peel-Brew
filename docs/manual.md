@@ -63,6 +63,14 @@ Some games do not run, or have no sound, without `3ds/dspfirm.cdc`. When you dow
 The store neither provides original game files nor helps to find them. Bugdom and Cro-Mag Rally were released again in full with
 permission, so they need nothing else.
 
+## Updating the game list
+This is not in the published v0.1.0-dev yet. It comes with the next version.
+
+- When you open the store, it looks for a newer list on the project page on GitHub and switches to it. New games and new versions appear without installing the app again.
+- To look right away, open **Game database** in Settings and choose "Check now". You can turn off "Check when the store opens" in the same place.
+- Without internet, or if something is wrong with the new list, the store keeps the list it has. Closing the app also stops the check.
+- When a new version of the store itself is out, you are told once. The app does not replace itself: download the new ZIP and install it like the first time.
+
 ## Light theme
 Choose "Dark" or "Light" under **Theme** in Settings. It changes at once and is kept the next time you open the app.
 

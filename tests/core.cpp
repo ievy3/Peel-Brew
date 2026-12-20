@@ -13,6 +13,7 @@
 #include <functional>
 #include <iterator>
 #include "database/catalog.h"
+#include "database/update.h"
 #include "download/download.h"
 #include "json.h"
 #include "settings.h"
@@ -112,6 +113,10 @@ int main(int argc, char** argv) {
     if (argc > 3 && std::string(argv[3]) == "untrusted") {          // run without the test certificate
         CHECK(fetch(st, g, cards[0]) == Failure::Certificate);
         CHECK(!fs::exists(home / "Demo.3dsx") && leftovers(home) == 0);
+        const int w = eventfd(0, EFD_CLOEXEC);
+        ListUpdate u(server + "/list/", "", (work / "list").string(), 0, w);
+        pollfd p{w, POLLIN, 0};
+        CHECK(poll(&p, 1, 60000) == 1 && u.result() == ListUpdate::Outcome::Failed && u.reason() == Failure::Certificate);
         printf("untrusted certificate: %d passed, %d failed\n", good, bad);
         return bad != 0;
     }
@@ -318,10 +323,91 @@ int main(int argc, char** argv) {
         spit(file, "language = ko\ncard = 2\nsort = newest\ncache = 4\n");
         auto s = Settings::load(file);
         CHECK(!s.light && s.language == 1 && s.card == 2 && s.newest && s.cacheMb == 4);
-        s.light = true;
+        CHECK(s.lookForList && s.toldApp.empty());
+        s.light = true; s.lookForList = false; s.toldApp = "0.2.0";
         CHECK(s.save(file));
         s = Settings::load(file);
+        CHECK(!s.lookForList && s.toldApp == "0.2.0");
         CHECK(s.light && s.language == 1 && s.card == 2 && s.newest && s.cacheMb == 4);
+    }
+
+    // Versions and the addresses of the published list
+    CHECK(newerVersion("0.2.0", "0.1.0-dev") && newerVersion("0.1.0", "0.1.0-dev") && newerVersion("0.10.0", "0.9.9"));
+    CHECK(!newerVersion("0.1.0-dev", "0.1.0-dev") && !newerVersion("0.1.0-dev", "0.1.0") && !newerVersion("", "0.1.0") && !newerVersion("x", "0.1.0"));
+    CHECK(listUrl(LIST_ADDRESS "catalog.json") && listUrl(LIST_ADDRESS "images/a-b-icon.png"));
+    for (const char* s : {LIST_ADDRESS "../x", LIST_ADDRESS "a?b", "https://raw.githubusercontent.com/someone/else/main/catalog.json", "http://localhost/x"}) CHECK(!listUrl(s));
+    CHECK(!allowedUrl(LIST_ADDRESS "a.3dsx", false) && !allowedUrl(LIST_ADDRESS "a.3dsx", true));       // games never come from there
+
+    // A newer list from the project page
+    if (const char* dir = getenv("PEEL_BREW_TEST_LISTS")) {
+        const fs::path online = dir, app = work / "app-images", own = work / "list";
+        fs::create_directories(app);
+        const std::string icon = "icon bytes", shot = "screenshot bytes";
+        auto list = [&](int64_t revision, const std::string& iconSum) {
+            return "{\"schema\":1,\"version\":\"v\",\"content\":\"c\",\"revision\":" + std::to_string(revision) + ",\"app\":\"9.0.0\",\"pictures\":{"
+                "\"demo-icon.png\":{\"size\":" + std::to_string(icon.size()) + ",\"sha256\":\"" + iconSum + "\"},"
+                "\"demo-screenshot.png\":{\"size\":" + std::to_string(shot.size()) + ",\"sha256\":\"" + sha(shot) + "\"},"
+                "\"../evil.png\":{\"size\":1,\"sha256\":\"" + sha("x") + "\"}},\"games\":[{\"id\":\"demo\",\"title\":\"Demo\",\"file\":\"Demo.3dsx\","
+                "\"format\":\"3dsx\",\"size\":5,\"sha256\":\"" + sha("x") + "\",\"url\":\"https://github.com/a/b/releases/download/1/a.3dsx\","
+                "\"images\":{\"icon\":\"demo-icon.png\",\"screenshot\":\"demo-screenshot.png\"}}]}";
+        };
+        using O = ListUpdate::Outcome;
+        Catalog fresh;
+        Failure why = Failure::None;
+        auto look = [&](int64_t revision, const std::string& where = "/list/", bool cancel = false) {
+            const int wakeFd = eventfd(0, EFD_CLOEXEC);
+            O o;
+            {
+                ListUpdate u(server + where, app.string() + "/", own.string(), revision, wakeFd);
+                if (cancel) { usleep(100000); }
+                else {
+                    pollfd p{wakeFd, POLLIN, 0};
+                    CHECK(poll(&p, 1, 60000) == 1 && u.done());
+                }
+                o = cancel ? O::Failed : u.result();
+                if (!cancel) why = u.reason();
+                if (o == O::Updated) fresh = std::move(u.fresh);
+            }
+            close(wakeFd);
+            return o;
+        };
+        const auto file = own / "catalog.json", pictures = own / "images";
+        CHECK(look(1) == O::Failed && !fs::exists(file));                               // not there
+        for (const std::string& text : {std::string("<html>"), list(5, sha(icon)).substr(0, 300), std::string("{\"schema\":2}"), std::string(MAX_LIST + 1, ' ')}) {
+            spit(online / "catalog.json", text);
+            CHECK(look(1) == O::Failed && !fs::exists(file));
+        }
+        for (const char* p : {"/evil-redirect#", "/503#", "/cut-always#"}) CHECK(look(1, p) == O::Failed && !fs::exists(file));
+        const auto began = std::chrono::steady_clock::now();
+        look(1, "/hang#", true);
+        CHECK(std::chrono::steady_clock::now() - began < std::chrono::seconds(4) && !fs::exists(file));
+
+        spit(online / "catalog.json", list(5, sha(icon)));
+        spit(online / "images/demo-icon.png", "other bytes");           // not what the list says
+        spit(app / "demo-screenshot.png", shot);                        // came with the app
+        spit(pictures / "gone-icon.png", "x");
+        CHECK(look(6) == O::Current && !fs::exists(file));              // older than ours
+        CHECK(look(1) == O::Updated);
+        CHECK(fresh.revision == 5 && fresh.app == "9.0.0" && fresh.games.size() == 1 && fresh.pictures.size() == 2);
+        CHECK(Catalog::load(file.string()).revision == 5);
+        CHECK(!fs::exists(pictures / "demo-icon.png") && !fs::exists(pictures / "demo-screenshot.png") && !fs::exists(pictures / "gone-icon.png"));
+        CHECK(look(5) == O::Current);
+        spit(online / "images/demo-icon.png", icon);                    // the missing picture arrives later
+        CHECK(look(5) == O::Pictures && slurp(pictures / "demo-icon.png") == icon);
+        CHECK(look(5) == O::Current);
+        spit(pictures / "demo-icon.png", "damaged");                    // repaired
+        CHECK(look(5) == O::Pictures && slurp(pictures / "demo-icon.png") == icon);
+        CHECK(!fs::exists(own / "evil.png") && !fs::exists(work / "evil.png"));
+        spit(online / "catalog.json", list(7, sha("other")));           // a bad list later leaves the good one
+        spit(online / "images/demo-icon.png", "other");
+        fs::permissions(own, fs::perms::owner_all);
+        fs::remove(file);
+        fs::create_directories(file);                                   // it cannot be saved
+        CHECK(look(5) == O::Failed && why == Failure::CardWrite && leftovers(own) == 0);
+        fs::remove_all(own);
+        spit(own, "no folder here");
+        CHECK(look(7) == O::Current && look(5) == O::Failed && why == Failure::CardWrite);
+        fs::remove(own);
     }
 
     // The shipped catalogue, and damaged ones

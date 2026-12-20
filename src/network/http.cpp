@@ -48,7 +48,7 @@ NetReply Http::get(const std::string& first, int64_t from, const std::atomic<boo
     NetReply r;
     std::string url = first;
     for (int hop = 0; hop < 6; ++hop) {
-        if (!allowedUrl(url, hop > 0)) { r.result = NetResult::Refused; r.detail = "address not allowed"; return r; }
+        if (!allowedUrl(url, hop > 0) && !(hop == 0 && listUrl(url))) { r.result = NetResult::Refused; r.detail = "address not allowed"; return r; }
         Transfer t{c, cancel, begin, sink};
         char error[CURL_ERROR_SIZE] = "";
         CURLcode set = CURLE_OK;

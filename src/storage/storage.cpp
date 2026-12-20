@@ -51,6 +51,18 @@ static bool writeAll(int fd, const std::string& s) {
 }
 
 // The mount a path is on, from /proc/mounts.
+bool replaceFile(const std::string& path, const std::string& text) {
+    const auto tmp = path + ".new";
+    unlink(tmp.c_str());
+    {
+        Fd fd(open(tmp.c_str(), O_WRONLY | O_CREAT | O_EXCL | O_NOFOLLOW | O_CLOEXEC, 0644));
+        if (!fd || !writeAll(fd.get(), text) || fsync(fd.get())) { unlink(tmp.c_str()); return false; }
+    }
+    if (!rename(tmp.c_str(), path.c_str())) return true;
+    unlink(tmp.c_str());
+    return false;
+}
+
 static std::string mountOf(const std::string& path) {
     std::ifstream in("/proc/mounts");
     std::string line, best;

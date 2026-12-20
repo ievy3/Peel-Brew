@@ -15,6 +15,7 @@
 | `third_party/banana/` | BananaLinux의 MIT 코드(화면, 글자, 입력). 고치지 않음 |
 | `database/source/` | 업스트림 원본(`universal-db.json`)과 우리 기록(`games/*.json`) |
 | `database/compatibility/` | 기기 시험 결과 |
+| `database/online/v1/` | 설치된 앱이 읽는 공개 목록. `pbdb.py build` 뒤 `pbdb.py publish`로만 바꾸며, main에 올리는 순간 모든 사용자에게 적용됨 |
 | `database/generated/` | 스크립트가 만드는 앱용 데이터. 손으로 고치지 않음 |
 | `scripts/`, `tests/`, `packaging/` | 빌드, 시험, 메뉴 타일 |
 | `build/` | 임시 파일. git에 넣지 않음 |

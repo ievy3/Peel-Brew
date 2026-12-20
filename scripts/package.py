@@ -86,7 +86,9 @@ def main():
         if g['compat']['grade'] not in (('playable', 'partial', 'untested') if g['port'] else ('playable', 'partial')) and not a.test_build: sys.exit(f"{g['id']} is {g['compat']['grade']}: not for a release")
         for kind, name in g['images'].items():
             if kind not in ('icon', 'screenshot') or name != f"{g['id']}-{kind}.png": sys.exit(f'bad image name: {name}')
-            add(f'{APP}/database/images/{name}', (built / 'images' / name).read_bytes())
+            data = (built / 'images' / name).read_bytes()
+            if hashlib.sha256(data).hexdigest() != catalog['pictures'][name]['sha256']: sys.exit(f'{name} changed since the build: run pbdb.py build again')
+            add(f'{APP}/database/images/{name}', data)
 
     add(f'{APP}/licenses/LICENSE.txt', text(ROOT / 'LICENSE'))
     add(f'{APP}/licenses/GAME-LIST-GPL-3.0.txt', text(ROOT / 'database/LICENSE'))

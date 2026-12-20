@@ -36,14 +36,14 @@ static Button named(const std::string& s) {
     return Button::None;
 }
 
-// Test commands, one per line: KEY name, TAP x y, SCROLL n, SHOT prefix, WAIT ms, WAITDONE, QUIT. On the device they come
+// Test commands, one per line: KEY name, TAP x y, SCROLL n, SHOT prefix, WAIT ms, WAITDONE, WAITLIST, QUIT. On the device they come
 // from the FIFO named in PEEL_BREW_CTL, which nothing sets in normal use; they reach this app only, never the menu.
 class Commands {
     int fd;
     std::string pending;
     std::deque<std::string> queue;
     double until = 0;
-    bool waitDone = false;
+    bool waitDone = false, waitList = false;
 public:
     explicit Commands(int f) : fd(f) {}
     int pollFd() const { return fd; }
@@ -58,8 +58,8 @@ public:
     bool ended() const { return fd < 0 && queue.empty(); }
     void run(App& app, Canvas& canvas, double now) {
         while (!queue.empty() && !app.quit) {
-            if (now < until || (waitDone && app.busy())) return;
-            waitDone = false;
+            if (now < until || (waitDone && app.busy()) || (waitList && app.checking())) return;
+            waitDone = waitList = false;
             std::istringstream in(queue.front());
             queue.pop_front();
             std::string what, arg;
@@ -76,6 +76,7 @@ public:
             }
             else if (what == "WAIT") { int ms = 0; in >> ms; until = now + ms / 1000.0; }
             else if (what == "WAITDONE") waitDone = true;
+            else if (what == "WAITLIST") waitList = true;
             else if (what == "QUIT") app.quit = true;
         }
     }
@@ -233,6 +234,7 @@ static int run(int argc, char** argv) {
     if (ctl >= 0) close(ctl);
     if (app.openPeel) {
         // Hand over to Peel's own menu entry, exactly as the BananaOS menu starts it.
+        app.stopChecking();
         display.close();
         input.close();
         sigprocmask(SIG_UNBLOCK, &set, nullptr);

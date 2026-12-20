@@ -112,4 +112,27 @@ KEY A
 KEY UP
 KEY A
 SHOT @23-dark
+KEY RIGHT
+KEY A
+SHOT @24-list
+KEY A
+WAITLIST
+SHOT @25-list-updated
+KEY B
+WAIT 100
+SHOT @26-new-app
+KEY A
+SHOT @26b-still-there
+WAIT 900
+KEY B
+SHOT @27-settings-new
+KEY R
+KEY Y
+KEY UP
+KEY A
+KEY LEFT
+KEY LEFT
+KEY LEFT
+KEY LEFT
+SHOT @28-new-game
 QUIT

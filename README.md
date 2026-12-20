@@ -6,13 +6,13 @@
 
 # Peel Brew 3DS
 
-[![Pre-release v0.1.0-dev](https://img.shields.io/badge/Pre--release-v0.1.0--dev-6e7781)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev) [![GitHub Downloads](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20Downloads)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![Games: 43](https://img.shields.io/badge/Games-43-f46a06) [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-1f6feb)](LICENSE)
+[![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0) [![GitHub Downloads](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20Downloads)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![Games: 43](https://img.shields.io/badge/Games-43-f46a06) [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-1f6feb)](LICENSE)
 
 A small homebrew store for the RG DS Plus and RG DS: find open-source Nintendo 3DS homebrew and play it in Peel 3DS.
 
-**[v0.1.0-dev · Pre-release](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev)** · BananaOS 0.8.0
+**[v0.1.0 · Release](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)** · BananaOS 0.8.0
 
-**[Download ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0-dev/Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip)** · [Install](#install) · [User guide](docs/manual.md)
+**[Download ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [Install](#install) · [User guide](docs/manual.md)
 
 <img src="docs/screenshots/device/02-discover.png" width="260" alt="Game list"> <img src="docs/screenshots/device/05-progress.png" width="260" alt="Download"> <img src="docs/screenshots/device/08-library.png" width="260" alt="Library">
 
@@ -21,6 +21,7 @@ A small homebrew store for the RG DS Plus and RG DS: find open-source Nintendo 3
 - **43 entries**: 20 homebrew games and 23 ports.
 - Every file comes over HTTPS from the developer's own GitHub release and must match the SHA-256 we recorded.
 - Every entry shows its compatibility: Playable, Partial, Broken or Untested, with the versions, device and date of the test.
+- New games and new versions arrive with the online game list, without installing the app again.
 - Your own files are never replaced or deleted. Nothing runs in the background and nothing starts by itself.
 - English, 한국어, 简体中文, 繁體中文.
 
@@ -54,7 +55,7 @@ names the sources of the assets, or publishes a `.3dsx` release. This is our own
 
 ## Install
 
-[Download the ZIP](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0-dev/Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip) and unpack it at the root of SD card 1, or install it over SSH:
+[Download the ZIP](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip) and unpack it at the root of SD card 1, or install it over SSH:
 see the [user guide](docs/manual.md). "Peel Brew 3DS" then appears next to the other store apps. Games are saved to
 `roms/3ds/Homebrew` and are listed by Peel 3DS, not by the BananaOS menu.
 

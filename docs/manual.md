@@ -2,21 +2,21 @@
 
 **English** · [한국어](manual.ko.md) · [简体中文](manual.zh-CN.md)
 
-For the development version 0.1.0-dev. Peel Brew 3DS is a homebrew store app for the RG DS Plus and RG DS on BananaOS.
-Get the ZIP from the [release page](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev).
+For version 0.1.0. Peel Brew 3DS is a homebrew store app for the RG DS Plus and RG DS on BananaOS.
+Get the ZIP from the [release page](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0).
 
 ## Install
 
 ### With an SD card
 1. Turn the device off and connect SD card 1 to a PC.
-2. Unpack `Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip` at the top of the card's data partition, where the `roms` folder is.
+2. Unpack `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip` at the top of the card's data partition, where the `roms` folder is.
 3. Put the card back and turn the device on. **Peel Brew 3DS** appears next to Peel 3DS.
 
 ### Over SSH
 Turn on SSH in the BananaOS settings, then run this on the PC. Replace the address with the one shown on the device.
 
 ```
-ssh root@DEVICE-ADDRESS "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip
+ssh root@DEVICE-ADDRESS "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip
 ```
 
 If it does not show up in the menu, refresh the menu or restart the device.
@@ -64,8 +64,6 @@ The store neither provides original game files nor helps to find them. Bugdom an
 permission, so they need nothing else.
 
 ## Updating the game list
-This is not in the published v0.1.0-dev yet. It comes with the next version.
-
 - When you open the store, it looks for a newer list on the project page on GitHub and switches to it. New games and new versions appear without installing the app again.
 - To look right away, open **Game database** in Settings and choose "Check now". You can turn off "Check when the store opens" in the same place.
 - Without internet, or if something is wrong with the new list, the store keeps the list it has. Closing the app also stops the check.

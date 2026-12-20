@@ -2,21 +2,21 @@
 
 [English](manual.md) · **한국어** · [简体中文](manual.zh-CN.md)
 
-개발판 0.1.0-dev 기준입니다. RG DS Plus와 RG DS의 BananaOS에서 쓰는 홈브류 스토어 앱입니다.
-ZIP은 [릴리스 페이지](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev)에서 받습니다.
+0.1.0 기준입니다. RG DS Plus와 RG DS의 BananaOS에서 쓰는 홈브류 스토어 앱입니다.
+ZIP은 [릴리스 페이지](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)에서 받습니다.
 
 ## 설치
 
 ### SD카드로 설치
 1. 기기를 끄고 SD카드 1을 PC에 연결합니다.
-2. `Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip`을 카드 데이터 영역의 맨 위 폴더(`roms` 폴더가 있는 곳)에 풉니다.
+2. `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip`을 카드 데이터 영역의 맨 위 폴더(`roms` 폴더가 있는 곳)에 풉니다.
 3. 카드를 넣고 켜면 Peel 3DS 옆에 **Peel Brew 3DS**가 나타납니다.
 
 ### SSH로 설치
 BananaOS 설정에서 SSH를 켠 뒤, PC에서 실행합니다. 주소는 기기에 표시된 것으로 바꾸세요.
 
 ```
-ssh root@기기주소 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip
+ssh root@기기주소 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip
 ```
 
 메뉴에 바로 보이지 않으면 메뉴를 새로 고치거나 다시 켜세요.
@@ -62,8 +62,6 @@ ssh root@기기주소 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e p
 스토어는 원본 게임 파일을 제공하거나 찾아 주지 않습니다. Bugdom과 Cro-Mag Rally는 허가를 받아 전체가 공개된 게임이라 그대로 받으면 됩니다.
 
 ## 게임 목록 업데이트
-공개된 v0.1.0-dev에는 아직 없는 기능이며, 다음 버전부터 들어갑니다.
-
 - 스토어를 열면 GitHub의 프로젝트 페이지에 새 목록이 있는지 확인합니다. 새 목록이 있으면 받아서 바꾸므로, 앱을 다시 설치하지 않아도 새 게임과 새 버전이 보입니다.
 - 바로 확인하려면 설정의 **게임 데이터베이스**에서 "지금 확인"을 누르세요. "스토어를 열 때 확인"은 같은 곳에서 끌 수 있습니다.
 - 인터넷이 안 되거나 받은 목록에 문제가 있으면 지금 있는 목록을 그대로 씁니다. 앱을 닫으면 확인도 멈춥니다.

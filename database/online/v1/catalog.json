@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "2026.12.20",
-  "revision": 202612200127,
+  "revision": 202612200139,
   "content": "e76ff54930f4",
-  "app": "0.1.0-dev",
+  "app": "0.1.0",
   "license": "GPL-3.0-or-later",
   "credit": "Data from Universal-DB by Universal-Team",
   "pictures": {

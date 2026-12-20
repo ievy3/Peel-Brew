@@ -6,13 +6,13 @@
 
 # Peel Brew 3DS
 
-[![사전 릴리스 v0.1.0-dev](https://img.shields.io/badge/사전_릴리스-v0.1.0--dev-6e7781)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev) [![GitHub 다운로드](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20다운로드)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![게임 43개](https://img.shields.io/badge/%EA%B2%8C%EC%9E%84-43%EA%B0%9C-f46a06) [![라이선스 GPL-3.0-or-later](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-GPL--3.0--or--later-1f6feb)](LICENSE)
+[![릴리스 v0.1.0](https://img.shields.io/badge/릴리스-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0) [![GitHub 다운로드](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20다운로드)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![게임 43개](https://img.shields.io/badge/%EA%B2%8C%EC%9E%84-43%EA%B0%9C-f46a06) [![라이선스 GPL-3.0-or-later](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-GPL--3.0--or--later-1f6feb)](LICENSE)
 
 RG DS Plus와 RG DS용 홈브류 스토어입니다. 오픈소스 닌텐도 3DS 홈브류를 찾아 받고 Peel 3DS에서 플레이합니다.
 
-**[v0.1.0-dev · 사전 릴리스](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev)** · BananaOS 0.8.0
+**[v0.1.0 · 릴리스](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)** · BananaOS 0.8.0
 
-**[ZIP 다운로드 · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0-dev/Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip)** · [설치](#설치) · [사용 설명서](docs/manual.ko.md)
+**[ZIP 다운로드 · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [설치](#설치) · [사용 설명서](docs/manual.ko.md)
 
 <img src="docs/screenshots/device/11-discover-ko.png" width="260" alt="게임 목록"> <img src="docs/screenshots/device/12-settings-ko.png" width="260" alt="설정">
 
@@ -21,6 +21,7 @@ RG DS Plus와 RG DS용 홈브류 스토어입니다. 오픈소스 닌텐도 3DS 
 - **43개 수록**: 홈브류 게임 20개, 이식판 23개
 - 파일은 개발자의 공식 GitHub 릴리스에서 HTTPS로 받고, 기록해 둔 SHA-256과 일치해야만 설치합니다.
 - 항목마다 호환성(플레이 가능, 일부 문제, 실행 불가, 미확인)과 시험한 버전, 기기, 날짜를 보여 줍니다.
+- 게임 목록을 인터넷에서 새로 받아, 앱을 다시 설치하지 않아도 새 게임과 새 버전이 보입니다.
 - 직접 넣은 파일은 바꾸거나 지우지 않습니다. 백그라운드에서 돌지 않고, 게임을 저절로 실행하지도 않습니다.
 - 영어, 한국어, 중국어 간체와 번체를 지원합니다.
 
@@ -54,7 +55,7 @@ Universal-DB, 여러 위키와 공개 목록의 게임을 검토했습니다. �
 
 ## 설치
 
-[ZIP을 받아](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0-dev/Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip) 1번 SD카드의 맨 위 폴더에 풀면 다른 스토어 앱 옆에 "Peel Brew 3DS"가 나타납니다. 자세한 방법은 [설명서](docs/manual.ko.md)를 보세요.
+[ZIP을 받아](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip) 1번 SD카드의 맨 위 폴더에 풀면 다른 스토어 앱 옆에 "Peel Brew 3DS"가 나타납니다. 자세한 방법은 [설명서](docs/manual.ko.md)를 보세요.
 받은 게임은 `roms/3ds/Homebrew`에 저장되고, BananaOS 메뉴가 아니라 Peel 3DS 목록에 나옵니다.
 
 `3ds/dspfirm.cdc`가 없으면 멈추거나 소리가 나지 않는 게임이 있습니다. 이런 게임을 받을 때 파일이 없으면 Peel의 SD 폴더에 빈 파일을 만듭니다.

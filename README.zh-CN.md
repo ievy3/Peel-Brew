@@ -6,13 +6,13 @@
 
 # Peel Brew 3DS
 
-[![预发布版 v0.1.0-dev](https://img.shields.io/badge/预发布版-v0.1.0--dev-6e7781)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev) [![GitHub 下载](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20下载)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![游戏 43 款](https://img.shields.io/badge/%E6%B8%B8%E6%88%8F-43-f46a06) [![许可证 GPL-3.0-or-later](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--or--later-1f6feb)](LICENSE)
+[![正式版 v0.1.0](https://img.shields.io/badge/正式版-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0) [![GitHub 下载](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20下载)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![游戏 43 款](https://img.shields.io/badge/%E6%B8%B8%E6%88%8F-43-f46a06) [![许可证 GPL-3.0-or-later](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--or--later-1f6feb)](LICENSE)
 
 面向 RG DS Plus 和 RG DS 的小型自制软件商店：查找开源的任天堂 3DS 自制游戏，下载后在 Peel 3DS 中游玩。
 
-**[v0.1.0-dev · 预发布版](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0-dev)** · BananaOS 0.8.0
+**[v0.1.0 · 正式版](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)** · BananaOS 0.8.0
 
-**[下载 ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0-dev/Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip)** · [安装](#安装) · [使用说明](docs/manual.zh-CN.md)
+**[下载 ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [安装](#安装) · [使用说明](docs/manual.zh-CN.md)
 
 <img src="docs/screenshots/device/02-discover.png" width="260" alt="游戏列表（英文界面）"> <img src="docs/screenshots/device/05-progress.png" width="260" alt="下载（英文界面）"> <img src="docs/screenshots/device/08-library.png" width="260" alt="库（英文界面）">
 
@@ -21,6 +21,7 @@
 - **共收录 43 项**：20 款自制游戏和 23 款移植版。
 - 所有文件都通过 HTTPS 从开发者自己的 GitHub 发布页下载，并且必须与我们记录的 SHA-256 一致才会安装。
 - 每一项都标明兼容性（可游玩、部分可用、无法运行、未测试），以及测试时的版本、设备和日期。
+- 游戏列表可在线更新，无需重新安装应用即可看到新游戏和新版本。
 - 绝不替换或删除您自己的文件。不在后台运行，也不会自动启动任何程序。
 - 支持英语、韩语、简体中文和繁体中文。
 
@@ -54,7 +55,7 @@
 
 ## 安装
 
-[下载 ZIP](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0-dev/Peel-Brew-3DS-v0.1.0-dev-BananaOS-aarch64.zip)，把它解压到 SD 卡 1 的根目录，或通过 SSH 安装，详见[使用说明](docs/manual.zh-CN.md)。
+[下载 ZIP](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)，把它解压到 SD 卡 1 的根目录，或通过 SSH 安装，详见[使用说明](docs/manual.zh-CN.md)。
 之后“Peel Brew 3DS”会出现在其他商店应用旁边。游戏保存在 `roms/3ds/Homebrew`，显示在 Peel 3DS 的列表中，而不是 BananaOS 菜单中。
 
 有些游戏在缺少 `3ds/dspfirm.cdc` 时会停止运行或没有声音。安装这类游戏时，如果该文件不存在，应用会在 Peel 的 SD 文件夹中创建一个空文件。

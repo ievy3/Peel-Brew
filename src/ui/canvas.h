@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // Two software-drawn screens. Everything is placed on a 640x480 grid and scaled to the panel (1.0 on the RG DS,
 // 1.6 on the RG DS Plus). Text and image scaling come from BananaOS's rnds rasteriser.
 #pragma once

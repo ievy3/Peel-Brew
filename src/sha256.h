@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // SHA-256 (FIPS 180-4), fed as the bytes arrive.
 #pragma once
 #include <cstdint>

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // Storage and download checks against a fake card tree and the local server in tests/server.py. No real card is used.
 #include <fcntl.h>
 #include <poll.h>

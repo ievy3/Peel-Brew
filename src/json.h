@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // A small read-only JSON parser for our own files. It throws on anything malformed and limits nesting.
 #pragma once
 #include <cctype>

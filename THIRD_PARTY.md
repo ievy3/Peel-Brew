@@ -1,6 +1,7 @@
 # Third-party material
 
-Peel Brew 3DS itself is licensed under GPL-3.0-or-later (`LICENSE`).
+The code and artwork of Peel Brew 3DS are licensed under MIT (`LICENSE`). The game list is licensed under
+GPL-3.0-or-later because it uses Universal-DB data (`database/LICENSE`; `GAME-LIST-GPL-3.0.txt` in the package).
 
 > Data from Universal-DB by Universal-Team.
 > Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.

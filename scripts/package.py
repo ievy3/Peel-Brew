@@ -89,6 +89,7 @@ def main():
             add(f'{APP}/database/images/{name}', (built / 'images' / name).read_bytes())
 
     add(f'{APP}/licenses/LICENSE.txt', text(ROOT / 'LICENSE'))
+    add(f'{APP}/licenses/GAME-LIST-GPL-3.0.txt', text(ROOT / 'database/LICENSE'))
     add(f'{APP}/licenses/THIRD_PARTY.md', text(ROOT / 'THIRD_PARTY.md'))
     add(f'{APP}/licenses/BananaLinux-MIT.txt', text(ROOT / 'third_party/banana/LICENSE'))
     add(f'{APP}/licenses/NotoSansKR-OFL.txt', text(ROOT / 'assets/fonts/NotoSansKR-OFL.txt'))

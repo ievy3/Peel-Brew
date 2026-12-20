@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // The store's screens and what the buttons do. Knows nothing about the panels or the input devices.
 #pragma once
 #include <deque>

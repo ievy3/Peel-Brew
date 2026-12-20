@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory() as t:
     t = pathlib.Path(t)
     for d in ('scripts', 'src', 'packaging', 'assets', 'third_party'): shutil.copytree(ROOT / d, t / d)
     shutil.copytree(ROOT / 'database/source', t / 'database/source')
-    for f in ('LICENSE', 'THIRD_PARTY.md'): shutil.copy(ROOT / f, t / f)
+    for f in ('LICENSE', 'THIRD_PARTY.md', 'database/LICENSE'): shutil.copy(ROOT / f, t / f)
     images = t / 'database/generated/images'; images.mkdir(parents=True)
     (t / 'database/compatibility').mkdir()
     record = t / 'database/source/games/stackmill.json'

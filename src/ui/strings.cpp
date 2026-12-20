@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 #include "strings.h"
 #include "../version.h"
 
@@ -167,7 +167,7 @@ const char* const CREDITS[] = {
     "Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.",
     "Not affiliated with Nintendo. No commercial games are offered. Ports are only programs: the original game files must come from your own copy.",
     "Every game belongs to its developer and is downloaded from the developer's own release page. Its license is shown with the game.",
-    "Peel Brew 3DS is free software under the GNU General Public License, version 3 or later.",
+    "Peel Brew 3DS is free software under the MIT License. The game list is under the GNU GPL, version 3 or later.",
     "Display, input and text drawing: BananaLinux by JorreFog and the Banana contributors, MIT License.",
     "Noto Sans KR: The Noto Project Authors, SIL Open Font License 1.1.",
     "libcurl, OpenSSL, FreeType, libpng and libdrm are provided by BananaOS.",

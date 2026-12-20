@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // Start-up, the event loop and the way out. One process; nothing stays behind when it ends.
 #include <fcntl.h>
 #include <poll.h>

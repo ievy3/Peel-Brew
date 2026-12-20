@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // One HTTPS request at a time, with certificate checks and every redirect checked against the reviewed hosts.
 #pragma once
 #include <atomic>

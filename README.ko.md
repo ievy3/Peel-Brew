@@ -83,5 +83,6 @@ RG DS Plus, BananaOS 0.8.0, Peel 3DS 0.2.10에서 시험했습니다. RG DS와 B
 
 ## 라이선스
 
-Peel Brew 3DS는 GNU GPL 버전 3 이상으로 배포하는 자유 소프트웨어입니다([LICENSE](LICENSE)). 게임과 제3자 자료는 각자의 라이선스를 따릅니다.
+Peel Brew 3DS의 코드와 그림은 MIT 라이선스로 배포합니다([LICENSE](LICENSE)). `database/`의 게임 목록은 Universal-DB 자료를 사용하며
+GNU GPL 버전 3 이상을 따릅니다([database/LICENSE](database/LICENSE)). 게임과 각 게임 저장소의 그림, 제3자 자료는 각자의 라이선스를 따릅니다.
 Nintendo, BananaOS, Azahar, 수록된 게임의 개발자와는 관계가 없습니다. 게임 이름은 각 권리자의 것입니다.

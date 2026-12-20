@@ -98,6 +98,7 @@ pictures are marked as not being screenshots.
 
 ## Licence
 
-Peel Brew 3DS is free software under the GNU GPL, version 3 or later ([LICENSE](LICENSE)). Games and third-party parts keep
-their own licences. Not affiliated with Nintendo, BananaOS, Azahar or the developers of the listed games. Game names belong
+The code and artwork of Peel Brew 3DS are under the MIT License ([LICENSE](LICENSE)). The game list in `database/` uses data
+from Universal-DB and is under the GNU GPL, version 3 or later ([database/LICENSE](database/LICENSE)). Games, pictures from
+their repositories and third-party parts keep their own licences. Not affiliated with Nintendo, BananaOS, Azahar or the developers of the listed games. Game names belong
 to their owners.

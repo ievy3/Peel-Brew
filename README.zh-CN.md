@@ -95,5 +95,6 @@ python3 scripts/package.py /root/build/peel-brew/device/peel-brew      # release
 
 ## 许可证
 
-Peel Brew 3DS 是自由软件，采用 GNU GPL 第 3 版或更高版本（[LICENSE](LICENSE)）。游戏和第三方组件适用各自的许可证。
+Peel Brew 3DS 的代码和美术素材采用 MIT 许可证（[LICENSE](LICENSE)）。`database/` 中的游戏列表使用了 Universal-DB 的数据，
+采用 GNU GPL 第 3 版或更高版本（[database/LICENSE](database/LICENSE)）。游戏、来自各游戏仓库的图片以及第三方组件适用各自的许可证。
 本项目与任天堂、BananaOS、Azahar 以及所收录游戏的开发者均无关联。游戏名称归各自的权利人所有。

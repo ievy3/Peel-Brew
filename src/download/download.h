@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // One download: a hidden .part file, streamed and hashed, checked, then renamed into place.
 #pragma once
 #include <atomic>

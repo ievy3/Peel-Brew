@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // Every word of the interface, in four languages side by side.
 #pragma once
 #include <string>

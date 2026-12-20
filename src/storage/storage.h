@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 // Cards, installed files and the rules that keep the user's own files untouched.
 //
 // Every write happens through a descriptor of <card>/roms/3ds/Homebrew that was opened one folder at a time without

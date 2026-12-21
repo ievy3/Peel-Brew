@@ -37,5 +37,12 @@ for size in 1024x768 640x480; do for lang in en ko zh-cn zh-hant; do run $size $
 run 1024x768 ko light & pids+=($!)
 run 640x480 en light & pids+=($!)
 for p in "${pids[@]}"; do wait "$p" || bad=1; done
+# Menu sounds: which cue each press gives (the PC build only records them)
+cp -r "$tmp/cards" "$tmp/root-sound"; mkdir -p "$tmp/state-sound"
+printf 'updates = off\n' > "$tmp/state-sound/settings.conf"
+sounds=$(printf 'KEY DOWN\nKEY Y\nKEY B\nKEY START\nKEY B\nKEY R\nKEY L\nKEY START\nKEY UP\nKEY A\nSOUNDS\nQUIT\n' | PEEL_BREW_TEST_FONTS=$fonts \
+    "$base/host/peel-brew-host" --assets "$tmp/assets" --state "$tmp/state-sound" --root "$tmp/root-sound" --system /dev/null \
+    --peel "$tmp/port" --peel-settings /dev/null 2>&1 | grep '^SOUNDS' || true)
+[ "$sounds" = "SOUNDS move select back select back move move select move back" ] || { echo "menu sounds: $sounds"; bad=1; }
 [ $bad = 0 ] && echo "all labels fit"
 exit $bad

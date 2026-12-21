@@ -331,6 +331,24 @@ int main(int argc, char** argv) {
         CHECK(s.light && s.language == 1 && s.card == 2 && s.newest && s.cacheMb == 4);
     }
 
+    // Menu sounds follow Peel 3DS's volume, and BananaOS can turn them off
+    {
+        const auto banana = (work / "banana.conf").string(), peel = (work / "peel.conf").string();
+        spit(banana, "language = ko\n");
+        CHECK(menuVolume(banana, (work / "none.conf").string()) == 75);
+        spit(peel, "peel_menu_volume = \"40\"\n");
+        CHECK(menuVolume(banana, peel) == 40);
+        for (const char* odd : {"peel_menu_volume = 42\n", "peel_menu_volume = 105\n", "peel_menu_volume = -5\n", "peel_menu_volume = loud\n"}) {
+            spit(peel, odd);
+            CHECK(menuVolume(banana, peel) == 75);
+        }
+        spit(peel, "peel_menu_volume = 0\n");
+        CHECK(menuVolume(banana, peel) == 0);
+        spit(peel, "peel_menu_volume = 100\n");
+        spit(banana, "sounds = off\n");
+        CHECK(menuVolume(banana, peel) == 0);
+    }
+
     // Versions and the addresses of the published list
     CHECK(newerVersion("0.2.0", "0.1.0-dev") && newerVersion("0.1.0", "0.1.0-dev") && newerVersion("0.10.0", "0.9.9"));
     CHECK(!newerVersion("0.1.0-dev", "0.1.0-dev") && !newerVersion("0.1.0-dev", "0.1.0") && !newerVersion("", "0.1.0") && !newerVersion("x", "0.1.0"));

@@ -14,13 +14,14 @@
 #include "../settings.h"
 #include "../storage/storage.h"
 #include "canvas.h"
+#include "sound.h"
 #include "strings.h"
 
 enum class Button { None, Up, Down, Left, Right, A, B, X, Y, L, R, Start };
 
 struct Paths {
     std::string assets = ".", state = "/data/peel-brew", systemConf = "/data/banana/settings.conf",
-        peelTile = "/data/store/tiles/Peel 3DS.sh", root;       // root: prefix for the cards, tests only
+        peelTile = "/data/store/tiles/Peel 3DS.sh", peelConf = "/data/peel/settings.conf", root;       // root: prefix for the cards, tests only
 };
 
 class App {
@@ -37,7 +38,10 @@ public:
     bool quit = false, openPeel = false;
     bool busy() const { return bool(download); }
     bool checking() const { return listUpdate || reportList; }
-    void stopChecking() { listUpdate.reset(); }     // before Peel 3DS takes this process over
+    void stopChecking() { listUpdate.reset(); sound.stop(); }      // before Peel 3DS takes this process over
+#ifndef PEEL_BREW_DEVICE
+    const std::vector<Cue>& sounds() const { return sound.played; }
+#endif
 
 private:
     enum Scene { Discover, Ports, Library, Setup, SCENES };
@@ -48,6 +52,10 @@ private:
     Canvas& c;
     const Paths paths;
     const int wake;
+    Sound sound;
+    Cue cue = Cue::None;                // what an action said about itself; otherwise the change on screen decides
+    bool tapping = false;               // a tap is running what it touched
+    Button tapped = Button::None;       // the button that tap pressed, if any
     Storage store;
     Settings prefs;
     Catalog catalog;
@@ -61,8 +69,9 @@ private:
     int cursor[SCENES] = {}, first[SCENES] = {};
     std::string query, category;
     bool searching = false, credits = false;
-    int keyRow = 1, keyCol = 0, creditsLine = 0;
+    int keyRow = 1, keyCol = 0, creditsLine = 0, creditsLast = 1 << 20;     // creditsLast: known once drawn
     std::vector<Menu> menus;
+    long opened = 0;                    // menus opened so far: one menu taking another's place is still news
     std::vector<Hit> hits;
 
     std::unique_ptr<Download> download;
@@ -117,6 +126,13 @@ private:
     void confirmRemove(const LocalFile& f);
     Option peelOption();
     void typeKey(const std::string& key);
+    void handle(Button b);
+    struct Look {                       // what a press can change: where the cursor is, and what is open
+        std::vector<int> place;
+        std::vector<long> open;
+    };
+    Look look() const;
+    void react(const Look& before, Button b);      // b None: a tap
     std::string cardName(int number) const;
     std::string cardSpace(const Card& card) const;
 

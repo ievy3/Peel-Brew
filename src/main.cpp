@@ -36,7 +36,7 @@ static Button named(const std::string& s) {
     return Button::None;
 }
 
-// Test commands, one per line: KEY name, TAP x y, SCROLL n, SHOT prefix, WAIT ms, WAITDONE, WAITLIST, QUIT. On the device they come
+// Test commands, one per line: KEY name, TAP x y, SCROLL n, SHOT prefix, WAIT ms, WAITDONE, WAITLIST, QUIT, and on the PC SOUNDS. On the device they come
 // from the FIFO named in PEEL_BREW_CTL, which nothing sets in normal use; they reach this app only, never the menu.
 class Commands {
     int fd;
@@ -78,6 +78,14 @@ public:
             else if (what == "WAITDONE") waitDone = true;
             else if (what == "WAITLIST") waitList = true;
             else if (what == "QUIT") app.quit = true;
+#ifndef PEEL_BREW_DEVICE
+            else if (what == "SOUNDS") {        // the cues so far, for the tests
+                static const char* names[] = {"none", "move", "select", "back", "done", "refused"};
+                std::string list;
+                for (Cue c : app.sounds()) list += std::string(list.empty() ? "" : " ") + names[int(c)];
+                fprintf(stderr, "SOUNDS %s\n", list.c_str());
+            }
+#endif
         }
     }
 };
@@ -95,6 +103,7 @@ static int run(int argc, char** argv) {
         else if (k == "--root") paths.root = v;
         else if (k == "--system") paths.systemConf = v;
         else if (k == "--peel") paths.peelTile = v;
+        else if (k == "--peel-settings") paths.peelConf = v;
     }
 #endif
     if (mkdir(paths.state.c_str(), 0755) && errno != EEXIST) fprintf(stderr, "State folder: %s\n", strerror(errno));

@@ -12,7 +12,7 @@ out=${OUT:-/root/build/peel-brew}/$what
 mkdir -p "$out"
 banana=third_party/banana/ui
 core=(src/database/catalog.cpp src/database/update.cpp src/storage/storage.cpp src/network/http.cpp src/download/download.cpp)
-ui=(src/main.cpp src/settings.cpp src/ui/app.cpp src/ui/canvas.cpp src/ui/strings.cpp)
+ui=(src/main.cpp src/settings.cpp src/ui/app.cpp src/ui/canvas.cpp src/ui/sound.cpp src/ui/strings.cpp)
 raster=$banana/rnds/RndsRaster.cpp
 flags=(-std=c++17 -Wall -Wextra -ffunction-sections -fdata-sections "-ffile-prefix-map=$PWD=." -Isrc -I$banana)
 curl_headers=/usr/include/aarch64-linux-gnu
@@ -44,7 +44,7 @@ device)
     flags+=(-Os -mcpu=cortex-a55 -fstack-protector-strong -D_FORTIFY_SOURCE=2 -fPIE -DPEEL_BREW_DEVICE "${cflags[@]}")
     compile aarch64-linux-gnu-g++ "${core[@]}" "${ui[@]}" "$raster" $banana/src/{kms,colors,input}.cpp
     aarch64-linux-gnu-g++ -pie -s -Wl,--gc-sections,-z,relro,-z,now,--build-id=none -o "$out/peel-brew" "${objects[@]}" \
-        "${libs[@]}" "$out/libcurl.so.4" -pthread
+        "${libs[@]}" "$out/libcurl.so.4" -pthread -ldl
     aarch64-linux-gnu-readelf -d "$out/peel-brew" | grep NEEDED
     ls -l "$out/peel-brew"
     ;;

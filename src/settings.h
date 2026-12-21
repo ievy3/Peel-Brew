@@ -16,3 +16,6 @@ struct Settings {
     int effectiveLanguage(const std::string& systemConf) const;
 };
 extern const char* const LANGUAGE_CODES[4];
+
+// The menu volume, 0 to 100: Peel 3DS's own setting, so that both menus sound alike; 0 when BananaOS turned sounds off.
+int menuVolume(const std::string& systemConf, const std::string& peelConf);

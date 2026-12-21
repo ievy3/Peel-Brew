@@ -27,7 +27,7 @@ string sizeText(int64_t b) {
     return s;
 }
 
-App::App(Canvas& canvas, Paths p, int wakeFd) : c(canvas), paths(std::move(p)), wake(wakeFd), store(paths.root) {
+App::App(Canvas& canvas, Paths p, int wakeFd) : c(canvas), paths(std::move(p)), wake(wakeFd), sound(menuVolume(paths.systemConf, paths.peelConf)), store(paths.root) {
     prefs = Settings::load(paths.state + "/settings.conf");
     color::theme(prefs.light);
     c.images.setLimit(size_t(prefs.cacheMb) << 20);
@@ -82,6 +82,7 @@ void App::finishList() {
     if (reportList) {
         reportList = false;
         using O = ListUpdate::Outcome;
+        sound.play(listOutcome == O::Failed ? Cue::Refused : Cue::Done);
         if (listOutcome == O::Failed) {
             const bool known = listFailure == Failure::Certificate || listFailure == Failure::CardWrite;
             message(t(words::listFailed), t(known ? failureText(listFailure) : words::listFailedNote), listFailure == Failure::CardWrite ? "" : art("offline-64"));
@@ -180,7 +181,7 @@ void App::refilter(const string& keep) {
 }
 
 void App::saveSettings() {
-    if (!prefs.save(paths.state + "/settings.conf")) message(t(words::saveFailed), "", "");
+    if (!prefs.save(paths.state + "/settings.conf")) { message(t(words::saveFailed), "", ""); cue = Cue::Refused; }
     touch();
 }
 
@@ -207,7 +208,7 @@ void App::move(int by) {
 
 void App::scroll(int by) {
     if (download) return;
-    if (credits) { creditsLine = std::max(0, creditsLine + by); touch(); return; }
+    if (credits) { creditsLine = std::clamp(creditsLine + by, 0, creditsLast); touch(); return; }
     if (!menus.empty()) {
         auto& m = menus.back();
         const int n = int(m.options.size());
@@ -227,6 +228,7 @@ void App::open(Menu m) {
     while (m.cursor + 1 < int(m.options.size()) && !m.options[size_t(m.cursor)].enabled) ++m.cursor;
     m.first = std::max(0, m.cursor - OPTIONS_VISIBLE + 1);
     menus.push_back(std::move(m));
+    ++opened;
     hits.clear();               // a touch still on its way belongs to the old screen
     touch();
 }
@@ -320,6 +322,7 @@ void App::confirmRemove(const LocalFile& f) {
         if (done == Storage::Removal::NotOurs) message(t(words::removeRefused), "", "");
         else if (done == Storage::Removal::Failed) message(t(words::removeFailed), "", "");
         else message(t(words::removed), f.title, "");
+        cue = done == Storage::Removal::NotOurs || done == Storage::Removal::Failed ? Cue::Refused : Cue::Done;
     }});
     open(std::move(m));
 }
@@ -365,6 +368,7 @@ void App::finish() {
     hits.clear();
     rescan();
     if (f == Failure::Cancelled || !g) return;
+    sound.play(f == Failure::None ? Cue::Done : Cue::Refused);
     Menu m;
     if (f == Failure::None) {
         m.title = t(g->original.empty() ? words::done : words::installed);
@@ -450,6 +454,7 @@ void App::settingMenu(int which) {
         break;
     case ClearCache:
         c.images.clear();
+        cue = Cue::Done;
         return message(t(words::cleared), "", "");
     case DatabaseInfo:
         m.title = t(words::database);
@@ -479,10 +484,40 @@ void App::typeKey(const string& key) {
     refilter();
 }
 
+// What a press changed decides its sound: something opened or chosen, something closed, or only the cursor moved.
+App::Look App::look() const {
+    Look l;
+    const bool menu = !menus.empty();
+    l.place = {int(scene), cursor[scene], first[scene], menu ? menus.back().cursor : -1, menu ? menus.back().first : -1,
+        searching ? keyRow : -1, searching ? keyCol : -1, creditsLine};
+    l.open = {long(menus.size()), opened, searching, credits, bool(download), quit, openPeel, long(std::hash<string>()(query)),
+        long(std::hash<string>()(category)), prefs.newest, prefs.light, prefs.language, prefs.card, prefs.cacheMb, prefs.lookForList};
+    return l;
+}
+
+void App::react(const Look& before, Button b) {
+    Cue said = cue;
+    cue = Cue::None;
+    if (said == Cue::None) {
+        const Look after = look();
+        if (after.open != before.open) said = b == Button::B ? Cue::Back : Cue::Select;
+        else if (after.place != before.place) said = Cue::Move;
+    }
+    sound.play(said);
+}
+
 void App::press(Button b) {
+    if (tapping) { tapped = b; return handle(b); }       // a button drawn on the screen: the tap sounds once, as that button
+    const Look before = look();
+    cue = Cue::None;
+    handle(b);
+    react(before, b);
+}
+
+void App::handle(Button b) {
     if (b == Button::None || (!menus.empty() && now < deafUntil)) return;
     if (download) {
-        if (b == Button::B) { download->cancel(); touch(); }
+        if (b == Button::B && !download->done()) { download->cancel(); touch(); cue = Cue::Back; }
         return;
     }
     if (credits) {
@@ -503,7 +538,8 @@ void App::press(Button b) {
         }
         if (b == Button::A || b == Button::Start) {
             const auto o = m.options[size_t(m.cursor)];
-            if (!o.enabled) return;
+            if (!o.enabled) { cue = Cue::Refused; return; }
+            if (!o.run) cue = Cue::Back;            // Close, Cancel
             closeMenu();
             if (o.run) o.run();
         }
@@ -557,14 +593,21 @@ void App::press(Button b) {
 }
 
 void App::tap(int x, int y) {
+    const Look before = look();
+    cue = Cue::None;
+    tapping = true;
+    tapped = Button::None;
     // The last one drawn is on top.
     for (size_t i = hits.size(); i-- > 0;) {
         const auto& h = hits[i];
         if (x < h.x || y < h.y || x >= h.x + h.w || y >= h.y + h.h) continue;
         const auto run = h.run;
         if (run) run();
-        return touch();
+        touch();
+        break;
     }
+    tapping = false;
+    react(before, tapped);
 }
 
 void App::tick(double time) {
@@ -972,6 +1015,7 @@ void App::drawCredits() {
     }
     const int visible = 16, last = std::max(0, int(lines.size()) - visible);
     creditsLine = std::min(creditsLine, last);
+    creditsLast = last;
     for (int i = 0; i < visible && creditsLine + i < int(lines.size()); ++i) c.text(1, lines[size_t(creditsLine + i)], EDGE, 62 + i * 21, 15, color::muted, INNER - 8);
     if (last) {
         const int track = visible * 21, size = track * visible / int(lines.size());

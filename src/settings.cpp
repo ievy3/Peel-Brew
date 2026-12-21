@@ -28,6 +28,14 @@ static int code(const std::string& s) {
     return -1;
 }
 
+int menuVolume(const std::string& systemConf, const std::string& peelConf) {
+    if (pairs(systemConf)["sounds"] == "off") return 0;
+    const auto v = pairs(peelConf)["peel_menu_volume"];       // Peel keeps steps of 5
+    if (v.empty() || v.size() > 3 || v.find_first_not_of("0123456789") != std::string::npos) return 75;
+    const int n = std::stoi(v);
+    return n <= 100 && n % 5 == 0 ? n : 75;
+}
+
 Settings Settings::load(const std::string& path) {
     auto p = pairs(path);
     Settings s;

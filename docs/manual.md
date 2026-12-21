@@ -72,6 +72,9 @@ permission, so they need nothing else.
 ## Light theme
 Choose "Dark" or "Light" under **Theme** in Settings. It changes at once and is kept the next time you open the app.
 
+## Menu sounds
+Moving, choosing and going back make short sounds, the same ones Peel 3DS makes. They follow **Menu volume** in Peel 3DS's settings; set it to 0% to mute both apps. When sounds are turned off in BananaOS, the store is silent too.
+
 ## Game pictures
 When a game's repository has no picture we may use, we made one. Games we could run have a capture of the real game. Ports we could
 not play without the original files have a new drawing, marked `PEEL BREW ART, NOT A SCREENSHOT`.

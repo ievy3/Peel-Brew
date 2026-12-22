@@ -39,7 +39,7 @@ with tempfile.TemporaryDirectory() as t:
 
     r, games = build(ok); check([g['id'] for g in games] == ['stackmill'] and len(games[0]['images']) == 2, 'a tested game is built: ' + r.stderr)
     online = t / 'database/online/v1'
-    (t / 'program').write_bytes(b'\x7fELF'.ljust(18, b'\0') + b'\xb7\0' + b'0.1.0')
+    (t / 'program').write_bytes(b'\x7fELF'.ljust(18, b'\0') + b'\xb7\0' + b'0.1.1-dev')
     built = t / 'database/generated/catalog.json'
     first = json.loads(built.read_text(encoding='utf-8'))
     check(run('pbdb.py', 'publish').returncode == 0 and (online / 'catalog.json').read_bytes() == built.read_bytes(), 'publish')
@@ -55,7 +55,7 @@ with tempfile.TemporaryDirectory() as t:
     newest = json.loads(built.read_text(encoding='utf-8'))['revision']
     (online / 'catalog.json').write_text(json.dumps(first), encoding='utf-8'); (images / 'stackmill-icon.png').write_bytes(b'png')
     build(ok); check(json.loads(built.read_text(encoding='utf-8'))['revision'] > newest, 'taking a published list back needs a higher revision')
-    program = t / 'program'; program.write_bytes(b'\x7fELF'.ljust(18, b'\0') + b'\xb7\0' + b'0.1.0')
+    program = t / 'program'; program.write_bytes(b'\x7fELF'.ljust(18, b'\0') + b'\xb7\0' + b'0.1.1-dev')
     z = run('package.py', program, '--out', t / 'out'); check(z.returncode == 0, 'package: ' + z.stderr)
     import zipfile
     names = zipfile.ZipFile(next((t / 'out').glob('*.zip'))).namelist()

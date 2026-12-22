@@ -1,3 +1,3 @@
 // SPDX-License-Identifier: MIT
 #pragma once
-#define PEEL_BREW_VERSION "0.1.0"
+#define PEEL_BREW_VERSION "0.1.1-dev"

@@ -1,6 +1,6 @@
 # Peel Brew 3DS 인수인계
 
-2026-12-20, 0.1.0 기준입니다. 작업 폴더는 `K:\Peel-Brew-3DS`이고, 원격은 `ievy3/Peel-Brew-3DS`의 `main`입니다.
+2026-12-22, 0.1.1-dev 기준입니다. 작업 폴더는 `K:\Peel-Brew-3DS`이고, 원격은 `ievy3/Peel-Brew-3DS`의 `main`입니다.
 **push와 릴리스는 사용자의 승인을 받은 뒤에만 합니다.** Peel 3DS의 소스, 브랜치, 빌드 결과물은 읽기만 합니다.
 
 ## 구조

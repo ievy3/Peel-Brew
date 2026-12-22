@@ -6,14 +6,14 @@
 
 # Peel Brew
 
-[![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0) [![GitHub Downloads](https://img.shields.io/github/downloads/ievy3/Peel-Brew/total?label=GitHub%20Downloads)](https://github.com/ievy3/Peel-Brew/releases) ![Games: 43](https://img.shields.io/badge/Games-43-f46a06) [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-1f6feb)](LICENSE)
+[![Release v0.1.1](https://img.shields.io/badge/Release-v0.1.1-2ea44f)](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.1) [![GitHub Downloads](https://img.shields.io/github/downloads/ievy3/Peel-Brew/total?label=GitHub%20Downloads)](https://github.com/ievy3/Peel-Brew/releases) ![Games: 43](https://img.shields.io/badge/Games-43-f46a06) [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-1f6feb)](LICENSE)
 
 A small homebrew store for the RG DS Plus and RG DS: find open-source Nintendo 3DS homebrew and play it in Peel 3DS.
 Up to v0.1.1-dev it was called Peel Brew 3DS.
 
-**[v0.1.0 · Release](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0)** · BananaOS 0.8.0
+**[v0.1.1 · Release](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.1)** · BananaOS 0.8.0
 
-**[Download ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [Install](#install) · [User guide](docs/manual.md)
+**[Download ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.1/Peel-Brew-v0.1.1-BananaOS-aarch64.zip)** · [Install](#install) · [User guide](docs/manual.md)
 
 <img src="docs/screenshots/device/02-discover.png" width="260" alt="Game list"> <img src="docs/screenshots/device/05-progress.png" width="260" alt="Download"> <img src="docs/screenshots/device/08-library.png" width="260" alt="Library">
 
@@ -56,8 +56,8 @@ names the sources of the assets, or publishes a `.3dsx` release. This is our own
 
 ## Install
 
-[Download the ZIP](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip) and unpack it at the root of SD card 1, or install it over SSH:
-see the [user guide](docs/manual.md). "Peel Brew" then appears next to the other store apps ("Peel Brew 3DS" in v0.1.1-dev and earlier). Games are saved to
+[Download the ZIP](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.1/Peel-Brew-v0.1.1-BananaOS-aarch64.zip) and unpack it at the root of SD card 1, or install it over SSH:
+see the [user guide](docs/manual.md). "Peel Brew" then appears next to the other store apps. Games are saved to
 `roms/3ds/Homebrew` and are listed by Peel 3DS, not by the BananaOS menu.
 
 Some games stop or stay silent without `3ds/dspfirm.cdc`. Installing one of them creates that file, empty, in Peel's SD

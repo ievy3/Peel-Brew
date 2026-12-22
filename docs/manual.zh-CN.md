@@ -2,15 +2,15 @@
 
 [English](manual.md) · [한국어](manual.ko.md) · **简体中文**
 
-本说明适用于 0.1.0 版。Peel Brew 是在 RG DS Plus 和 RG DS 的 BananaOS 上使用的自制软件商店应用。
-请从[发布页](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0)下载 ZIP。
+本说明适用于 0.1.1 版。Peel Brew 是在 RG DS Plus 和 RG DS 的 BananaOS 上使用的自制软件商店应用。
+请从[发布页](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.1)下载 ZIP。
 
 ## 安装
 
 ### 通过 SD 卡安装
 1. 关闭设备，把 SD 卡 1 连接到电脑。
-2. 把 `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip` 解压到卡上数据分区的最上层，也就是 `roms` 文件夹所在的位置。
-3. 把卡插回设备并开机，**Peel Brew** 会出现在 Peel 3DS 旁边（v0.1.1-dev 及更早的版本显示为 **Peel Brew 3DS**）。
+2. 把 `Peel-Brew-v0.1.1-BananaOS-aarch64.zip` 解压到卡上数据分区的最上层，也就是 `roms` 文件夹所在的位置。
+3. 把卡插回设备并开机，**Peel Brew** 会出现在 Peel 3DS 旁边。
 
 在 v0.1.1-dev 及更早的版本中，商店叫 **Peel Brew 3DS**。从这些版本更新后，第一次打开商店时，旧的菜单项会消失。
 如果菜单中仍然显示，请返回系统列表，再重新打开 Apps。
@@ -19,7 +19,7 @@
 在 BananaOS 设置中开启 SSH，然后在电脑上运行以下命令。请把“设备地址”换成设备上显示的地址。
 
 ```
-ssh root@设备地址 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip
+ssh root@设备地址 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-v0.1.1-BananaOS-aarch64.zip
 ```
 
 如果菜单中没有出现该应用，请刷新菜单或重启设备。

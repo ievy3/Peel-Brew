@@ -2,15 +2,15 @@
 
 **English** · [한국어](manual.ko.md) · [简体中文](manual.zh-CN.md)
 
-For version 0.1.0. Peel Brew is a homebrew store app for the RG DS Plus and RG DS on BananaOS.
-Get the ZIP from the [release page](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0).
+For version 0.1.1. Peel Brew is a homebrew store app for the RG DS Plus and RG DS on BananaOS.
+Get the ZIP from the [release page](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.1).
 
 ## Install
 
 ### With an SD card
 1. Turn the device off and connect SD card 1 to a PC.
-2. Unpack `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip` at the top of the card's data partition, where the `roms` folder is.
-3. Put the card back and turn the device on. **Peel Brew** appears next to Peel 3DS (**Peel Brew 3DS** in v0.1.1-dev and earlier).
+2. Unpack `Peel-Brew-v0.1.1-BananaOS-aarch64.zip` at the top of the card's data partition, where the `roms` folder is.
+3. Put the card back and turn the device on. **Peel Brew** appears next to Peel 3DS.
 
 Up to v0.1.1-dev the store was called **Peel Brew 3DS**. When you update from such a version, the old menu entry goes away
 the first time you open the store. If the menu still shows it, go back to the system list and open Apps again.
@@ -19,7 +19,7 @@ the first time you open the store. If the menu still shows it, go back to the sy
 Turn on SSH in the BananaOS settings, then run this on the PC. Replace the address with the one shown on the device.
 
 ```
-ssh root@DEVICE-ADDRESS "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip
+ssh root@DEVICE-ADDRESS "cat > /data/pb.zip && cd /data && python3 -m zipfile -e pb.zip . && rm pb.zip && sync" < Peel-Brew-v0.1.1-BananaOS-aarch64.zip
 ```
 
 If it does not show up in the menu, refresh the menu or restart the device.

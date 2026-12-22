@@ -1,5 +1,5 @@
 /* XPM */
-static const char *peel_brew_3ds[] = {
+static const char *peel_brew[] = {
 "64 64 23 1",
 ". c None",
 "k c #2b100e",
@@ -78,13 +78,13 @@ static const char *peel_brew_3ds[] = {
 "......kaaakhhhhkkhhhhkpkkkkkyykkkkkkkaaaaaaaaaaaaooorkk.........",
 "......kaotkhhkkkkpkkkkkyyykkkkkaaaataaaaaaaaaaaotoorkk..........",
 "......kaaakppkaakkyyykkkkkkaaaaaaaaaaataaaaaaaoooorkk...........",
-"......kaaokyykaaakkkkkaaakkkkkkkkkkkkkkkkaahyoooorkk............",
-"......kkaakkkkaaaaaaayhaakhhhkkhhhkkkhhhkahooooorkk.............",
-".......kaatoaaaaaaaaaaahakkkkhkhkkhkhkkkkaooooorkk..............",
-".......kkaaaaataoaaaaaaaaakhhkkhkkhkkhhkkoyhyrrkk...............",
-"........kooaaaaaataaayhhakkkkpkpkkpkkkkpkooorkkk................",
-".........kkooooaaaaaoaaaakyyykkyyykkyyykkorrkkk.................",
-"..........kkkooooooaaaaaakkkkkkkkkkkkkkkorkkk...................",
+"......kaaokyykaaakkkkkaaaaaaaaaaaaaaaaaaaaaaooooorkk............",
+"......kkaakkkkaaaaaaaaaaaaaaaaaaaaaaaaaaaaaooooorkk.............",
+".......kaatoaaaaaaaaaaaaaaaaaataaaaaaaaaaaooooorkk..............",
+".......kkaaaaataoaaaaaaaaaaaaaaaaaaaaaaoooooorrkk...............",
+"........kooaaaaaataaaaaaaaaaaaaaaaaatooooooorkkk................",
+".........kkooooaaaaaoaaaaaaaaaaaaooooooooorrkkk.................",
+"..........kkkooooooaaaaaaaaaaaaoooooooooorkkk...................",
 "............kkkkkkkoooooooooooooooookkkkkkkk....................",
 ".................kkkkkkkkkkkkkkkkkkkkkk.........................",
 "................................................................"

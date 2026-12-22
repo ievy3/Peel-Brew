@@ -44,5 +44,20 @@ sounds=$(printf 'KEY DOWN\nKEY Y\nKEY B\nKEY START\nKEY B\nKEY R\nKEY L\nKEY STA
     "$base/host/peel-brew-host" --assets "$tmp/assets" --state "$tmp/state-sound" --root "$tmp/root-sound" --system /dev/null \
     --peel "$tmp/port" --peel-settings /dev/null 2>&1 | grep '^SOUNDS' || true)
 [ "$sounds" = "SOUNDS move select back select back move move select move back" ] || { echo "menu sounds: $sounds"; bad=1; }
+# The old name: its tile and pictures go once the new tile is there, but only as that version put them
+old() {
+    local t=$tmp/tiles-$1; mkdir -p "$t/media/box" "$t/media/label"
+    : > "$t/Peel 3DS.sh"; [ $1 = renamed ] && cp "packaging/Peel Brew.sh" "$t/Peel Brew.sh"
+    sed '2s/^# Peel Brew: /# Peel Brew 3DS: /' "packaging/Peel Brew.sh" > "$t/Peel Brew 3DS.sh"
+    python3 -c "import sys; sys.path.insert(0, 'scripts'); import package
+sys.stdout.buffer.write(package.tile_art(open('tests/old-name/Peel-Brew-3DS-64.png', 'rb').read()))" > "$t/media/box/Peel Brew 3DS.png"
+    { cat "$t/media/box/Peel Brew 3DS.png"; echo; } > "$t/media/label/Peel Brew 3DS.png"
+    mkdir -p "$tmp/state-$1"; printf 'updates = off\n' > "$tmp/state-$1/settings.conf"
+    echo QUIT | PEEL_BREW_TEST_FONTS=$fonts "$base/host/peel-brew-host" --assets "$tmp/assets" --state "$tmp/state-$1" --root "$tmp/root-sound" --system /dev/null \
+        --peel "$t/Peel 3DS.sh" --peel-settings /dev/null > /dev/null 2>&1
+    (cd "$t" && find . -name '*3DS*' -type f | LC_ALL=C sort | tr '\n' ' ')
+}
+[ "$(old renamed)" = "./Peel 3DS.sh ./media/label/Peel Brew 3DS.png " ] || { echo "old tile, renamed: $(ls -R "$tmp/tiles-renamed")"; bad=1; }
+[ "$(old kept)" = "./Peel 3DS.sh ./Peel Brew 3DS.sh ./media/box/Peel Brew 3DS.png ./media/label/Peel Brew 3DS.png " ] || { echo "old tile, kept: $(ls -R "$tmp/tiles-kept")"; bad=1; }
 [ $bad = 0 ] && echo "all labels fit"
 exit $bad

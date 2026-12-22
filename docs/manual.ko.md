@@ -1,16 +1,19 @@
-# Peel Brew 3DS 설치 및 사용 설명서
+# Peel Brew 설치 및 사용 설명서
 
 [English](manual.md) · **한국어** · [简体中文](manual.zh-CN.md)
 
 0.1.0 기준입니다. RG DS Plus와 RG DS의 BananaOS에서 쓰는 홈브류 스토어 앱입니다.
-ZIP은 [릴리스 페이지](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)에서 받습니다.
+ZIP은 [릴리스 페이지](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0)에서 받습니다.
 
 ## 설치
 
 ### SD카드로 설치
 1. 기기를 끄고 SD카드 1을 PC에 연결합니다.
 2. `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip`을 카드 데이터 영역의 맨 위 폴더(`roms` 폴더가 있는 곳)에 풉니다.
-3. 카드를 넣고 켜면 Peel 3DS 옆에 **Peel Brew 3DS**가 나타납니다.
+3. 카드를 넣고 켜면 Peel 3DS 옆에 **Peel Brew**가 나타납니다(v0.1.1-dev까지는 **Peel Brew 3DS**).
+
+v0.1.1-dev까지는 이름이 **Peel Brew 3DS**였습니다. 그 버전에서 업데이트하면, 스토어를 처음 열 때 예전 메뉴 항목이 사라집니다.
+그래도 보이면 시스템 목록으로 나갔다가 Apps를 다시 여세요.
 
 ### SSH로 설치
 BananaOS 설정에서 SSH를 켠 뒤, PC에서 실행합니다. 주소는 기기에 표시된 것으로 바꾸세요.
@@ -22,8 +25,9 @@ ssh root@기기주소 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e p
 메뉴에 바로 보이지 않으면 메뉴를 새로 고치거나 다시 켜세요.
 
 ### 제거
-`store/apps/peelbrew` 폴더, `store/tiles/Peel Brew 3DS.sh`, `store/tiles/media/box`와 `label`의 `Peel Brew 3DS.png`,
-설정 폴더 `peel-brew`를 지웁니다. 받은 게임은 `roms/3ds/Homebrew`에 그대로 남습니다.
+`store/apps/peelbrew` 폴더, `store/tiles/Peel Brew.sh`, `store/tiles/media/box`와 `label`의 `Peel Brew.png`,
+설정 폴더 `peel-brew`를 지웁니다.
+v0.1.1-dev까지의 버전은 `Peel Brew 3DS.sh`와 `Peel Brew 3DS.png`라는 이름을 썼습니다. 받은 게임은 `roms/3ds/Homebrew`에 그대로 남습니다.
 
 ## 조작
 
@@ -98,5 +102,5 @@ ssh root@기기주소 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e p
 
 ---
 Data from Universal-DB by Universal-Team.
-Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.
-Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.
+Compatibility information and additional metadata are maintained by the Peel Brew project.
+Peel Brew is an independent project and is not affiliated with Universal-Team.

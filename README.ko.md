@@ -2,17 +2,18 @@
 
 [English](README.md) · **한국어** · [简体中文](README.zh-CN.md)
 
-<img src="docs/images/peel-brew-3ds.png" width="260" height="260" alt="Peel Brew 3DS">
+<img src="docs/images/peel-brew.png" width="260" height="260" alt="Peel Brew">
 
-# Peel Brew 3DS
+# Peel Brew
 
-[![릴리스 v0.1.0](https://img.shields.io/badge/릴리스-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0) [![GitHub 다운로드](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20다운로드)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![게임 43개](https://img.shields.io/badge/%EA%B2%8C%EC%9E%84-43%EA%B0%9C-f46a06) [![라이선스 GPL-3.0-or-later](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-GPL--3.0--or--later-1f6feb)](LICENSE)
+[![릴리스 v0.1.0](https://img.shields.io/badge/릴리스-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0) [![GitHub 다운로드](https://img.shields.io/github/downloads/ievy3/Peel-Brew/total?label=GitHub%20다운로드)](https://github.com/ievy3/Peel-Brew/releases) ![게임 43개](https://img.shields.io/badge/%EA%B2%8C%EC%9E%84-43%EA%B0%9C-f46a06) [![라이선스 GPL-3.0-or-later](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-GPL--3.0--or--later-1f6feb)](LICENSE)
 
 RG DS Plus와 RG DS용 홈브류 스토어입니다. 오픈소스 닌텐도 3DS 홈브류를 찾아 받고 Peel 3DS에서 플레이합니다.
+v0.1.1-dev까지는 이름이 Peel Brew 3DS였습니다.
 
-**[v0.1.0 · 릴리스](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)** · BananaOS 0.8.0
+**[v0.1.0 · 릴리스](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0)** · BananaOS 0.8.0
 
-**[ZIP 다운로드 · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [설치](#설치) · [사용 설명서](docs/manual.ko.md)
+**[ZIP 다운로드 · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [설치](#설치) · [사용 설명서](docs/manual.ko.md)
 
 <img src="docs/screenshots/device/11-discover-ko.png" width="260" alt="게임 목록"> <img src="docs/screenshots/device/12-settings-ko.png" width="260" alt="설정">
 
@@ -55,7 +56,7 @@ Universal-DB, 여러 위키와 공개 목록의 게임을 검토했습니다. �
 
 ## 설치
 
-[ZIP을 받아](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip) 1번 SD카드의 맨 위 폴더에 풀면 다른 스토어 앱 옆에 "Peel Brew 3DS"가 나타납니다. 자세한 방법은 [설명서](docs/manual.ko.md)를 보세요.
+[ZIP을 받아](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip) 1번 SD카드의 맨 위 폴더에 풀면 다른 스토어 앱 옆에 "Peel Brew"가 나타납니다(v0.1.1-dev까지는 "Peel Brew 3DS"). 자세한 방법은 [설명서](docs/manual.ko.md)를 보세요.
 받은 게임은 `roms/3ds/Homebrew`에 저장되고, BananaOS 메뉴가 아니라 Peel 3DS 목록에 나옵니다.
 
 `3ds/dspfirm.cdc`가 없으면 멈추거나 소리가 나지 않는 게임이 있습니다. 이런 게임을 받을 때 파일이 없으면 Peel의 SD 폴더에 빈 파일을 만듭니다.
@@ -76,14 +77,14 @@ RG DS Plus, BananaOS 0.8.0, Peel 3DS 0.2.10에서 시험했습니다. RG DS와 B
 - **[devkitPro](https://devkitpro.org/)와 3DS 홈브류 커뮤니티**: 이 게임들을 가능하게 한 도구
 
 > Data from Universal-DB by Universal-Team.
-> Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.
-> Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.
+> Compatibility information and additional metadata are maintained by the Peel Brew project.
+> Peel Brew is an independent project and is not affiliated with Universal-Team.
 
 기본 그림과 상태 그림, 맨 위의 그림, 저장소에 그림이 없는 게임의 아이콘과 스토어 이미지는 이 프로젝트를 위해 만들었습니다.
 원작의 로고나 캐릭터 없이 새로 그렸거나 실행 중인 게임을 직접 찍은 것이고, 그린 스토어 이미지에는 게임 화면이 아니라고 적었습니다.
 
 ## 라이선스
 
-Peel Brew 3DS의 코드와 그림은 MIT 라이선스로 배포합니다([LICENSE](LICENSE)). `database/`의 게임 목록은 Universal-DB 자료를 사용하며
+Peel Brew의 코드와 그림은 MIT 라이선스로 배포합니다([LICENSE](LICENSE)). `database/`의 게임 목록은 Universal-DB 자료를 사용하며
 GNU GPL 버전 3 이상을 따릅니다([database/LICENSE](database/LICENSE)). 게임과 각 게임 저장소의 그림, 제3자 자료는 각자의 라이선스를 따릅니다.
 Nintendo, BananaOS, Azahar, 수록된 게임의 개발자와는 관계가 없습니다. 게임 이름은 각 권리자의 것입니다.

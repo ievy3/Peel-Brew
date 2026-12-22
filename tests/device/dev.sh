@@ -28,7 +28,8 @@ install)
         python3 - <<'EOF'
 import os, zipfile
 z = zipfile.ZipFile('$kit/app.zip')
-mine = lambda n: n.startswith('store/apps/peelbrew/') or n in ('store/tiles/Peel Brew 3DS.sh', 'store/tiles/media/box/Peel Brew 3DS.png', 'store/tiles/media/label/Peel Brew 3DS.png')
+mine = lambda n: n.startswith('store/apps/peelbrew/') or n in ('store/tiles/Peel Brew.sh', 'store/tiles/media/box/Peel Brew.png', 'store/tiles/media/label/Peel Brew.png',
+        'store/tiles/Peel Brew 3DS.sh', 'store/tiles/media/box/Peel Brew 3DS.png', 'store/tiles/media/label/Peel Brew 3DS.png')
 assert all(mine(n) and '..' not in n for n in z.namelist())
 for i in z.infolist():
     p = '/data/' + i.filename

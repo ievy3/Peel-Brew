@@ -1,6 +1,6 @@
-# Peel Brew 3DS 인수인계
+# Peel Brew 인수인계
 
-2026-12-22, 0.1.1-dev 기준입니다. 작업 폴더는 `K:\Peel-Brew-3DS`이고, 원격은 `ievy3/Peel-Brew-3DS`의 `main`입니다.
+2026-12-22, 0.1.2-dev 기준입니다. 작업 폴더는 `K:\Peel-Brew-3DS`이고, 원격은 `ievy3/Peel-Brew`의 `main`입니다.
 **push와 릴리스는 사용자의 승인을 받은 뒤에만 합니다.** Peel 3DS의 소스, 브랜치, 빌드 결과물은 읽기만 합니다.
 
 ## 구조
@@ -42,7 +42,8 @@ Windows에서는 먼저 `PYTHONUTF8=1`을 설정하세요.
 
 저장소에 쓸 수 있는 그림이 없는 게임은 `database/source/images`의 우리 그림을 씁니다. `<id>-icon.png`와 `<id>-art.png`는 `python assets/make_store_art.py <id>`가 그리고,
 `<id>-play.png`는 기기에서 찍은 400×510 화면의 위 30줄(FPS 표시)을 잘라낸 것입니다. 원작의 로고와 캐릭터는 그리지 않습니다.
-README의 큰 그림은 `docs/images/peel-brew-3ds.svg`를 브라우저로 1024×1024 PNG로 뽑은 것입니다. 앱 아이콘과는 별개이고, 앱 아이콘은 바꾸지 않습니다.
+README의 큰 그림은 `docs/images/peel-brew.svg`를 브라우저로 1024×1024 PNG로 뽑은 것입니다. 앱 아이콘과는 별개입니다. 앱 아이콘은 사용자 승인 없이 바꾸지 않습니다.
+2026-12-22에 사용자 승인으로 이름을 Peel Brew 3DS에서 Peel Brew로 바꾸고, 아이콘과 큰 그림의 리본에서 "3DS"를 지웠습니다.
 
 새 게임을 넣는 순서:
 1. `database/source/games/<id>.json`을 씁니다. 라이선스는 업스트림 표시를 믿지 말고 저장소에서 직접 읽습니다.
@@ -56,7 +57,7 @@ README의 큰 그림은 `docs/images/peel-brew-3ds.svg`를 브라우저로 1024�
 | 경로 | 내용 |
 |---|---|
 | `/data/store/apps/peelbrew/` | 앱 |
-| `/data/store/tiles/Peel Brew 3DS.sh`, `media/box`, `media/label` | 메뉴 타일과 아이콘 |
+| `/data/store/tiles/Peel Brew.sh`, `media/box`, `media/label` | 메뉴 타일과 아이콘. 0.1.1-dev까지의 `Peel Brew 3DS` 파일은 새 타일이 있으면 앱이 지웁니다(내용이 그대로일 때만) |
 | `/data/peel-brew/` | 설정과 마지막 실행 기록 |
 | `/data/roms/3ds/Homebrew/`, `/run/sd2/roms/3ds/Homebrew/` | 받은 게임(SD1, SD2) |
 

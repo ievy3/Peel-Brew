@@ -1,5 +1,5 @@
 #!/bin/bash
-# Peel Brew 3DS: homebrew store for Peel 3DS. Started by the BananaOS menu.
+# Peel Brew: homebrew store for Peel 3DS. Started by the BananaOS menu.
 # The app also starts when the card cannot be written; the log then goes to memory.
 log=/data/peel-brew/app.log
 mkdir -p /data/peel-brew 2>/dev/null

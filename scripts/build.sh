@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds Peel Brew 3DS inside WSL (Ubuntu 24.04). Nothing outside OUT is written.
+# Builds Peel Brew inside WSL (Ubuntu 24.04). Nothing outside OUT is written.
 #   build.sh device   aarch64 program for BananaOS        -> OUT/device/peel-brew
 #   build.sh host     the same UI without a display, for PC renders -> OUT/host/peel-brew-host
 #   build.sh tests    test programs (local test server allowed, address sanitizer) -> OUT/tests/

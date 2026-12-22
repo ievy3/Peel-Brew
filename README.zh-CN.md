@@ -2,17 +2,18 @@
 
 [English](README.md) · [한국어](README.ko.md) · **简体中文**
 
-<img src="docs/images/peel-brew-3ds.png" width="260" height="260" alt="Peel Brew 3DS">
+<img src="docs/images/peel-brew.png" width="260" height="260" alt="Peel Brew">
 
-# Peel Brew 3DS
+# Peel Brew
 
-[![正式版 v0.1.0](https://img.shields.io/badge/正式版-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0) [![GitHub 下载](https://img.shields.io/github/downloads/ievy3/Peel-Brew-3DS/total?label=GitHub%20下载)](https://github.com/ievy3/Peel-Brew-3DS/releases) ![游戏 43 款](https://img.shields.io/badge/%E6%B8%B8%E6%88%8F-43-f46a06) [![许可证 GPL-3.0-or-later](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--or--later-1f6feb)](LICENSE)
+[![正式版 v0.1.0](https://img.shields.io/badge/正式版-v0.1.0-2ea44f)](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0) [![GitHub 下载](https://img.shields.io/github/downloads/ievy3/Peel-Brew/total?label=GitHub%20下载)](https://github.com/ievy3/Peel-Brew/releases) ![游戏 43 款](https://img.shields.io/badge/%E6%B8%B8%E6%88%8F-43-f46a06) [![许可证 GPL-3.0-or-later](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--or--later-1f6feb)](LICENSE)
 
 面向 RG DS Plus 和 RG DS 的小型自制软件商店：查找开源的任天堂 3DS 自制游戏，下载后在 Peel 3DS 中游玩。
+在 v0.1.1-dev 及更早的版本中，它叫 Peel Brew 3DS。
 
-**[v0.1.0 · 正式版](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)** · BananaOS 0.8.0
+**[v0.1.0 · 正式版](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0)** · BananaOS 0.8.0
 
-**[下载 ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [安装](#安装) · [使用说明](docs/manual.zh-CN.md)
+**[下载 ZIP · AArch64 · 2.6 MiB](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)** · [安装](#安装) · [使用说明](docs/manual.zh-CN.md)
 
 <img src="docs/screenshots/device/02-discover.png" width="260" alt="游戏列表（英文界面）"> <img src="docs/screenshots/device/05-progress.png" width="260" alt="下载（英文界面）"> <img src="docs/screenshots/device/08-library.png" width="260" alt="库（英文界面）">
 
@@ -55,8 +56,8 @@
 
 ## 安装
 
-[下载 ZIP](https://github.com/ievy3/Peel-Brew-3DS/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)，把它解压到 SD 卡 1 的根目录，或通过 SSH 安装，详见[使用说明](docs/manual.zh-CN.md)。
-之后“Peel Brew 3DS”会出现在其他商店应用旁边。游戏保存在 `roms/3ds/Homebrew`，显示在 Peel 3DS 的列表中，而不是 BananaOS 菜单中。
+[下载 ZIP](https://github.com/ievy3/Peel-Brew/releases/download/v0.1.0/Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip)，把它解压到 SD 卡 1 的根目录，或通过 SSH 安装，详见[使用说明](docs/manual.zh-CN.md)。
+之后“Peel Brew”会出现在其他商店应用旁边（v0.1.1-dev 及更早的版本显示为“Peel Brew 3DS”）。游戏保存在 `roms/3ds/Homebrew`，显示在 Peel 3DS 的列表中，而不是 BananaOS 菜单中。
 
 有些游戏在缺少 `3ds/dspfirm.cdc` 时会停止运行或没有声音。安装这类游戏时，如果该文件不存在，应用会在 Peel 的 SD 文件夹中创建一个空文件。
 除 `roms/3ds/Homebrew` 和应用自己的文件夹外，这是应用写入的唯一文件。
@@ -89,14 +90,14 @@ python3 scripts/package.py /root/build/peel-brew/device/peel-brew      # release
 - **[devkitPro](https://devkitpro.org/)** 和 3DS 自制软件社区：他们的工具让这些游戏成为可能。
 
 > Data from Universal-DB by Universal-Team.
-> Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.
-> Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.
+> Compatibility information and additional metadata are maintained by the Peel Brew project.
+> Peel Brew is an independent project and is not affiliated with Universal-Team.
 
 占位图、状态图、页面顶部的图片，以及仓库中没有可用图片的游戏的图标和商店图片，均为本项目制作：
 要么是不含原作标志或角色的全新绘图，要么是游戏运行时的截图。绘制的商店图片上注明了并非游戏截图。
 
 ## 许可证
 
-Peel Brew 3DS 的代码和美术素材采用 MIT 许可证（[LICENSE](LICENSE)）。`database/` 中的游戏列表使用了 Universal-DB 的数据，
+Peel Brew 的代码和美术素材采用 MIT 许可证（[LICENSE](LICENSE)）。`database/` 中的游戏列表使用了 Universal-DB 的数据，
 采用 GNU GPL 第 3 版或更高版本（[database/LICENSE](database/LICENSE)）。游戏、来自各游戏仓库的图片以及第三方组件适用各自的许可证。
 本项目与任天堂、BananaOS、Azahar 以及所收录游戏的开发者均无关联。游戏名称归各自的权利人所有。

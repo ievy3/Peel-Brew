@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024" width="1024" height="1024">
-<!-- Peel Brew 3DS picture for the project page, drawn after the app icon. Made by NP, MIT. -->
+<!-- Peel Brew picture for the project page, drawn after the app icon. Made by NP, MIT. -->
 <defs>
   <linearGradient id="cup" x1="0.1" y1="0.1" x2="0.95" y2="0.75"><stop offset="0" stop-color="#fffdf4"/><stop offset=".42" stop-color="#ffeccb"/><stop offset=".72" stop-color="#c9b1cc"/><stop offset="1" stop-color="#8a76b4"/></linearGradient>
   <linearGradient id="rim" x1="0" y1="0" x2="1" y2=".6"><stop offset="0" stop-color="#fffdf4"/><stop offset=".7" stop-color="#fff4de"/><stop offset="1" stop-color="#d9c3d2"/></linearGradient>
@@ -24,9 +24,6 @@
     <path d="M0 0V96M0 0H28A28 28 0 0 1 28 56H0"/><path d="M72 67H130A29 29 0 1 0 121 88"/><path d="M155 67H213A29 29 0 1 0 204 88"/><path d="M240-4V95"/>
     <path d="M288 0V96M288 0H316A23 23 0 0 1 316 46H288M316 46A25 25 0 0 1 318 96H288"/><path d="M374 40V95M374 62C378 44 392 38 406 42"/>
     <path d="M422 67H480A29 29 0 1 0 471 88"/><path d="M502 40L518 94L538 52L558 94L574 40"/>
-  </g>
-  <g id="three" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M2 4C12-6 46-6 46 18C46 34 32 38 20 38C34 38 49 42 49 60C49 86 12 86 0 74"/><path d="M82 0V80H96A38 40 0 0 0 96 0Z"/><path d="M208 10C196-6 164-4 164 18C164 44 212 34 212 60C212 86 174 84 162 70"/>
   </g>
 </defs>
 <rect x="4" y="4" width="1016" height="1016" rx="232" fill="#f6f5f8" stroke="#e8e7ec" stroke-width="8"/>
@@ -70,11 +67,8 @@
 <use xlink:href="#strip" fill="none" stroke="#2b100e" stroke-width="20" stroke-linejoin="round"/>
 <path d="M112 450C142 398 190 364 250 358" fill="none" stroke="#ffe07a" stroke-width="17" stroke-linecap="round"/>
 <g fill="#b54a08" opacity=".6"><circle cx="292" cy="366" r="7"/><circle cx="324" cy="386" r="6"/><circle cx="90" cy="520" r="6"/><circle cx="92" cy="574" r="7"/></g>
-<g transform="translate(198 806) rotate(-9.5) scale(1.1 1)">
+<g transform="translate(202 834) rotate(-9.5) scale(1.1 1)">
   <use xlink:href="#name" stroke="#2b100e" stroke-width="48"/><use xlink:href="#name" stroke="#ffc33c" stroke-width="19" transform="translate(0 5)"/><use xlink:href="#name" stroke="#fffbe6" stroke-width="18"/>
-</g>
-<g transform="translate(424 899) rotate(-4) scale(.9 .78)">
-  <use xlink:href="#three" stroke="#2b100e" stroke-width="54"/><use xlink:href="#three" stroke="#ffc33c" stroke-width="20" transform="translate(0 5)"/><use xlink:href="#three" stroke="#fffbe6" stroke-width="19"/>
 </g>
 </g>
 </svg>

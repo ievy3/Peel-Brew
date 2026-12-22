@@ -259,7 +259,7 @@ static int run(int argc, char** argv) {
 }
 
 int main(int argc, char** argv) {
-    fprintf(stderr, "Peel Brew 3DS %s\n", PEEL_BREW_VERSION);
+    fprintf(stderr, "Peel Brew %s\n", PEEL_BREW_VERSION);
     try { return run(argc, argv); }
-    catch (const std::exception& e) { fprintf(stderr, "Peel Brew 3DS stopped: %s\n", e.what()); return 1; }
+    catch (const std::exception& e) { fprintf(stderr, "Peel Brew stopped: %s\n", e.what()); return 1; }
 }

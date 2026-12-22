@@ -1,16 +1,19 @@
-# Peel Brew 3DS 使用说明
+# Peel Brew 使用说明
 
 [English](manual.md) · [한국어](manual.ko.md) · **简体中文**
 
-本说明适用于 0.1.0 版。Peel Brew 3DS 是在 RG DS Plus 和 RG DS 的 BananaOS 上使用的自制软件商店应用。
-请从[发布页](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0)下载 ZIP。
+本说明适用于 0.1.0 版。Peel Brew 是在 RG DS Plus 和 RG DS 的 BananaOS 上使用的自制软件商店应用。
+请从[发布页](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0)下载 ZIP。
 
 ## 安装
 
 ### 通过 SD 卡安装
 1. 关闭设备，把 SD 卡 1 连接到电脑。
 2. 把 `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip` 解压到卡上数据分区的最上层，也就是 `roms` 文件夹所在的位置。
-3. 把卡插回设备并开机，**Peel Brew 3DS** 会出现在 Peel 3DS 旁边。
+3. 把卡插回设备并开机，**Peel Brew** 会出现在 Peel 3DS 旁边（v0.1.1-dev 及更早的版本显示为 **Peel Brew 3DS**）。
+
+在 v0.1.1-dev 及更早的版本中，商店叫 **Peel Brew 3DS**。从这些版本更新后，第一次打开商店时，旧的菜单项会消失。
+如果菜单中仍然显示，请返回系统列表，再重新打开 Apps。
 
 ### 通过 SSH 安装
 在 BananaOS 设置中开启 SSH，然后在电脑上运行以下命令。请把“设备地址”换成设备上显示的地址。
@@ -22,8 +25,9 @@ ssh root@设备地址 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e p
 如果菜单中没有出现该应用，请刷新菜单或重启设备。
 
 ### 卸载
-删除文件夹 `store/apps/peelbrew`、文件 `store/tiles/Peel Brew 3DS.sh`、`store/tiles/media/box` 和 `store/tiles/media/label` 中的
-`Peel Brew 3DS.png`，以及设置文件夹 `peel-brew`。已下载的游戏会保留在 `roms/3ds/Homebrew` 中。
+删除文件夹 `store/apps/peelbrew`、文件 `store/tiles/Peel Brew.sh`、`store/tiles/media/box` 和 `store/tiles/media/label` 中的
+`Peel Brew.png`，以及设置文件夹 `peel-brew`。
+v0.1.1-dev 及更早的版本使用的文件名是 `Peel Brew 3DS.sh` 和 `Peel Brew 3DS.png`。已下载的游戏会保留在 `roms/3ds/Homebrew` 中。
 
 ## 操作
 
@@ -99,5 +103,5 @@ ssh root@设备地址 "cat > /data/pb.zip && cd /data && python3 -m zipfile -e p
 
 ---
 Data from Universal-DB by Universal-Team.
-Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.
-Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.
+Compatibility information and additional metadata are maintained by the Peel Brew project.
+Peel Brew is an independent project and is not affiliated with Universal-Team.

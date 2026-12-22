@@ -106,8 +106,8 @@ const Text
     needShow{{"Required files", "필요한 원본 파일", "所需原版文件", "所需原版檔案"}},
     needThen{{"Add the original files before you play.", "플레이하기 전에 원본 파일을 넣으세요.", "游玩前请先放入原版文件。", "遊玩前請先放入原版檔案。"}},
     saveFailed{{"The setting could not be saved.", "설정을 저장하지 못했습니다.", "无法保存设置。", "無法儲存設定。"}},
-    catalogBroken{{"The game database is damaged. Reinstall Peel Brew 3DS.", "게임 데이터베이스가 손상되었습니다. Peel Brew 3DS를 다시 설치하세요.",
-        "游戏数据库已损坏，请重新安装 Peel Brew 3DS。", "遊戲資料庫已損壞，請重新安裝 Peel Brew 3DS。"}},
+    catalogBroken{{"The game database is damaged. Reinstall Peel Brew.", "게임 데이터베이스가 손상되었습니다. Peel Brew를 다시 설치하세요.",
+        "游戏数据库已损坏，请重新安装 Peel Brew。", "遊戲資料庫已損壞，請重新安裝 Peel Brew。"}},
     homebrewNote{{"Games appear in Peel 3DS, not in the BananaOS menu.", "게임은 BananaOS 메뉴가 아니라 Peel 3DS에 나타납니다.",
         "游戏会出现在 Peel 3DS 中，而不是 BananaOS 菜单。", "遊戲會出現在 Peel 3DS 中，而不是 BananaOS 選單。"}},
     checkNow{{"Check now", "지금 확인", "立即检查", "立即檢查"}},
@@ -175,13 +175,13 @@ const Text& categoryText(const std::string& id) {
 }
 
 const char* const CREDITS[] = {
-    "Peel Brew 3DS " PEEL_BREW_VERSION " by NP.",
+    "Peel Brew " PEEL_BREW_VERSION " by NP.",
     "Data from Universal-DB by Universal-Team.",
-    "Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.",
-    "Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.",
+    "Compatibility information and additional metadata are maintained by the Peel Brew project.",
+    "Peel Brew is an independent project and is not affiliated with Universal-Team.",
     "Not affiliated with Nintendo. No commercial games are offered. Ports are only programs: the original game files must come from your own copy.",
     "Every game belongs to its developer and is downloaded from the developer's own release page. Its license is shown with the game.",
-    "Peel Brew 3DS is free software under the MIT License. The game list is under the GNU GPL, version 3 or later.",
+    "Peel Brew is free software under the MIT License. The game list is under the GNU GPL, version 3 or later.",
     "Display, input and text drawing: BananaLinux by JorreFog and the Banana contributors, MIT License.",
     "Noto Sans KR: The Noto Project Authors, SIL Open Font License 1.1.",
     "libcurl, OpenSSL, FreeType, libpng and libdrm are provided by BananaOS.",

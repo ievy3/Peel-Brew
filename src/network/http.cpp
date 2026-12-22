@@ -61,7 +61,7 @@ NetReply Http::get(const std::string& first, int64_t from, const std::atomic<boo
         option(CURLOPT_SSL_VERIFYHOST, 2L);
         option(CURLOPT_SSLVERSION, long(CURL_SSLVERSION_TLSv1_2));
         option(CURLOPT_PROXY, "");
-        option(CURLOPT_USERAGENT, "Peel-Brew-3DS/" PEEL_BREW_VERSION);
+        option(CURLOPT_USERAGENT, "Peel-Brew/" PEEL_BREW_VERSION);
         option(CURLOPT_CONNECTTIMEOUT, 15L);
         option(CURLOPT_LOW_SPEED_LIMIT, 64L);
         option(CURLOPT_LOW_SPEED_TIME, 20L);

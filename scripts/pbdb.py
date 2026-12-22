@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Peel Brew 3DS database tool. Standard library only, except `images` (Pillow).
+"""Peel Brew database tool. Standard library only, except `images` (Pillow).
 
   fetch       download Universal-DB's full.json and keep the 3DS games (database/source/universal-db.json)
   filter      list candidate games and changes upstream that need a review

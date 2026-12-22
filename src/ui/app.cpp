@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 #include "app.h"
 #include <dirent.h>
+#include <fcntl.h>
+#include <sys/stat.h>
 #include <strings.h>
 #include <unistd.h>
 #include <algorithm>
@@ -8,6 +10,7 @@
 #include <ctime>
 #include <fstream>
 #include "../network/http.h"
+#include "../sha256.h"
 #include "../version.h"
 
 using std::string;
@@ -32,11 +35,40 @@ App::App(Canvas& canvas, Paths p, int wakeFd) : c(canvas), paths(std::move(p)), 
     color::theme(prefs.light);
     c.images.setLimit(size_t(prefs.cacheMb) << 20);
     applyLanguage();
+    removeOldName();
     loadList();
     cards = store.cards();
     cleanCards();
     rescan();
     if (!problem.empty()) message(t(words::catalogBroken), "", art("empty-64"));
+}
+
+// Up to 0.1.1-dev the store was called Peel Brew 3DS. Once the new tile is in place, the old tile and its pictures go,
+// but only files that are still exactly as that version put them: anything else in the menu folder stays.
+void App::removeOldName() {
+    const auto slash = paths.peelTile.rfind('/');
+    if (slash == string::npos) return;
+    const auto tiles = paths.peelTile.substr(0, slash + 1);
+    if (access((tiles + "Peel Brew.sh").c_str(), F_OK)) return;
+    auto same = [](const string& path, const char* sum) {
+        const int fd = ::open(path.c_str(), O_RDONLY | O_NOFOLLOW | O_NONBLOCK | O_CLOEXEC);
+        if (fd < 0) return false;
+        struct stat st {};
+        if (fstat(fd, &st) || !S_ISREG(st.st_mode)) { ::close(fd); return false; }
+        Sha256 s;
+        char b[4096];
+        ssize_t n;
+        size_t total = 0;
+        while ((n = ::read(fd, b, sizeof b)) > 0 && (total += size_t(n)) <= 65536) s.add(b, size_t(n));
+        ::close(fd);
+        return n == 0 && s.hex() == sum;
+    };
+    static const char* const tile = "dbb32020b91204af486d1141ce04b8ebbb44b34e305d2faa81050f1038bce58f";
+    static const char* const art = "77870b801ec977c1089773d9191f19ee61dd8db253aff7c068223ab3d8dd833b";
+    const std::pair<string, const char*> old[] = {{tiles + "Peel Brew 3DS.sh", tile},
+        {tiles + "media/box/Peel Brew 3DS.png", art}, {tiles + "media/label/Peel Brew 3DS.png", art}};
+    for (auto& [path, sum] : old)
+        if (same(path, sum) && !unlink(path.c_str())) fprintf(stderr, "Removed the old tile file %s\n", path.c_str());
 }
 
 // ---- The list of games ---------------------------------------------------------------------------------------------
@@ -107,7 +139,7 @@ void App::closeMenu() {
 bool App::newerApp() const { return newerVersion(catalog.app, PEEL_BREW_VERSION); }
 
 void App::tellNewApp() {
-    message(string(t(words::newApp)) + ": " + catalog.app, string(t(words::newAppNote)) + "\ngithub.com/ievy3/Peel-Brew-3DS/releases", "");
+    message(string(t(words::newApp)) + ": " + catalog.app, string(t(words::newAppNote)) + "\ngithub.com/ievy3/Peel-Brew/releases", "");
 }
 
 string App::gamePicture(const string& name) const {
@@ -651,8 +683,8 @@ void App::draw() {
 void App::drawHeader() {
     int x = EDGE + 2;
     if (c.px(40) >= 64) { c.picture(0, art("icon"), EDGE, 13, 40, 40, true); x = 72; }
-    c.label(0, "Peel Brew", x, 19, 23, color::paper, 124);
-    c.label(0, "3DS", x + c.measure("Peel Brew", 23) + 8, 19, 23, color::orange, 60);
+    c.label(0, "Peel", x, 19, 23, color::paper, 80);
+    c.label(0, "Brew", x + c.measure("Peel ", 23), 19, 23, color::orange, 80);
     char clock[8] = "";
     const time_t at = ::time(nullptr);
     tm local {};
@@ -696,7 +728,7 @@ void App::drawTop() {
         return;
     }
     if (auto g = selected()) return drawGame(*g, Storage::locate(files, *g));
-    if (!c.picture(0, art("icon"), 220, 150, 200, 200, true)) c.label(0, "Peel Brew 3DS", EDGE, 230, 25, color::muted, INNER, 1);
+    if (!c.picture(0, art("icon"), 220, 150, 200, 200, true)) c.label(0, "Peel Brew", EDGE, 230, 25, color::muted, INNER, 1);
 }
 
 std::pair<const Text*, uint32_t> App::state(const Game&, const LocalFile* f) const {
@@ -773,7 +805,7 @@ void App::drawFile(const LocalFile& f) {
 
 void App::drawAbout() {
     c.picture(0, art("icon"), EDGE, 62, 130, 130, true);
-    c.label(0, "Peel Brew 3DS", 176, 84, 26, color::paper, 440);
+    c.label(0, "Peel Brew", 176, 84, 26, color::paper, 440);
     c.label(0, PEEL_BREW_VERSION "  ·  NP", 176, 120, 16, color::muted, 440);
     c.text(0, t(words::homebrewNote), 176, 150, 15, color::cream, 440);
     c.label(0, t(words::storage), EDGE, 208, 17, color::orange, INNER);

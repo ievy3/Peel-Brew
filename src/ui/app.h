@@ -94,6 +94,7 @@ private:
     void rescan(Catalog* next = nullptr);           // next: takes the place of the list in use
     bool refreshCards();                // true: another card is in, the lists were read again
     void cleanCards();
+    void removeOldName();
     void loadList();
     void lookForList();
     void finishList();                  // only while no menu or download holds on to a game

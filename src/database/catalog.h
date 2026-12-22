@@ -9,7 +9,7 @@
 constexpr int LANGUAGES = 4;                            // en, ko, zh-cn, zh-hant
 constexpr int64_t MAX_FILE = 128 * 1024 * 1024;
 constexpr size_t MAX_LIST = 4 * 1024 * 1024, MAX_PICTURE = 1024 * 1024;
-#define LIST_ADDRESS "https://raw.githubusercontent.com/ievy3/Peel-Brew-3DS/main/database/online/v1/"
+#define LIST_ADDRESS "https://raw.githubusercontent.com/ievy3/Peel-Brew/main/database/online/v1/"
 enum class Grade { Playable, Partial, Broken, Untested };
 
 struct Game {

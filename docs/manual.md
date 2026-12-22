@@ -1,16 +1,19 @@
-# Peel Brew 3DS user guide
+# Peel Brew user guide
 
 **English** · [한국어](manual.ko.md) · [简体中文](manual.zh-CN.md)
 
-For version 0.1.0. Peel Brew 3DS is a homebrew store app for the RG DS Plus and RG DS on BananaOS.
-Get the ZIP from the [release page](https://github.com/ievy3/Peel-Brew-3DS/releases/tag/v0.1.0).
+For version 0.1.0. Peel Brew is a homebrew store app for the RG DS Plus and RG DS on BananaOS.
+Get the ZIP from the [release page](https://github.com/ievy3/Peel-Brew/releases/tag/v0.1.0).
 
 ## Install
 
 ### With an SD card
 1. Turn the device off and connect SD card 1 to a PC.
 2. Unpack `Peel-Brew-3DS-v0.1.0-BananaOS-aarch64.zip` at the top of the card's data partition, where the `roms` folder is.
-3. Put the card back and turn the device on. **Peel Brew 3DS** appears next to Peel 3DS.
+3. Put the card back and turn the device on. **Peel Brew** appears next to Peel 3DS (**Peel Brew 3DS** in v0.1.1-dev and earlier).
+
+Up to v0.1.1-dev the store was called **Peel Brew 3DS**. When you update from such a version, the old menu entry goes away
+the first time you open the store. If the menu still shows it, go back to the system list and open Apps again.
 
 ### Over SSH
 Turn on SSH in the BananaOS settings, then run this on the PC. Replace the address with the one shown on the device.
@@ -22,8 +25,9 @@ ssh root@DEVICE-ADDRESS "cat > /data/pb.zip && cd /data && python3 -m zipfile -e
 If it does not show up in the menu, refresh the menu or restart the device.
 
 ### Uninstall
-Delete the folder `store/apps/peelbrew`, the file `store/tiles/Peel Brew 3DS.sh`, `Peel Brew 3DS.png` in both
-`store/tiles/media/box` and `store/tiles/media/label`, and the settings folder `peel-brew`. Downloaded games stay in `roms/3ds/Homebrew`.
+Delete the folder `store/apps/peelbrew`, the file `store/tiles/Peel Brew.sh`, `Peel Brew.png` in both
+`store/tiles/media/box` and `store/tiles/media/label`, and the settings folder `peel-brew`.
+Versions up to v0.1.1-dev used `Peel Brew 3DS.sh` and `Peel Brew 3DS.png` instead. Downloaded games stay in `roms/3ds/Homebrew`.
 
 ## Controls
 
@@ -100,5 +104,5 @@ not play without the original files have a new drawing, marked `PEEL BREW ART, N
 
 ---
 Data from Universal-DB by Universal-Team.
-Compatibility information and additional metadata are maintained by the Peel Brew 3DS project.
-Peel Brew 3DS is an independent project and is not affiliated with Universal-Team.
+Compatibility information and additional metadata are maintained by the Peel Brew project.
+Peel Brew is an independent project and is not affiliated with Universal-Team.

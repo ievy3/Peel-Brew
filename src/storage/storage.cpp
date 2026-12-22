@@ -178,7 +178,7 @@ bool Storage::recoverRecords(int dir, std::vector<Record>& out) {
 }
 
 bool Storage::writeRecords(int dir, const std::vector<Record>& records) {
-    std::string s = "{\n  \"schema\": 1,\n  \"note\": \"Files installed by Peel Brew 3DS. Other files are never changed.\",\n  \"files\": [";
+    std::string s = "{\n  \"schema\": 1,\n  \"note\": \"Files installed by Peel Brew. Other files are never changed.\",\n  \"files\": [";
     for (size_t i = 0; i < records.size(); ++i) {
         auto& r = records[i];
         s += std::string(i ? "," : "") + "\n    {\"id\": " + json::quote(r.id) + ", \"title\": " + json::quote(r.title) +

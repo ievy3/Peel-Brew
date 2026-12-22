@@ -1,8 +1,8 @@
 # Published game list
 
-Peel Brew 3DS reads `v1/catalog.json` from here when it opens. Other apps may read it as well:
+Peel Brew reads `v1/catalog.json` from here when it opens. Other apps may read it as well:
 
-`https://raw.githubusercontent.com/ievy3/Peel-Brew-3DS/main/database/online/v1/catalog.json`
+`https://raw.githubusercontent.com/ievy3/Peel-Brew/main/database/online/v1/catalog.json`
 
 - `revision` grows with every published list. `content` changes when a game or a picture does.
 - `games`: name, developer, descriptions, controls, licence, and the developer's own download (`url`, `size`, `sha256`, always a `.3dsx`).

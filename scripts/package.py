@@ -8,8 +8,8 @@ import argparse, hashlib, json, pathlib, re, struct, sys, zipfile, zlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APP = 'store/apps/peelbrew'
-TILE = 'store/tiles/Peel Brew 3DS.sh'
-ART = 'store/tiles/media/{}/Peel Brew 3DS.png'
+TILE = 'store/tiles/Peel Brew.sh'
+ART = 'store/tiles/media/{}/Peel Brew.png'
 
 
 def png_rgba(data):
@@ -71,8 +71,8 @@ def main():
     add = lambda name, data, mode=0o644: entries.__setitem__(name, (data, mode))
     text = lambda p: p.read_bytes().replace(b'\r\n', b'\n')
     add(f'{APP}/peel-brew', program, 0o755)
-    add(TILE, text(ROOT / 'packaging/Peel Brew 3DS.sh'), 0o755)
-    icon = (ROOT / 'assets/icons/Peel-Brew-3DS-64.png').read_bytes()
+    add(TILE, text(ROOT / 'packaging/Peel Brew.sh'), 0o755)
+    icon = (ROOT / 'assets/icons/Peel-Brew-64.png').read_bytes()
     for kind in ('box', 'label'): add(ART.format(kind), tile_art(icon))
     for p in sorted((ROOT / 'assets/images').glob('*.png')): add(f'{APP}/images/{p.name}', p.read_bytes())
     if entries[f'{APP}/images/icon.png'][0] != icon: sys.exit('assets/images/icon.png is not the approved icon')
@@ -97,7 +97,7 @@ def main():
     add(f'{APP}/licenses/NotoSansKR-OFL.txt', text(ROOT / 'assets/fonts/NotoSansKR-OFL.txt'))
 
     a.out.mkdir(parents=True, exist_ok=True)
-    target = a.out / f"Peel-Brew-3DS-v{version}{'-TEST' if a.test_build else ''}-BananaOS-aarch64.zip"
+    target = a.out / f"Peel-Brew-v{version}{'-TEST' if a.test_build else ''}-BananaOS-aarch64.zip"
     part = target.with_suffix('.part')
     with zipfile.ZipFile(part, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for name in sorted(entries):
